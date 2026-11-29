@@ -1,0 +1,28 @@
+import os,json,urllib.request,urllib.parse,random,datetime,pathlib,time
+root=pathlib.Path(__file__).parent/'data';root.mkdir(exist_ok=True)
+def api(path,**params):
+    url='https://api.themoviedb.org/3/'+path+'?'+urllib.parse.urlencode(params)
+    req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['TMDB_TOKEN'],'accept':'application/json'})
+    with urllib.request.urlopen(req,timeout=30) as r:return json.load(r)
+now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
+used={f['id'] for p in root.glob('*.json') for f in json.loads(p.read_text())['films'] if 'id' in f}
+for offset in range(2):
+    day=now+datetime.timedelta(days=offset);dest=root/f'{day}.json'
+    if dest.exists():continue
+    rng=random.Random(str(day));pool=[]
+    params=dict(language='ja-JP',watch_region='JP',with_watch_providers=8,with_watch_monetization_types='flatrate',sort_by='popularity.desc',**{'vote_count.gte':20})
+    first=api('discover/movie',page=1,**params)
+    pages=list(range(1,min(first['total_pages'],40)+1));rng.shuffle(pages)
+    for page in pages[:8]:pool.extend((first if page==1 else api('discover/movie',page=page,**params))['results'])
+    rng.shuffle(pool);films=[]
+    slots=[('10:00','朝の映画劇場',210),('13:30','午後のロードショー',210),('17:00','夕方の映画劇場',240),('21:00','夜のロードショー',150),('23:30','深夜映画劇場',180)]
+    for item in pool:
+        if item['id'] in used:continue
+        start,slot,limit=slots[len(films)]
+        f=api('movie/'+str(item['id']),language='ja-JP',append_to_response='watch/providers')
+        if not 0<(f.get('runtime') or 0)<=limit:continue
+        if not any(p['provider_id']==8 for p in f.get('watch/providers',{}).get('results',{}).get('JP',{}).get('flatrate',[])):continue
+        films.append(dict(id=f['id'],title=f['title'],year=f.get('release_date','')[:4],runtime=f['runtime'],poster=f.get('poster_path'),start=start,slot=slot));used.add(f['id'])
+        if len(films)==5:break
+    if len(films)!=5:raise RuntimeError('Not enough verified films')
+    dest.write_text(json.dumps({'films':films},ensure_ascii=False,indent=2),encoding='utf-8')
