@@ -7,7 +7,19 @@
       "runtime": 109,
       "poster": "/yDLYr6AuwXeqXSRFABtaKaOqeXK.jpg",
       "start": "00:00",
-      "slot": "深夜映画劇場"
+      "slot": "深夜映画劇場",
+      "genres": [
+        "サイエンスフィクション",
+        "アクション",
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ニール・ブロムカンプ"
+      ]
     },
     {
       "id": 915935,
@@ -16,7 +28,18 @@
       "runtime": 151,
       "poster": "/rwXOCzzad5fPbydyJvECQmK0eHg.jpg",
       "start": "04:00",
-      "slot": "夜明けの映画劇場"
+      "slot": "夜明けの映画劇場",
+      "genres": [
+        "スリラー",
+        "謎",
+        "犯罪"
+      ],
+      "countries": [
+        "FR"
+      ],
+      "directors": [
+        "ジュスティーヌ・トリエ"
+      ]
     },
     {
       "id": 615665,
@@ -25,7 +48,17 @@
       "runtime": 104,
       "poster": "/ciwcDcgBorhH0rF6ejaSVpnRRmh.jpg",
       "start": "08:00",
-      "slot": "朝の映画劇場"
+      "slot": "朝の映画劇場",
+      "genres": [
+        "コメディ",
+        "ロマンス"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "John Whitesell"
+      ]
     },
     {
       "id": 360920,
@@ -34,7 +67,20 @@
       "runtime": 85,
       "poster": "/5jViQ0KAQZlbiARQd6eenE8NkZi.jpg",
       "start": "12:00",
-      "slot": "お昼のロードショー"
+      "slot": "お昼のロードショー",
+      "genres": [
+        "アニメーション",
+        "コメディ",
+        "ファミリー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Yarrow Cheney",
+        "Scott Mosier"
+      ]
     },
     {
       "id": 1007757,
@@ -43,7 +89,20 @@
       "runtime": 102,
       "poster": "/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
       "start": "16:00",
-      "slot": "午後のロードショー"
+      "slot": "午後のロードショー",
+      "genres": [
+        "アドベンチャー",
+        "アニメーション",
+        "ファミリー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US",
+        "ES"
+      ],
+      "directors": [
+        "Nathan Greno"
+      ]
     },
     {
       "id": 1526650,
@@ -52,7 +111,17 @@
       "runtime": 111,
       "poster": "/3epkiHj6FacptxIfRiDZFQXUyL7.jpg",
       "start": "20:00",
-      "slot": "夜のロードショー"
+      "slot": "夜のロードショー",
+      "genres": [
+        "ホラー",
+        "スリラー"
+      ],
+      "countries": [
+        "TW"
+      ],
+      "directors": [
+        "解孟儒"
+      ]
     }
   ]
 }

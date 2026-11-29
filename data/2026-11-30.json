@@ -7,7 +7,20 @@
       "runtime": 87,
       "poster": "/ug0TqgmByPCEYzR9lQWQmyAa7sw.jpg",
       "start": "10:00",
-      "slot": "朝の映画劇場"
+      "slot": "朝の映画劇場",
+      "genres": [
+        "アドベンチャー",
+        "アニメーション",
+        "コメディ",
+        "ファミリー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Alexander Woo"
+      ]
     },
     {
       "id": 931102,
@@ -16,7 +29,19 @@
       "runtime": 126,
       "poster": "/6uNaURqMPMor9IxHsSA8oT10jWd.jpg",
       "start": "13:30",
-      "slot": "午後のロードショー"
+      "slot": "午後のロードショー",
+      "genres": [
+        "アクション",
+        "コメディ",
+        "ドラマ"
+      ],
+      "countries": [
+        "CN",
+        "HK"
+      ],
+      "directors": [
+        "杨子"
+      ]
     },
     {
       "id": 1062807,
@@ -25,7 +50,19 @@
       "runtime": 110,
       "poster": "/vhhoEknGGKknvNXyEKXhtuJSIDz.jpg",
       "start": "17:00",
-      "slot": "夕方の映画劇場"
+      "slot": "夕方の映画劇場",
+      "genres": [
+        "アニメーション",
+        "コメディ",
+        "アドベンチャー",
+        "アクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "片桐崇"
+      ]
     },
     {
       "id": 546554,
@@ -34,7 +71,18 @@
       "runtime": 131,
       "poster": "/eaGuYK7NqmWNF0hvjotd3Rg1NHE.jpg",
       "start": "21:00",
-      "slot": "夜のロードショー"
+      "slot": "夜のロードショー",
+      "genres": [
+        "コメディ",
+        "犯罪",
+        "謎"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ライアン・ジョンソン"
+      ]
     },
     {
       "id": 536115,
@@ -43,7 +91,20 @@
       "runtime": 91,
       "poster": "/2BtRqZT5K7aX8MylA5OxqY9TKsU.jpg",
       "start": "23:30",
-      "slot": "深夜映画劇場"
+      "slot": "深夜映画劇場",
+      "genres": [
+        "アニメーション",
+        "サイエンスフィクション",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "瀬下寛之",
+        "静野孔文"
+      ]
     }
   ]
 }
