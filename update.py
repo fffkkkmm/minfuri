@@ -5,7 +5,7 @@ def api(path,**params):
     req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['TMDB_TOKEN'],'accept':'application/json'})
     with urllib.request.urlopen(req,timeout=30) as r:return json.load(r)
 def metadata(f):
-    return dict(genres=[g['name'] for g in f.get('genres',[])],countries=[c['iso_3166_1'] for c in f.get('production_countries',[])],directors=[c['name'] for c in f.get('credits',{}).get('crew',[]) if c.get('job')=='Director'])
+    return dict(vote_average=f.get("vote_average"),vote_count=f.get("vote_count",0),genres=[g['name'] for g in f.get('genres',[])],countries=[c['iso_3166_1'] for c in f.get('production_countries',[])],directors=[c['name'] for c in f.get('credits',{}).get('crew',[]) if c.get('job')=='Director'])
 def details(id):
     return api('movie/'+str(id),language='ja-JP',append_to_response='watch/providers,credits')
 now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
@@ -17,7 +17,7 @@ for offset in range(2):
         if offset == 0 or [f['start'] for f in existing['films']]==[f'{h:02}:00' for h in range(0,24,4)]:
             changed=False
             for f in existing['films']:
-                if 'genres' not in f and f.get('id'):
+                if any(k not in f for k in ('genres','countries','directors','vote_average','vote_count')) and f.get('id'):
                     f.update(metadata(details(f['id'])));changed=True
             if changed:dest.write_text(json.dumps(existing,ensure_ascii=False,indent=2),encoding='utf-8')
             continue
