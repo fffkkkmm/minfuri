@@ -1,0 +1,49 @@
+{
+  "films": [
+    {
+      "id": 1117857,
+      "title": "イン・ユア・ドリームズ: 願いがかなうなら",
+      "year": "2025",
+      "runtime": 87,
+      "poster": "/ug0TqgmByPCEYzR9lQWQmyAa7sw.jpg",
+      "start": "10:00",
+      "slot": "朝の映画劇場"
+    },
+    {
+      "id": 931102,
+      "title": "ライド・オン",
+      "year": "2023",
+      "runtime": 126,
+      "poster": "/6uNaURqMPMor9IxHsSA8oT10jWd.jpg",
+      "start": "13:30",
+      "slot": "午後のロードショー"
+    },
+    {
+      "id": 1062807,
+      "title": "劇場版 SPY×FAMILY CODE: White",
+      "year": "2023",
+      "runtime": 110,
+      "poster": "/vhhoEknGGKknvNXyEKXhtuJSIDz.jpg",
+      "start": "17:00",
+      "slot": "夕方の映画劇場"
+    },
+    {
+      "id": 546554,
+      "title": "ナイブズ・アウト 名探偵と刃の館の秘密",
+      "year": "2019",
+      "runtime": 131,
+      "poster": "/eaGuYK7NqmWNF0hvjotd3Rg1NHE.jpg",
+      "start": "21:00",
+      "slot": "夜のロードショー"
+    },
+    {
+      "id": 536115,
+      "title": "GODZILLA 星を喰う者",
+      "year": "2018",
+      "runtime": 91,
+      "poster": "/2BtRqZT5K7aX8MylA5OxqY9TKsU.jpg",
+      "start": "23:30",
+      "slot": "深夜映画劇場"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "films": [
+    {
+      "id": 866463,
+      "title": "レプタイル －蜥蜴－",
+      "year": "2023",
+      "runtime": 136,
+      "poster": "/rlo12k337kJ0cpYGtvcXoJn8gqQ.jpg",
+      "start": "10:00",
+      "slot": "朝の映画劇場"
+    },
+    {
+      "id": 644,
+      "title": "A.I.",
+      "year": "2001",
+      "runtime": 146,
+      "poster": "/5Ujgx3U0AkmzAejz7V4gQJ58RpA.jpg",
+      "start": "13:30",
+      "slot": "午後のロードショー"
+    },
+    {
+      "id": 763215,
+      "title": "ダムゼル/運命を拓きし者",
+      "year": "2024",
+      "runtime": 110,
+      "poster": "/vE4EmVEE0UedegLds7I3IJbTAvP.jpg",
+      "start": "17:00",
+      "slot": "夕方の映画劇場"
+    },
+    {
+      "id": 324552,
+      "title": "ジョン・ウィック：チャプター2",
+      "year": "2017",
+      "runtime": 122,
+      "poster": "/sU2ZUsTp7OOKm5Kbaey5hVl9tGU.jpg",
+      "start": "21:00",
+      "slot": "夜のロードショー"
+    },
+    {
+      "id": 18329,
+      "title": "ブエノスアイレス",
+      "year": "1997",
+      "runtime": 96,
+      "poster": "/ncQ1fjX1q54jQ3tiGUPl0ny6WpJ.jpg",
+      "start": "23:30",
+      "slot": "深夜映画劇場"
+    }
+  ]
+}
