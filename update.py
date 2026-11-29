@@ -14,7 +14,7 @@ for offset in range(2):
     day=now+datetime.timedelta(days=offset);dest=root/f'{day}.json'
     if dest.exists():
         existing=json.loads(dest.read_text())
-        if offset == 0 or [f['start'] for f in existing['films']]==[f'{h:02}:00' for h in range(0,24,4)]:
+        if offset == 0 or [f['start'] for f in existing['films']]==[f'{h:02}:00' for h in range(0,24,3)]:
             changed=False
             for f in existing['films']:
                 if any(k not in f for k in ('genres','countries','directors','vote_average','vote_count')) and f.get('id'):
@@ -27,7 +27,7 @@ for offset in range(2):
     pages=list(range(1,min(first['total_pages'],40)+1));rng.shuffle(pages)
     for page in pages[:8]:pool.extend((first if page==1 else api('discover/movie',page=page,**params))['results'])
     rng.shuffle(pool);films=[]
-    slots=[(f'{h:02}:00',name,230) for h,name in zip(range(0,24,4),['深夜映画劇場','夜明けの映画劇場','朝の映画劇場','お昼のロードショー','午後のロードショー','夜のロードショー'])]
+    slots=[(f'{h:02}:00',name,170) for h,name in zip(range(0,24,3),['深夜の映画劇場','真夜中の映画劇場','早朝の映画劇場','朝の映画劇場','昼の映画劇場','午後の映画劇場','夕暮れの映画劇場','夜の映画劇場'])]
     for item in pool:
         if item['id'] in used:continue
         start,slot,limit=slots[len(films)]
@@ -35,6 +35,6 @@ for offset in range(2):
         if not 0<(f.get('runtime') or 0)<=limit:continue
         if not any(p['provider_id']==8 for p in f.get('watch/providers',{}).get('results',{}).get('JP',{}).get('flatrate',[])):continue
         films.append(dict(id=f['id'],title=f['title'],year=f.get('release_date','')[:4],runtime=f['runtime'],poster=f.get('poster_path'),start=start,slot=slot,**metadata(f)));used.add(f['id'])
-        if len(films)==6:break
-    if len(films)!=6:raise RuntimeError('Not enough verified films')
+        if len(films)==8:break
+    if len(films)!=8:raise RuntimeError('Not enough verified films')
     dest.write_text(json.dumps({'films':films},ensure_ascii=False,indent=2),encoding='utf-8')
