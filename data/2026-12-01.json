@@ -19,7 +19,9 @@
       ],
       "directors": [
         "ニール・ブロムカンプ"
-      ]
+      ],
+      "vote_average": 6.525,
+      "vote_count": 9999
     },
     {
       "id": 915935,
@@ -39,7 +41,9 @@
       ],
       "directors": [
         "ジュスティーヌ・トリエ"
-      ]
+      ],
+      "vote_average": 7.506,
+      "vote_count": 3610
     },
     {
       "id": 615665,
@@ -58,7 +62,9 @@
       ],
       "directors": [
         "John Whitesell"
-      ]
+      ],
+      "vote_average": 6.954,
+      "vote_count": 2435
     },
     {
       "id": 360920,
@@ -80,7 +86,9 @@
       "directors": [
         "Yarrow Cheney",
         "Scott Mosier"
-      ]
+      ],
+      "vote_average": 6.9,
+      "vote_count": 4602
     },
     {
       "id": 1007757,
@@ -102,7 +110,9 @@
       ],
       "directors": [
         "Nathan Greno"
-      ]
+      ],
+      "vote_average": 8.8,
+      "vote_count": 2319
     },
     {
       "id": 1526650,
@@ -121,7 +131,9 @@
       ],
       "directors": [
         "解孟儒"
-      ]
+      ],
+      "vote_average": 7.152,
+      "vote_count": 66
     }
   ]
 }

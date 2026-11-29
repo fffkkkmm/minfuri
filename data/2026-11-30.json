@@ -20,7 +20,9 @@
       ],
       "directors": [
         "Alexander Woo"
-      ]
+      ],
+      "vote_average": 6.916,
+      "vote_count": 281
     },
     {
       "id": 931102,
@@ -41,7 +43,9 @@
       ],
       "directors": [
         "杨子"
-      ]
+      ],
+      "vote_average": 7.1,
+      "vote_count": 440
     },
     {
       "id": 1062807,
@@ -62,7 +66,9 @@
       ],
       "directors": [
         "片桐崇"
-      ]
+      ],
+      "vote_average": 7.244,
+      "vote_count": 705
     },
     {
       "id": 546554,
@@ -82,7 +88,9 @@
       ],
       "directors": [
         "ライアン・ジョンソン"
-      ]
+      ],
+      "vote_average": 7.843,
+      "vote_count": 14879
     },
     {
       "id": 536115,
@@ -104,7 +112,9 @@
       "directors": [
         "瀬下寛之",
         "静野孔文"
-      ]
+      ],
+      "vote_average": 6.492,
+      "vote_count": 421
     }
   ]
 }
