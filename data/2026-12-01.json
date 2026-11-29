@@ -57,6 +57,9 @@
         9648,
         53,
         18
+      ],
+      "directors_en": [
+        "Grant Singer"
       ]
     },
     {
@@ -126,6 +129,9 @@
         18,
         878,
         12
+      ],
+      "directors_en": [
+        "Steven Spielberg"
       ]
     },
     {
@@ -188,6 +194,9 @@
         14,
         28,
         12
+      ],
+      "directors_en": [
+        "Juan Carlos Fresnadillo"
       ]
     },
     {
@@ -260,6 +269,9 @@
         28,
         53,
         80
+      ],
+      "directors_en": [
+        "Chad Stahelski"
       ]
     },
     {
@@ -319,6 +331,9 @@
       "genre_ids": [
         18,
         10749
+      ],
+      "directors_en": [
+        "Wong Kar-wai"
       ]
     },
     {
@@ -384,6 +399,9 @@
         28,
         18,
         53
+      ],
+      "directors_en": [
+        "Neill Blomkamp"
       ]
     },
     {
@@ -452,6 +470,9 @@
         53,
         9648,
         80
+      ],
+      "directors_en": [
+        "Justine Triet"
       ]
     },
     {
@@ -505,6 +526,9 @@
       "genre_ids": [
         35,
         10749
+      ],
+      "directors_en": [
+        "John Whitesell"
       ]
     }
   ]

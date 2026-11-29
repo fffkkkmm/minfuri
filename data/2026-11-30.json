@@ -73,6 +73,9 @@
         35,
         10751,
         14
+      ],
+      "directors_en": [
+        "Alexander Woo"
       ]
     },
     {
@@ -134,6 +137,9 @@
         28,
         35,
         18
+      ],
+      "directors_en": [
+        "Larry Yang Zi"
       ]
     },
     {
@@ -195,6 +201,9 @@
         35,
         12,
         28
+      ],
+      "directors_en": [
+        "Takashi Katagiri"
       ]
     },
     {
@@ -268,6 +277,9 @@
         35,
         80,
         9648
+      ],
+      "directors_en": [
+        "Rian Johnson"
       ]
     },
     {
@@ -323,6 +335,10 @@
         878,
         28,
         12
+      ],
+      "directors_en": [
+        "Hiroyuki Seshita",
+        "Kobun Shizuno"
       ]
     },
     {
@@ -334,7 +350,7 @@
       "start": "15:00",
       "slot": "午後の映画劇場",
       "vote_average": 7.1,
-      "vote_count": 8997,
+      "vote_count": 8998,
       "genres": [
         "スリラー",
         "アクション",
@@ -387,6 +403,10 @@
         53,
         28,
         80
+      ],
+      "directors_en": [
+        "Bilall Fallah",
+        "Adil El Arbi"
       ]
     },
     {
@@ -458,6 +478,9 @@
         878,
         27,
         53
+      ],
+      "directors_en": [
+        "Galder Gaztelu-Urrutia"
       ]
     },
     {
@@ -527,6 +550,9 @@
         878,
         28,
         12
+      ],
+      "directors_en": [
+        "Kelly Marcel"
       ]
     }
   ]
