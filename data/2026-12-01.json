@@ -1,0 +1,184 @@
+{
+  "films": [
+    {
+      "id": 866463,
+      "title": "レプタイル －蜥蜴－",
+      "year": "2023",
+      "runtime": 136,
+      "poster": "/rlo12k337kJ0cpYGtvcXoJn8gqQ.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "vote_average": 6.665,
+      "vote_count": 1342,
+      "genres": [
+        "犯罪",
+        "謎",
+        "スリラー",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Grant Singer"
+      ]
+    },
+    {
+      "id": 644,
+      "title": "A.I.",
+      "year": "2001",
+      "runtime": 146,
+      "poster": "/5Ujgx3U0AkmzAejz7V4gQJ58RpA.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "vote_average": 7.078,
+      "vote_count": 7022,
+      "genres": [
+        "ドラマ",
+        "サイエンスフィクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "directors": [
+        "スティーヴン・スピルバーグ"
+      ]
+    },
+    {
+      "id": 763215,
+      "title": "ダムゼル/運命を拓きし者",
+      "year": "2024",
+      "runtime": 110,
+      "poster": "/vE4EmVEE0UedegLds7I3IJbTAvP.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "vote_average": 6.969,
+      "vote_count": 3012,
+      "genres": [
+        "ファンタジー",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "ES",
+        "US"
+      ],
+      "directors": [
+        "ファン・カルロス・フレスナディージョ"
+      ]
+    },
+    {
+      "id": 324552,
+      "title": "ジョン・ウィック：チャプター2",
+      "year": "2017",
+      "runtime": 122,
+      "poster": "/sU2ZUsTp7OOKm5Kbaey5hVl9tGU.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "vote_average": 7.347,
+      "vote_count": 14888,
+      "genres": [
+        "アクション",
+        "スリラー",
+        "犯罪"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "チャド・スタエルスキ"
+      ]
+    },
+    {
+      "id": 18329,
+      "title": "ブエノスアイレス",
+      "year": "1997",
+      "runtime": 96,
+      "poster": "/ncQ1fjX1q54jQ3tiGUPl0ny6WpJ.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "vote_average": 7.594,
+      "vote_count": 849,
+      "genres": [
+        "ドラマ",
+        "ロマンス"
+      ],
+      "countries": [
+        "HK",
+        "KR",
+        "JP"
+      ],
+      "directors": [
+        "ウォン・カーウァイ"
+      ]
+    },
+    {
+      "id": 68724,
+      "title": "エリジウム",
+      "year": "2013",
+      "runtime": 109,
+      "poster": "/yDLYr6AuwXeqXSRFABtaKaOqeXK.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "vote_average": 6.525,
+      "vote_count": 9999,
+      "genres": [
+        "サイエンスフィクション",
+        "アクション",
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ニール・ブロムカンプ"
+      ]
+    },
+    {
+      "id": 915935,
+      "title": "落下の解剖学",
+      "year": "2023",
+      "runtime": 151,
+      "poster": "/rwXOCzzad5fPbydyJvECQmK0eHg.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "vote_average": 7.506,
+      "vote_count": 3610,
+      "genres": [
+        "スリラー",
+        "謎",
+        "犯罪"
+      ],
+      "countries": [
+        "FR"
+      ],
+      "directors": [
+        "ジュスティーヌ・トリエ"
+      ]
+    },
+    {
+      "id": 615665,
+      "title": "ホリデーオンリー：とりあえずボッチ回避法？",
+      "year": "2020",
+      "runtime": 104,
+      "poster": "/ciwcDcgBorhH0rF6ejaSVpnRRmh.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "vote_average": 6.954,
+      "vote_count": 2435,
+      "genres": [
+        "コメディ",
+        "ロマンス"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "John Whitesell"
+      ]
+    }
+  ]
+}

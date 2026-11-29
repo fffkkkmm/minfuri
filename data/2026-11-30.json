@@ -1,0 +1,187 @@
+{
+  "films": [
+    {
+      "id": 1117857,
+      "title": "イン・ユア・ドリームズ: 願いがかなうなら",
+      "year": "2025",
+      "runtime": 87,
+      "poster": "/ug0TqgmByPCEYzR9lQWQmyAa7sw.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "vote_average": 6.916,
+      "vote_count": 281,
+      "genres": [
+        "アドベンチャー",
+        "アニメーション",
+        "コメディ",
+        "ファミリー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Alexander Woo"
+      ]
+    },
+    {
+      "id": 931102,
+      "title": "ライド・オン",
+      "year": "2023",
+      "runtime": 126,
+      "poster": "/6uNaURqMPMor9IxHsSA8oT10jWd.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "vote_average": 7.1,
+      "vote_count": 440,
+      "genres": [
+        "アクション",
+        "コメディ",
+        "ドラマ"
+      ],
+      "countries": [
+        "CN",
+        "HK"
+      ],
+      "directors": [
+        "杨子"
+      ]
+    },
+    {
+      "id": 1062807,
+      "title": "劇場版 SPY×FAMILY CODE: White",
+      "year": "2023",
+      "runtime": 110,
+      "poster": "/vhhoEknGGKknvNXyEKXhtuJSIDz.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "vote_average": 7.244,
+      "vote_count": 705,
+      "genres": [
+        "アニメーション",
+        "コメディ",
+        "アドベンチャー",
+        "アクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "片桐崇"
+      ]
+    },
+    {
+      "id": 546554,
+      "title": "ナイブズ・アウト 名探偵と刃の館の秘密",
+      "year": "2019",
+      "runtime": 131,
+      "poster": "/eaGuYK7NqmWNF0hvjotd3Rg1NHE.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "vote_average": 7.843,
+      "vote_count": 14879,
+      "genres": [
+        "コメディ",
+        "犯罪",
+        "謎"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ライアン・ジョンソン"
+      ]
+    },
+    {
+      "id": 536115,
+      "title": "GODZILLA 星を喰う者",
+      "year": "2018",
+      "runtime": 91,
+      "poster": "/2BtRqZT5K7aX8MylA5OxqY9TKsU.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "vote_average": 6.492,
+      "vote_count": 421,
+      "genres": [
+        "アニメーション",
+        "サイエンスフィクション",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "瀬下寛之",
+        "静野孔文"
+      ]
+    },
+    {
+      "id": 38700,
+      "title": "バッドボーイズ フォー・ライフ",
+      "year": "2020",
+      "runtime": 124,
+      "poster": "/sDjobz0oKzY4nya2t9BNA9OUZVN.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "vote_average": 7.1,
+      "vote_count": 8997,
+      "genres": [
+        "スリラー",
+        "アクション",
+        "犯罪"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "アディル・エル・アルビ",
+        "ビラル・ファラー"
+      ]
+    },
+    {
+      "id": 1125510,
+      "title": "プラットフォーム2",
+      "year": "2024",
+      "runtime": 101,
+      "poster": "/jHGgM019xAoy62cKZtDmTxvQlUY.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "vote_average": 5.553,
+      "vote_count": 1540,
+      "genres": [
+        "サイエンスフィクション",
+        "ホラー",
+        "スリラー"
+      ],
+      "countries": [
+        "ES"
+      ],
+      "directors": [
+        "Galder Gaztelu-Urrutia"
+      ]
+    },
+    {
+      "id": 912649,
+      "title": "ヴェノム：ザ・ラストダンス",
+      "year": "2024",
+      "runtime": 109,
+      "poster": "/9fYBXUeXhb7vMaSQdjrBSYZ9O7P.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "vote_average": 6.659,
+      "vote_count": 4709,
+      "genres": [
+        "サイエンスフィクション",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Kelly Marcel"
+      ]
+    }
+  ]
+}
