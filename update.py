@@ -5,11 +5,21 @@ def api(path,**params):
     req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['TMDB_TOKEN'],'accept':'application/json'})
     with urllib.request.urlopen(req,timeout=30) as r:return json.load(r)
 def metadata(f):
-    return dict(vote_average=f.get("vote_average"),vote_count=f.get("vote_count",0),genres=[g['name'] for g in f.get('genres',[])],countries=[c['iso_3166_1'] for c in f.get('production_countries',[])],directors=[c['name'] for c in f.get('credits',{}).get('crew',[]) if c.get('job')=='Director'])
+    return dict(original_title=f.get('original_title'),translations={t['iso_639_1']+'-'+t['iso_3166_1']:t['data']['title'] for t in f.get('translations',{}).get('translations',[]) if t.get('data',{}).get('title')},genre_ids=[g['id'] for g in f.get('genres',[])],vote_average=f.get("vote_average"),vote_count=f.get("vote_count",0),genres=[g['name'] for g in f.get('genres',[])],countries=[c['iso_3166_1'] for c in f.get('production_countries',[])],directors=[c['name'] for c in f.get('credits',{}).get('crew',[]) if c.get('job')=='Director'])
 def details(id):
-    return api('movie/'+str(id),language='ja-JP',append_to_response='watch/providers,credits')
+    return api('movie/'+str(id),language='ja-JP',append_to_response='watch/providers,credits,translations')
+languages=api('configuration/languages')
+langfile=root/'languages.json'
+old=json.loads(langfile.read_text()) if langfile.exists() else {}
+genres=old.get('genres',{})
+for lang in languages:
+    code=lang['iso_639_1']
+    if code not in genres:
+        try: genres[code]={str(g['id']):g['name'] for g in api('genre/movie/list',language=code)['genres']}
+        except Exception as e: print('Genre fallback',code,e)
+langfile.write_text(json.dumps({'languages':languages,'genres':genres},ensure_ascii=False),encoding='utf-8')
 now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
-used={f['id'] for p in root.glob('*.json') for f in json.loads(p.read_text())['films'] if 'id' in f}
+used={f['id'] for p in root.glob('????-??-??.json') for f in json.loads(p.read_text())['films'] if 'id' in f}
 for offset in range(2):
     day=now+datetime.timedelta(days=offset);dest=root/f'{day}.json'
     if dest.exists():
@@ -17,7 +27,7 @@ for offset in range(2):
         if offset == 0 or [f['start'] for f in existing['films']]==[f'{h:02}:00' for h in range(0,24,3)]:
             changed=False
             for f in existing['films']:
-                if any(k not in f for k in ('genres','countries','directors','vote_average','vote_count')) and f.get('id'):
+                if any(k not in f for k in ('genres','countries','directors','vote_average','vote_count','translations','genre_ids','original_title')) and f.get('id'):
                     f.update(metadata(details(f['id'])));changed=True
             if changed:dest.write_text(json.dumps(existing,ensure_ascii=False,indent=2),encoding='utf-8')
             continue
