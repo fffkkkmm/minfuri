@@ -4,11 +4,23 @@ def api(path,**params):
     url='https://api.themoviedb.org/3/'+path+'?'+urllib.parse.urlencode(params)
     req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['TMDB_TOKEN'],'accept':'application/json'})
     with urllib.request.urlopen(req,timeout=30) as r:return json.load(r)
+def metadata(f):
+    return dict(genres=[g['name'] for g in f.get('genres',[])],countries=[c['iso_3166_1'] for c in f.get('production_countries',[])],directors=[c['name'] for c in f.get('credits',{}).get('crew',[]) if c.get('job')=='Director'])
+def details(id):
+    return api('movie/'+str(id),language='ja-JP',append_to_response='watch/providers,credits')
 now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
 used={f['id'] for p in root.glob('*.json') for f in json.loads(p.read_text())['films'] if 'id' in f}
 for offset in range(2):
     day=now+datetime.timedelta(days=offset);dest=root/f'{day}.json'
-    if dest.exists() and (offset == 0 or len(json.loads(dest.read_text())["films"]) == 6):continue
+    if dest.exists():
+        existing=json.loads(dest.read_text())
+        if offset == 0 or [f['start'] for f in existing['films']]==[f'{h:02}:00' for h in range(0,24,4)]:
+            changed=False
+            for f in existing['films']:
+                if 'genres' not in f and f.get('id'):
+                    f.update(metadata(details(f['id'])));changed=True
+            if changed:dest.write_text(json.dumps(existing,ensure_ascii=False,indent=2),encoding='utf-8')
+            continue
     rng=random.Random(str(day));pool=[]
     params=dict(language='ja-JP',watch_region='JP',with_watch_providers=8,with_watch_monetization_types='flatrate',sort_by='popularity.desc',**{'vote_count.gte':20})
     first=api('discover/movie',page=1,**params)
@@ -19,10 +31,10 @@ for offset in range(2):
     for item in pool:
         if item['id'] in used:continue
         start,slot,limit=slots[len(films)]
-        f=api('movie/'+str(item['id']),language='ja-JP',append_to_response='watch/providers')
+        f=details(item['id'])
         if not 0<(f.get('runtime') or 0)<=limit:continue
         if not any(p['provider_id']==8 for p in f.get('watch/providers',{}).get('results',{}).get('JP',{}).get('flatrate',[])):continue
-        films.append(dict(id=f['id'],title=f['title'],year=f.get('release_date','')[:4],runtime=f['runtime'],poster=f.get('poster_path'),start=start,slot=slot));used.add(f['id'])
+        films.append(dict(id=f['id'],title=f['title'],year=f.get('release_date','')[:4],runtime=f['runtime'],poster=f.get('poster_path'),start=start,slot=slot,**metadata(f)));used.add(f['id'])
         if len(films)==6:break
     if len(films)!=6:raise RuntimeError('Not enough verified films')
     dest.write_text(json.dumps({'films':films},ensure_ascii=False,indent=2),encoding='utf-8')
