@@ -1,0 +1,508 @@
+{
+  "films": [
+    {
+      "id": 338970,
+      "title": "トゥームレイダー ファースト・ミッション",
+      "year": "2018",
+      "runtime": 118,
+      "poster": "/kthuuMnc0xaTV6mM01f4NbAVhQE.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Roar Uthaug"
+      ],
+      "original_title": "Tomb Raider",
+      "translations": {
+        "uk-UA": "Розкрадачка гробниць: Лара Крофт",
+        "pt-BR": "Tomb Raider: A Origem",
+        "ru-RU": "Tomb Raider: Лара Крофт",
+        "he-IL": "טומב ריידר",
+        "el-GR": "Tomb Raider: Lara Croft",
+        "ro-RO": "Tomb Raider: Începutul",
+        "bg-BG": "Томб Рейдър: Първа мисия",
+        "zh-TW": "古墓奇兵",
+        "ko-KR": "툼 레이더",
+        "sk-SK": "Tomb Raider",
+        "lv-LV": "Kapeņu izlaupītāja Lara Krofta",
+        "th-TH": "ทูม เรเดอร์",
+        "zh-CN": "古墓丽影：源起之战",
+        "ja-JP": "トゥームレイダー ファースト・ミッション",
+        "lt-LT": "Kapų plėšikė Lara Kroft",
+        "sr-RS": "Пљачкашица Гробница",
+        "es-MX": "Tomb Raider: Las aventuras de Lara Croft",
+        "vi-VN": "Tomb Raider: Huyền Thoại Bắt Đầu",
+        "zh-HK": "盜墓者羅拉",
+        "ka-GE": "სამარხების მძარცველი",
+        "de-AT": "Tomb Raider",
+        "fa-IR": "مهاجم مقبره"
+      },
+      "genre_ids": [
+        28,
+        12
+      ],
+      "vote_average": 6.361,
+      "vote_count": 8665,
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "JP",
+        "US"
+      ],
+      "directors": [
+        "ローアル・ユートハウグ"
+      ]
+    },
+    {
+      "id": 1630423,
+      "title": "愛しのアサシン",
+      "year": "2026",
+      "runtime": 128,
+      "poster": "/b1VNnA0ewb6F0hccCpPpXD8c8oT.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Taweewat Wantha"
+      ],
+      "original_title": "เลือดรักนักฆ่า",
+      "translations": {
+        "en-US": "My Dearest Assassin",
+        "zh-CN": "我的挚爱杀手",
+        "pt-BR": "Meu Querido Assassino",
+        "es-MX": "Sangre asesina",
+        "es-ES": "Sangre asesina",
+        "fr-FR": "My Dearest Assassin",
+        "vi-VN": "Sát Thủ Yêu Dấu",
+        "cs-CZ": "Krev mého srdce",
+        "ko-KR": "친애하는 나의 킬러",
+        "hu-HU": "Akiért a szívem dobog",
+        "tr-TR": "Sevgili Suikastçım",
+        "it-IT": "My Dearest Assassin",
+        "zh-TW": "我的摯愛殺手",
+        "he-IL": "בדם ליבי",
+        "pl-PL": "Łączy nas krew",
+        "ro-RO": "Dragul meu asasin",
+        "ru-RU": "Моя любимая убийца",
+        "zh-HK": "我的摯愛殺手",
+        "el-GR": "Δολοφόνε, Αγάπη μου",
+        "pt-PT": "A Morte Está-lhes no Sangue",
+        "de-DE": "My Dearest Assassin",
+        "ja-JP": "愛しのアサシン"
+      },
+      "genre_ids": [
+        28,
+        18,
+        10749
+      ],
+      "vote_average": 8.527,
+      "vote_count": 328,
+      "genres": [
+        "アクション",
+        "ドラマ",
+        "ロマンス"
+      ],
+      "countries": [
+        "TH"
+      ],
+      "directors": [
+        "ทวีวัฒน์ วันทา"
+      ]
+    },
+    {
+      "id": 11324,
+      "title": "シャッター アイランド",
+      "year": "2010",
+      "runtime": 138,
+      "poster": "/3OTei2FLFQVc9iX9q6A7YMKriy2.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Martin Scorsese"
+      ],
+      "original_title": "Shutter Island",
+      "translations": {
+        "ru-RU": "Остров проклятых",
+        "hu-HU": "Viharsziget",
+        "it-IT": "Shutter Island",
+        "cs-CZ": "Prokletý ostrov",
+        "fi-FI": "Suljettu saari",
+        "tr-TR": "Zindan Adası",
+        "zh-CN": "禁闭岛",
+        "nl-NL": "Shutter Island",
+        "pl-PL": "Wyspa tajemnic",
+        "sk-SK": "Prekliaty ostrov",
+        "th-TH": "เกาะนรกซ่อนทมิฬ",
+        "he-IL": "שאטר איילנד",
+        "el-GR": "Το Νησί των Καταραμένων",
+        "lv-LV": "Slēgtā sala",
+        "lt-LT": "Kuždesių sala",
+        "et-EE": "Suletud saar",
+        "uk-UA": "Острів проклятих",
+        "fa-IR": "جزیره شاتر",
+        "ko-KR": "셔터 아일랜드",
+        "ja-JP": "シャッター アイランド",
+        "zh-TW": "隔離島",
+        "pt-BR": "Ilha do Medo",
+        "sl-SI": "Zlovešči otok",
+        "bg-BG": "Злокобен остров",
+        "es-MX": "La Isla Siniestra",
+        "sr-RS": "Затворено острво",
+        "zh-HK": "不赦島",
+        "hr-HR": "Otok Shutter",
+        "vi-VN": "Đảo Kinh Hoàng",
+        "ar-SA": "جزيرة شاتر",
+        "ka-GE": "შეშლილთა კუნძული",
+        "eu-ES": "Shutter Island"
+      },
+      "genre_ids": [
+        18,
+        53,
+        9648
+      ],
+      "vote_average": 8.2,
+      "vote_count": 26918,
+      "genres": [
+        "ドラマ",
+        "スリラー",
+        "謎"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "マーティン・スコセッシ"
+      ]
+    },
+    {
+      "id": 826510,
+      "title": "ハロルドとむらさきのクレヨン",
+      "year": "2024",
+      "runtime": 90,
+      "poster": "/qtW6bWUEqfPLaD6KnetIlSG4adf.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Carlos Saldanha"
+      ],
+      "original_title": "Harold and the Purple Crayon",
+      "translations": {
+        "es-ES": "Harold y el lápiz mágico",
+        "de-DE": "Harold und die Zauberkreide",
+        "fr-FR": "Harold et le crayon magique",
+        "pt-BR": "Harold e o Lápis Mágico",
+        "cs-CZ": "Harold a kouzelná pastelka",
+        "th-TH": "แฮโรลด์กับสีเทียนมหัศจรรย์",
+        "ko-KR": "해럴드와 마법 크레용",
+        "pl-PL": "Harold i magiczna kredka",
+        "vi-VN": "Harold và Cây Bút Phép Thuật",
+        "es-MX": "Harold y su crayón mágico",
+        "ka-GE": "ჰაროლდი და მეწამული ფანქარი",
+        "uk-UA": "Гарольд і магічний олівець",
+        "it-IT": "Il magico mondo di Harold",
+        "sk-SK": "Harold a čarovná pastelka",
+        "ru-RU": "Гарольд и волшебный мелок",
+        "ca-ES": "Harold i el llapis màgic",
+        "zh-CN": "神笔冒险家",
+        "tr-TR": "Harold ve Mor Tebeşir",
+        "he-IL": "עיפרון הקסם",
+        "nl-NL": "Harold en het magische paarse krijtje",
+        "zh-TW": "阿羅有枝彩色筆",
+        "hu-HU": "Harold és a varázsceruza",
+        "lt-LT": "Haroldas ir magiškoji kreidelė",
+        "fr-CA": "Harold et le crayon violet",
+        "bg-BG": "Харолд и лилавият пастел",
+        "sv-SE": "Harald och den magiska kritan",
+        "hr-HR": "Harold i ljubičasta kreda",
+        "ro-RO": "Harold și creionul fermecat",
+        "fa-IR": "هارولد و مداد رنگی بنفش",
+        "da-DK": "Harald og den magiske blyant",
+        "pt-PT": "Harold e o Lápis Mágico",
+        "el-GR": "Ο Χάρολντ και ο Μαγικός Μαρκαδόρος",
+        "ja-JP": "ハロルドとむらさきのクレヨン",
+        "et-EE": "Harold ja võlukriit",
+        "zh-HK": "阿羅有枝彩色筆",
+        "lv-LV": "Haralds un burvju krītiņš"
+      },
+      "genre_ids": [
+        10751,
+        35,
+        12,
+        14
+      ],
+      "vote_average": 6.548,
+      "vote_count": 399,
+      "genres": [
+        "ファミリー",
+        "コメディ",
+        "アドベンチャー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Carlos Saldanha"
+      ]
+    },
+    {
+      "id": 572154,
+      "title": "青春ブタ野郎はゆめみる少女の夢を見ない",
+      "year": "2019",
+      "runtime": 90,
+      "poster": "/2Tpyv4cwwyE2xV9bqx7DOWnUCZ5.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Soichi Masui"
+      ],
+      "original_title": "青春ブタ野郎はゆめみる少女の夢を見ない",
+      "translations": {
+        "en-US": "Rascal Does Not Dream of a Dreaming Girl",
+        "es-ES": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
+        "fr-FR": "Rascal Does Not Dream of a Dreaming Girl",
+        "ko-KR": "청춘 돼지는 꿈꾸는 소녀의 꿈을 꾸지 않는다",
+        "zh-CN": "青春猪头少年不会梦到怀梦美少女",
+        "pt-BR": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
+        "zh-TW": "青春豬頭少年不會夢到懷夢美少女",
+        "es-MX": "Rascal Does Not Dream of a Dreaming Girl",
+        "uk-UA": "Негідники не мріють про мрійливу дівчину",
+        "it-IT": "Rascal Does Not Dream of a Dreaming Girl",
+        "vi-VN": "Hội Chứng Tuổi Thanh Xuân",
+        "tr-TR": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
+        "de-DE": "Rascal Does Not Dream of a Dreaming Girl",
+        "pt-PT": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
+        "ru-RU": "Этому глупому свину и не снилась девочка-зайка",
+        "th-TH": "เรื่องฝันปั่นป่วยของผมกับรุ่นพี่บันนี่เกิร์ล เดอะ มูฟวี่",
+        "zh-HK": "青春豬頭少年不會夢到懷夢美少女",
+        "cs-CZ": "Rascal Does Not Dream of a Dreaming Girl",
+        "he-IL": "הפרחח הצעיר לא חולם על נערת החלומות",
+        "pl-PL": "Rascal Does Not Dream of a Dreaming Girl",
+        "el-GR": "Rascal Does Not Dream of a Dreaming Girl"
+      },
+      "genre_ids": [
+        16,
+        10749,
+        18,
+        14
+      ],
+      "vote_average": 8.222,
+      "vote_count": 625,
+      "genres": [
+        "アニメーション",
+        "ロマンス",
+        "ドラマ",
+        "ファンタジー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "増井壮一"
+      ]
+    },
+    {
+      "id": 10719,
+      "title": "エルフ 〜サンタの国からやってきた〜",
+      "year": "2003",
+      "runtime": 97,
+      "poster": "/GCH1HL7dzvvNzylhgy4KEYOZzo.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Jon Favreau"
+      ],
+      "original_title": "Elf",
+      "translations": {
+        "de-DE": "Buddy - Der Weihnachtself",
+        "it-IT": "Elf - Un elfo di nome Buddy",
+        "fr-FR": "Elfe",
+        "ru-RU": "Эльф",
+        "hu-HU": "Mi a manó",
+        "is-IS": "Álfur",
+        "pt-PT": "Elf - O Falso Duende",
+        "el-GR": "Το Ξωτικό των Χριστουγέννων",
+        "zh-CN": "圣诞精灵",
+        "cs-CZ": "Vánoční skřítek",
+        "he-IL": "קטן עליו",
+        "pt-BR": "Um Duende em Nova York",
+        "ro-RO": "Elful",
+        "ko-KR": "엘프",
+        "bg-BG": "Елф",
+        "fr-CA": "Le lutin",
+        "uk-UA": "Ельф",
+        "es-MX": "Elf, el duende",
+        "lt-LT": "Elfas",
+        "sl-SI": "Škrat",
+        "hr-HR": "Vilenjak",
+        "vi-VN": "Chàng Tiên Đáng Yêu",
+        "ja-JP": "エルフ 〜サンタの国からやってきた〜",
+        "th-TH": "ปาฏิหาริย์เทวดาตัวบิ๊ก",
+        "ka-GE": "ელფი",
+        "et-EE": "Päkapikk",
+        "zh-HK": "聖誕精靈",
+        "zh-TW": "精靈總動員",
+        "sk-SK": "Vianočný škriatok",
+        "lv-LV": "Elfs",
+        "sr-RS": "Вилењак",
+        "be-BY": "Эльф"
+      },
+      "genre_ids": [
+        35,
+        10751,
+        14
+      ],
+      "vote_average": 6.674,
+      "vote_count": 4812,
+      "genres": [
+        "コメディ",
+        "ファミリー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ジョン・ファヴロー"
+      ]
+    },
+    {
+      "id": 675445,
+      "title": "パウ・パトロール ザ・ムービー",
+      "year": "2021",
+      "runtime": 87,
+      "poster": "/anTHIkxIMcGBi5t6FSW7OmYqlQS.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Cal Brunker"
+      ],
+      "original_title": "PAW Patrol: The Movie",
+      "translations": {
+        "fr-FR": "La Pat' Patrouille : Le Film",
+        "ru-RU": "Щенячий патруль в кино",
+        "ja-JP": "パウ・パトロール ザ・ムービー",
+        "cs-CZ": "Tlapková patrola ve filmu",
+        "fi-FI": "Ryhmä Hau - elokuva",
+        "pt-BR": "Patrulha Canina: O Filme",
+        "he-IL": "מפרץ ההרפתקאות: הסרט",
+        "zh-CN": "汪汪队立大功大电影",
+        "sk-SK": "Labková Patrola vo filme",
+        "pl-PL": "Psi Patrol: Film",
+        "hu-HU": "Mancs őrjárat: A film",
+        "uk-UA": "Щенячий патруль у кіно",
+        "fr-CA": "La Pat' Patrouille : Le film",
+        "hr-HR": "Psići u ophodnji: Film",
+        "ko-KR": "퍼피 구조대 더 무비",
+        "tr-TR": "PAW Patrol Filmi",
+        "nl-NL": "Paw Patrol: De Film",
+        "zh-HK": "汪汪隊立大功大電影",
+        "es-ES": "La patrulla canina: La película",
+        "de-DE": "Paw Patrol: Der Kinofilm",
+        "lt-LT": "Šunyčiai patruliai. Filmas",
+        "es-MX": "PAW Patrol: La película",
+        "it-IT": "PAW Patrol - Il film",
+        "no-NO": "PAW Patrol: Filmen",
+        "lv-LV": "Ķepu patruļa: Filma",
+        "vi-VN": "PAW Patrol: Đội Đặc Nhiệm Siêu Đẳng",
+        "sv-SE": "Paw Patrol - filmen",
+        "el-GR": "PAW Patrol: Η Ταινία",
+        "zh-TW": "汪汪隊立大功電影版",
+        "et-EE": "Käpapatrulli film",
+        "pt-PT": "Patrulha Pata - O Filme",
+        "da-DK": "PAW Patrol - Filmen",
+        "th-TH": "ขบวนการเจ้าตูบสี่ขา เดอะมูฟวี่",
+        "ro-RO": "Patrula cățelușilor: Filmul",
+        "ka-GE": "ლეკვების პატრული: ფილმი",
+        "ar-SA": "دورية المخالب: الفيلم",
+        "sl-SI": "Tačke na patrulji: Film",
+        "bg-BG": "Пес патрул: Филмът",
+        "de-AT": "Paw Patrol: Der Kinofilm",
+        "de-CH": "Paw Patrol: Der Kinofilm",
+        "zh-SG": "汪汪队立大功大电影",
+        "nl-BE": "Paw Patrol: De film",
+        "ar-AE": "دورية المخالب: الفيلم",
+        "hi-IN": "Paw Patrol: द मूवी",
+        "nb-NO": "PAW Patrol: Filmen",
+        "nn-NN": "PAW Patrol: Filmen",
+        "is-IS": "Hvolpasveitin: Bíómyndin",
+        "si-LK": "පුංචි සුනඛයෝ"
+      },
+      "genre_ids": [
+        28,
+        12,
+        16,
+        35,
+        10751
+      ],
+      "vote_average": 7.307,
+      "vote_count": 1309,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "アニメーション",
+        "コメディ",
+        "ファミリー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Cal Brunker"
+      ]
+    },
+    {
+      "id": 1151272,
+      "title": "シラート",
+      "year": "2025",
+      "runtime": 115,
+      "poster": "/wcJ4lx6arqF3WsjUmXmeGR65wOB.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Óliver Laxe"
+      ],
+      "original_title": "Sirāt",
+      "translations": {
+        "fr-FR": "Sirāt",
+        "es-ES": "Sirat: Trance en el desierto",
+        "ko-KR": "시라트",
+        "zh-CN": "接近终点",
+        "ca-ES": "Sirat",
+        "ru-RU": "Сират",
+        "hr-HR": "Sirat",
+        "uk-UA": "Сират",
+        "zh-TW": "穿越地獄之門",
+        "es-MX": "Sirat: Trance en el desierto",
+        "tr-TR": "Sırat",
+        "th-TH": "ซีรอต ฝ่าถนนโลกันตร์",
+        "zh-HK": "末世狂沙",
+        "bg-BG": "Сират",
+        "lv-LV": "Sirāts",
+        "it-IT": "Sirāt",
+        "cs-CZ": "Sirat",
+        "ja-JP": "シラート",
+        "vi-VN": "Sirat: Chuyến Đi Bão Cát",
+        "lt-LT": "Siratas",
+        "hu-HU": "Tánc a sivatagban"
+      },
+      "genre_ids": [
+        18,
+        53
+      ],
+      "vote_average": 6.778,
+      "vote_count": 825,
+      "genres": [
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "ES",
+        "FR"
+      ],
+      "directors": [
+        "オリベル・ラシェ"
+      ]
+    }
+  ]
+}
