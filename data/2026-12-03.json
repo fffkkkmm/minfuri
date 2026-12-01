@@ -1,0 +1,541 @@
+{
+  "broadcast_start": 9,
+  "films": [
+    {
+      "id": 77950,
+      "title": "ターボ",
+      "year": "2013",
+      "runtime": 96,
+      "poster": "/krQzhjv4yeMenTK3nR6Efwlvh3Z.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "David Soren"
+      ],
+      "original_title": "Turbo",
+      "translations": {
+        "de-DE": "Turbo - Kleine Schnecke, großer Traum",
+        "hu-HU": "Turbó",
+        "es-ES": "Turbo",
+        "fr-FR": "Turbo",
+        "ru-RU": "Турбо",
+        "el-GR": "Τούρμπο",
+        "th-TH": "เทอร์โบ",
+        "zh-CN": "极速蜗牛",
+        "sk-SK": "Turbo",
+        "uk-UA": "Турбо",
+        "cs-CZ": "Turbo",
+        "pl-PL": "Turbo",
+        "ko-KR": "터보",
+        "he-IL": "טורבו",
+        "ro-RO": "Turbo",
+        "pt-BR": "Turbo",
+        "bs-BS": "Turbo",
+        "bg-BG": "Турбо",
+        "sr-RS": "Турбо",
+        "es-MX": "Turbo",
+        "zh-TW": "渦輪方程式",
+        "ja-JP": "ターボ",
+        "lv-LV": "Turbo",
+        "fa-IR": "توربو",
+        "lt-LT": "Turbo",
+        "et-EE": "Turbo",
+        "zh-HK": "極速 TURBO",
+        "sl-SI": "Turbo",
+        "ar-SA": "تيربو",
+        "vi-VN": "Turbo: Tay Đua Siêu Tốc",
+        "ka-GE": "ტურბო",
+        "hi-IN": "टर्बो",
+        "is-IS": "Túrbó"
+      },
+      "genre_ids": [
+        16,
+        10751
+      ],
+      "vote_average": 6.296,
+      "vote_count": 3876,
+      "genres": [
+        "アニメーション",
+        "ファミリー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "David Soren"
+      ]
+    },
+    {
+      "id": 491584,
+      "title": "バーニング 劇場版",
+      "year": "2018",
+      "runtime": 148,
+      "poster": "/aDpO4bpbdaWFxnIZkrGMr3GQS9A.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Lee Chang-dong"
+      ],
+      "original_title": "버닝",
+      "translations": {
+        "en-US": "Burning",
+        "es-ES": "Burning",
+        "it-IT": "Burning - L'amore brucia",
+        "fr-FR": "Burning",
+        "ru-RU": "Пылающий",
+        "zh-CN": "燃烧",
+        "da-DK": "Burning",
+        "he-IL": "בערה",
+        "pt-BR": "Em Chamas",
+        "hu-HU": "Gyújtogatók",
+        "tr-TR": "Şüphe",
+        "zh-TW": "燃燒烈愛",
+        "zh-HK": "燒失樂園",
+        "pl-PL": "Płomienie",
+        "el-GR": "Το Παιχνίδι με τη Φωτιά",
+        "uk-UA": "Спалення",
+        "sv-SE": "Bränd",
+        "hr-HR": "Izgaranje",
+        "de-DE": "Burning",
+        "ja-JP": "バーニング 劇場版",
+        "lv-LV": "Dedzināšana",
+        "pt-PT": "Em Chamas",
+        "ro-RO": "În flăcări",
+        "sr-RS": "Изгарање",
+        "nl-NL": "Beoning",
+        "es-MX": "Burning",
+        "bg-BG": "Изпепеляване",
+        "cs-CZ": "Vzplanutí",
+        "vi-VN": "Thiêu Đốt",
+        "ca-ES": "Burning",
+        "lt-LT": "Degantis",
+        "th-TH": "มือเพลิง",
+        "sl-SI": "Požiganje",
+        "fa-IR": "سوختن"
+      },
+      "genre_ids": [
+        9648,
+        18,
+        53
+      ],
+      "vote_average": 7.383,
+      "vote_count": 1946,
+      "genres": [
+        "謎",
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "KR",
+        "JP"
+      ],
+      "directors": [
+        "イ・チャンドン"
+      ]
+    },
+    {
+      "id": 993710,
+      "title": "バック・イン・アクション",
+      "year": "2025",
+      "runtime": 114,
+      "poster": "/ApWyKLSknUPtnCtF6yT3fEIHXYI.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Seth Gordon"
+      ],
+      "original_title": "Back in Action",
+      "translations": {
+        "ko-KR": "백 인 액션",
+        "es-ES": "De vuelta a la acción",
+        "pt-PT": "De Volta à Ação",
+        "pt-BR": "De Volta à Ação",
+        "th-TH": "สายลับกลับมาลุย",
+        "vi-VN": "Tình báo tái xuất",
+        "ru-RU": "Снова в деле",
+        "zh-CN": "隐谍再出山",
+        "es-MX": "De vuelta a la acción",
+        "uk-UA": "Знову в дії",
+        "cs-CZ": "Návrat do akce",
+        "pl-PL": "Znowu w akcji",
+        "hr-HR": "Opet u akciji",
+        "hu-HU": "Újra akcióban",
+        "ro-RO": "Înapoi în acțiune",
+        "ar-AE": "العودة إلى الميدان",
+        "ar-SA": "العودة إلى الميدان",
+        "zh-HK": "間諜夫妻再出山",
+        "zh-SG": "隐谍再出山",
+        "zh-TW": "特務再出發",
+        "fr-CA": "Retour en force",
+        "el-GR": "Πίσω στη Δράση",
+        "he-IL": "חוזרים לעניינים",
+        "hi-IN": "बैक इन ऐक्शन",
+        "ja-JP": "バック・イン・アクション",
+        "fa-IR": "بازگشت به مبارزه",
+        "bg-BG": "Обратно в играта",
+        "lt-LT": "Atgal į darbą",
+        "ka-GE": "კვლავ საქმეში",
+        "eu-ES": "Berriro Egurrean",
+        "sk-SK": "Návrat do akcie",
+        "ur-PK": "بیک ان ایکشن"
+      },
+      "genre_ids": [
+        28,
+        35
+      ],
+      "vote_average": 6.402,
+      "vote_count": 1640,
+      "genres": [
+        "アクション",
+        "コメディ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "セス・ゴードン"
+      ]
+    },
+    {
+      "id": 454640,
+      "title": "アングリーバード2",
+      "year": "2019",
+      "runtime": 97,
+      "poster": "/1TXDtihrP5zvsW1ViEc1rCHwcEB.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Thurop Van Orman"
+      ],
+      "original_title": "The Angry Birds Movie 2",
+      "translations": {
+        "fr-FR": "Angry Birds : Copains comme cochons",
+        "de-DE": "Angry Birds 2 - Der Film",
+        "es-ES": "Angry Birds 2: La película",
+        "bg-BG": "Angry Birds: Филмът 2",
+        "ru-RU": "Angry Birds 2 в кино",
+        "tr-TR": "Angry Birds Filmi 2",
+        "ko-KR": "앵그리 버드 2: 독수리 왕국의 침공",
+        "pt-BR": "Angry Birds 2: O Filme",
+        "hu-HU": "Angry Birds 2 - A film",
+        "uk-UA": "Angry Birds у кіно 2",
+        "el-GR": "Angry Birds: Η Ταινία 2",
+        "da-DK": "Angry Birds 2 - Filmen",
+        "it-IT": "Angry Birds 2 - Nemici amici per sempre",
+        "sk-SK": "Angry Birds vo filme 2",
+        "zh-CN": "愤怒的小鸟2",
+        "sr-RS": "Љуте птице 2",
+        "cs-CZ": "Angry Birds ve filmu 2",
+        "ca-ES": "Angry Birds 2: La pel·lícula",
+        "lt-LT": "Piktieji paukščiai. Filmas 2",
+        "nl-NL": "Angry Birds: De Film 2",
+        "es-MX": "Angry Birds 2: la película",
+        "he-IL": "אנגרי בירדס הסרט 2",
+        "th-TH": "แองกรี้เบิร์ด เดอะ มูวี่ 2",
+        "fr-CA": "Angry Birds le film 2",
+        "pl-PL": "Angry Birds: Film 2",
+        "fa-IR": "پرندگان خشمگین ۲",
+        "zh-HK": "憤怒鳥大電影 2",
+        "zh-TW": "憤怒鳥玩電影2：冰的啦！",
+        "pt-PT": "Angry Birds 2 - O Filme",
+        "hr-HR": "Angry Birds film 2",
+        "lv-LV": "Dusmīgie putni. Filma 2",
+        "vi-VN": "Những Chú Chim Giận Dữ 2",
+        "ja-JP": "アングリーバード2",
+        "sl-SI": "Angry Birds Film 2",
+        "ka-GE": "ბრაზიანი ჩიტები 2",
+        "ro-RO": "Angry Birds: Filmul 2",
+        "de-AT": "Angry Birds 2 – Der Film",
+        "de-CH": "Angry Birds 2 – Der Film",
+        "hi-IN": "द ऐंग्री बर्ड्स मूवी 2",
+        "nl-BE": "Angry Birds: De Film 2",
+        "fi-FI": "Angry Birds 2 -Elokuva",
+        "ar-SA": "الطيور الغاضبة 2",
+        "ar-AE": "فيلم الطيور الغاضبة 2",
+        "zh-SG": "愤怒的小鸟2",
+        "et-EE": "Angry Birds 2: Kurjad linnud. Film",
+        "is-IS": "Angry Birds myndin 2"
+      },
+      "genre_ids": [
+        16,
+        12,
+        35,
+        10751,
+        28
+      ],
+      "vote_average": 7.043,
+      "vote_count": 2001,
+      "genres": [
+        "アニメーション",
+        "アドベンチャー",
+        "コメディ",
+        "ファミリー",
+        "アクション"
+      ],
+      "countries": [
+        "FI",
+        "US"
+      ],
+      "directors": [
+        "Thurop Van Orman"
+      ]
+    },
+    {
+      "id": 9480,
+      "title": "デアデビル",
+      "year": "2003",
+      "runtime": 103,
+      "poster": "/x8dPTzjEeal1KQb5TwmmF4OoGUK.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Mark Steven Johnson"
+      ],
+      "original_title": "Daredevil",
+      "translations": {
+        "pt-PT": "Demolidor - O Homem Sem Medo",
+        "el-GR": "Daredevil",
+        "ru-RU": "Сорвиголова",
+        "hu-HU": "Daredevil, a fenegyerek",
+        "he-IL": "דרדוויל",
+        "tr-TR": "Korkusuz",
+        "zh-CN": "夜魔侠",
+        "ja-JP": "デアデビル",
+        "uk-UA": "Шибайголова",
+        "ko-KR": "데어데블",
+        "pt-BR": "Demolidor: O Homem Sem Medo",
+        "bg-BG": "Дявол на доброто",
+        "zh-TW": "夜魔俠",
+        "sk-SK": "Daredevil",
+        "es-MX": "Daredevil: El Hombre sin Miedo",
+        "et-EE": "Daredevil - kartmatu tasuja",
+        "fi-FI": "Daredevil - mies vailla pelkoa",
+        "is-IS": "Ofurhuginn",
+        "lt-LT": "Drąsiaširdis",
+        "sr-RS": "Дердевил",
+        "th-TH": "แดร์เดฟเวิล มนุษย์อหังการ",
+        "vi-VN": "Hiệp Sĩ Mù",
+        "fa-IR": "بی‌باک",
+        "zh-HK": "夜魔俠",
+        "ka-GE": "თავზეხელაღებული"
+      },
+      "genre_ids": [
+        14,
+        28
+      ],
+      "vote_average": 5.301,
+      "vote_count": 5706,
+      "genres": [
+        "ファンタジー",
+        "アクション"
+      ],
+      "countries": [
+        "CH",
+        "US"
+      ],
+      "directors": [
+        "Mark Steven Johnson"
+      ]
+    },
+    {
+      "id": 537996,
+      "title": "バスターのバラード",
+      "year": "2018",
+      "runtime": 132,
+      "poster": "/bUkBQzSrz5xyHeqSlzKCjWsnBZw.jpg",
+      "start": "24:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "original_title": "The Ballad of Buster Scruggs",
+      "translations": {
+        "de-DE": "The Ballad of Buster Scruggs",
+        "ru-RU": "Баллада Бастера Скраггса",
+        "ko-KR": "카우보이의 노래",
+        "tr-TR": "Batı Vahşi Hikayeleri",
+        "es-ES": "La balada de Buster Scruggs",
+        "fr-FR": "La Ballade de Buster Scruggs",
+        "pt-BR": "A Balada de Buster Scruggs",
+        "it-IT": "La ballata di Buster Scruggs",
+        "cs-CZ": "Balada o Busteru Scruggsovi",
+        "pl-PL": "Ballada o Busterze Scruggsie",
+        "el-GR": "Η Μπαλάντα του Μπάστερ Σκραγκς",
+        "zh-CN": "巴斯特·斯克鲁格斯的歌谣",
+        "pt-PT": "A Balada de Buster Scruggs",
+        "zh-TW": "西部老巴的故事",
+        "bg-BG": "Балада за Бъстър Скръгс",
+        "he-IL": "הבלדה על באסטר סקראגס",
+        "es-MX": "La Balada de Buster Scruggs",
+        "hu-HU": "Buster Scruggs balladája",
+        "uk-UA": "Балада про Бастера Скраґґса",
+        "zh-HK": "細説當年話西部",
+        "sl-SI": "Balada Busterja Scruggsa",
+        "ja-JP": "バスターのバラード",
+        "ka-GE": "ბასტერ სკრაგზის ბალადა",
+        "th-TH": "ลำนำของบัสเตอร์ สกรั๊กส์",
+        "hr-HR": "Balada Bustera Scruggsa",
+        "vi-VN": "Bản Ballad Của Buster Scruggs",
+        "sk-SK": "Balada o Busterovi Scruggsovi",
+        "lt-LT": "Laukinių Vakarų istorijos",
+        "fr-CA": "La ballade de Buster Scruggs",
+        "lv-LV": "Balāde par Basteru Skragsu"
+      },
+      "genre_ids": [
+        37,
+        35
+      ],
+      "vote_average": 7.128,
+      "vote_count": 4666,
+      "genres": [
+        "西洋",
+        "コメディ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ジョエル・コーエン",
+        "イーサン・コーエン"
+      ]
+    },
+    {
+      "id": 633515,
+      "title": "スヘルデの戦い",
+      "year": "2021",
+      "runtime": 126,
+      "poster": "/nnbu5MRpOKWSzhVRc9DS1HuIeMs.jpg",
+      "start": "27:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Matthijs van Heijningen Jr."
+      ],
+      "original_title": "De Slag om de Schelde",
+      "translations": {
+        "en-US": "The Forgotten Battle",
+        "ko-KR": "더 포가튼 배틀",
+        "fr-FR": "La Bataille de l'Escaut",
+        "es-ES": "La batalla olvidada",
+        "it-IT": "La battaglia dimenticata",
+        "pt-BR": "A Batalha Esquecida",
+        "he-IL": "הקרב הנשכח",
+        "ru-RU": "Битва на Шельде",
+        "uk-UA": "Забута битва",
+        "tr-TR": "Kayıp Savaş",
+        "hu-HU": "Az elfelejtett háború",
+        "pl-PL": "Zapomniana bitwa",
+        "vi-VN": "Trận chiến sông Scheldt",
+        "zh-CN": "被遗忘的战役",
+        "cs-CZ": "Bitva v ústí Šeldy",
+        "fr-CA": "La Bataille de l'Escaut",
+        "es-MX": "La batalla olvidada",
+        "de-DE": "Die Schlacht um die Schelde",
+        "sv-SE": "Slaget vid Schelde",
+        "zh-TW": "被遺忘的戰役",
+        "fi-FI": "Schelden taistelu",
+        "el-GR": "Η Ξεχασμένη Μάχη",
+        "bg-BG": "Битката при Шелд",
+        "lt-LT": "Šeldo mūšis",
+        "ro-RO": "Lupta uitată",
+        "hr-HR": "Bitka za Scheldu",
+        "ja-JP": "スヘルデの戦い",
+        "my-MY": "The Forgotten Battle",
+        "sl-SI": "Pozabljena bitka",
+        "sk-SK": "Bitka v ústí Šeldy",
+        "zh-HK": "被遺忘的戰役",
+        "ar-SA": "المعركة المنسية",
+        "ar-AE": "المعركة المنسية",
+        "zh-SG": "被遗忘的战役",
+        "hi-IN": "The Forgotten Battle",
+        "ms-MY": "The Forgotten Battle",
+        "no-NO": "Slaget ved Schelde",
+        "da-DK": "Slaget ved Schelde",
+        "id-ID": "The Forgotten Battle",
+        "tl-PH": "The Forgotten Battle",
+        "th-TH": "สงครามที่ถูกลืม",
+        "pt-PT": "A Batalha Esquecida"
+      },
+      "genre_ids": [
+        10752,
+        36,
+        18
+      ],
+      "vote_average": 7.076,
+      "vote_count": 821,
+      "genres": [
+        "戦争",
+        "履歴",
+        "ドラマ"
+      ],
+      "countries": [
+        "NL",
+        "BE"
+      ],
+      "directors": [
+        "Matthijs van Heijningen Jr."
+      ]
+    },
+    {
+      "id": 1001414,
+      "title": "フィアー・ストリート: プロムクイーン",
+      "year": "2025",
+      "runtime": 90,
+      "poster": "/65f6SzSFbMdds0dYXgkUJhsbaA0.jpg",
+      "start": "30:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Matt Palmer"
+      ],
+      "original_title": "Fear Street: Prom Queen",
+      "translations": {
+        "ko-KR": "피어 스트리트: 프롬 퀸",
+        "fr-FR": "Fear Street : Prom Queen",
+        "es-MX": "La calle del terror: La reina del baile",
+        "uk-UA": "Вулиця страху: Королева випускного",
+        "ru-RU": "Улица страха: Королева красоты",
+        "pt-BR": "Rua do Medo: Rainha do Baile",
+        "zh-CN": "恐惧街：舞会王后",
+        "es-ES": "La calle del terror: La reina del baile",
+        "th-TH": "ถนนอาถรรพ์: ราชินีงานพรอม",
+        "hu-HU": "A félelem utcája: A bálkirálynő",
+        "tr-TR": "Korku Sokağı: Mezuniyet Balosu",
+        "cs-CZ": "Ulice strachu: Královna plesu",
+        "zh-TW": "恐懼大街：舞會王后",
+        "he-IL": "רחוב הפחד: מלכת הנשף",
+        "ar-SA": "شارع الخوف: ملكة الحفل الراقص",
+        "vi-VN": "Phố Fear: Nữ hoàng dạ hội",
+        "pl-PL": "Ulica Strachu: Królowa balu",
+        "ar-AE": "شارع الخوف: ملكة الحفل الراقص",
+        "zh-HK": "恐懼大街：舞會王后",
+        "zh-SG": "恐惧街：舞会王后",
+        "hr-HR": "Ulica straha: Kraljica maturalne zabave",
+        "fr-CA": "Fear Street : La reine du bal",
+        "el-GR": "Οδός Τρόμου: Η Βασίλισσα του Χορού",
+        "hi-IN": "फ़ीयर स्ट्रीट: प्रॉम क्वीन",
+        "ja-JP": "フィアー・ストリート: プロムクイーン",
+        "pt-PT": "Fear Street: Prom Queen",
+        "ro-RO": "Străzile groazei: Regina balului",
+        "bg-BG": "Улица на страха: Кралицата на бала",
+        "ka-GE": "შიშის ქუჩა: გამოსაშვების დედოფალი",
+        "lt-LT": "Baimės gatvė: Išleistuvių karalienė"
+      },
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "vote_average": 5.299,
+      "vote_count": 634,
+      "genres": [
+        "ホラー",
+        "謎"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Matt Palmer"
+      ]
+    }
+  ]
+}

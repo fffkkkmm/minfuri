@@ -1,211 +1,6 @@
 {
+  "broadcast_start": 9,
   "films": [
-    {
-      "id": 1117857,
-      "title": "イン・ユア・ドリームズ: 願いがかなうなら",
-      "year": "2025",
-      "runtime": 87,
-      "poster": "/ug0TqgmByPCEYzR9lQWQmyAa7sw.jpg",
-      "start": "00:00",
-      "slot": "深夜の映画劇場",
-      "vote_average": 6.916,
-      "vote_count": 281,
-      "genres": [
-        "アドベンチャー",
-        "アニメーション",
-        "コメディ",
-        "ファミリー",
-        "ファンタジー"
-      ],
-      "countries": [
-        "US"
-      ],
-      "directors": [
-        "Alexander Woo"
-      ],
-      "original_title": "In Your Dreams",
-      "translations": {
-        "es-ES": "En sueños",
-        "es-MX": "En sueños",
-        "pt-BR": "Nos Seus Sonhos",
-        "fr-CA": "Dans tes rêves",
-        "hr-HR": "Samo sanjaj",
-        "cs-CZ": "Jen ve snu",
-        "da-DK": "I dine drømme",
-        "fi-FI": "Toiveunissa",
-        "fr-FR": "Dans tes rêves",
-        "de-DE": "In Your Dreams - Im Traum ist alles möglich",
-        "el-GR": "Κάνε Όνειρα",
-        "zh-HK": "童夢大冒險",
-        "hu-HU": "Álmaidban",
-        "hi-IN": "इन यॉर ड्रीम्स",
-        "he-IL": "בחלומות הלילה",
-        "it-IT": "In Your Dreams - Continua a sognare",
-        "ja-JP": "イン・ユア・ドリームズ: 願いがかなうなら",
-        "no-NO": "I natt drømmer vi",
-        "pl-PL": "W krainie snów",
-        "pt-PT": "Nos Teus Sonhos",
-        "ro-RO": "În visele tale",
-        "zh-SG": "白日梦奇遇记",
-        "ko-KR": "인 유어 드림",
-        "sv-SE": "I dina drömmar",
-        "zh-TW": "白日夢奇遇記",
-        "th-TH": "ผจญภัยในฝัน",
-        "tr-TR": "Rüyalar Diyarında",
-        "uk-UA": "Лише уві сні",
-        "ru-RU": "Только во сне",
-        "ar-AE": "في أحلامكما",
-        "vi-VN": "Cuộc phiêu lưu trong giấc mộng",
-        "ar-SA": "في احلامكما",
-        "ta-IN": "உங்கள் கனவுகளில்",
-        "te-IN": "మీ కలలలో",
-        "zh-CN": "白日梦奇遇记",
-        "sl-SI": "V tvojih sanjah",
-        "fa-IR": "در رویاهات",
-        "ka-GE": "შენს სიზმრებში",
-        "bg-BG": "В сънищата ти",
-        "sr-RS": "У твојим сновима",
-        "lt-LT": "Tavo sapnuose"
-      },
-      "genre_ids": [
-        12,
-        16,
-        35,
-        10751,
-        14
-      ],
-      "directors_en": [
-        "Alexander Woo"
-      ]
-    },
-    {
-      "id": 931102,
-      "title": "ライド・オン",
-      "year": "2023",
-      "runtime": 126,
-      "poster": "/6uNaURqMPMor9IxHsSA8oT10jWd.jpg",
-      "start": "03:00",
-      "slot": "真夜中の映画劇場",
-      "vote_average": 7.1,
-      "vote_count": 440,
-      "genres": [
-        "アクション",
-        "コメディ",
-        "ドラマ"
-      ],
-      "countries": [
-        "CN",
-        "HK"
-      ],
-      "directors": [
-        "杨子"
-      ],
-      "original_title": "龙马精神",
-      "translations": {
-        "en-US": "Ride On",
-        "zh-CN": "龙马精神",
-        "pl-PL": "Jak łyse konie",
-        "uk-UA": "Обережно, кінь",
-        "th-TH": "ควบสู้ฟัด",
-        "es-MX": "Dobles de acción",
-        "ru-RU": "Кунг-фу жеребец",
-        "it-IT": "Una coppia esplosiva",
-        "zh-TW": "龍馬精神",
-        "ko-KR": "라이드 온",
-        "es-ES": "El especialista (Ride On)",
-        "ar-SA": "ركوبة",
-        "hu-HU": "Jackie, az utolsó kaszkadőr",
-        "vi-VN": "Long Mã Tinh Thần",
-        "bg-BG": "Кунг-фу жребец",
-        "sl-SI": "Ride On",
-        "tr-TR": "Kızıl Hare",
-        "de-DE": "Ride On - Die zweite Chance",
-        "fr-FR": "Ride On",
-        "my-MY": "Ride On",
-        "lt-LT": "Kovinis eržilas",
-        "pt-BR": "Bons Companheiros",
-        "he-IL": "אוכפים בוערים",
-        "zh-HK": "龍馬精神",
-        "ro-RO": "Ride On",
-        "nl-NL": "Ride On",
-        "fr-CA": "Ride On",
-        "fa-IR": "سوار شو",
-        "ja-JP": "ライド・オン",
-        "pt-PT": "Ride On"
-      },
-      "genre_ids": [
-        28,
-        35,
-        18
-      ],
-      "directors_en": [
-        "Larry Yang Zi"
-      ]
-    },
-    {
-      "id": 1062807,
-      "title": "劇場版 SPY×FAMILY CODE: White",
-      "year": "2023",
-      "runtime": 110,
-      "poster": "/vhhoEknGGKknvNXyEKXhtuJSIDz.jpg",
-      "start": "06:00",
-      "slot": "早朝の映画劇場",
-      "vote_average": 7.244,
-      "vote_count": 705,
-      "genres": [
-        "アニメーション",
-        "コメディ",
-        "アドベンチャー",
-        "アクション"
-      ],
-      "countries": [
-        "JP"
-      ],
-      "directors": [
-        "片桐崇"
-      ],
-      "original_title": "劇場版 SPY×FAMILY CODE: White",
-      "translations": {
-        "en-US": "SPY x FAMILY CODE: White",
-        "vi-VN": "Gia Đình x Điệp Viên Mã: Trắng",
-        "zh-CN": "间谍过家家 代号：白",
-        "pt-BR": "SPY x FAMILY CÓDIGO: Branco",
-        "tr-TR": "Spy x Family Code: White",
-        "id-ID": "SPY×FAMILY CODE: White",
-        "de-DE": "SPY x FAMILY CODE: White",
-        "nl-NL": "SPY×FAMILY CODE: White",
-        "zh-TW": "SPY×FAMILY 間諜家家酒 CODE：White",
-        "zh-HK": "劇場版 SPY×FAMILY CODE: White",
-        "ko-KR": "극장판 스파이 패밀리 코드 : 화이트",
-        "fr-FR": "SPY x FAMILY CODE: White",
-        "ru-RU": "Семья шпиона – Код: Белый",
-        "th-TH": "สปาย x แฟมิลี โค้ด ไวท์",
-        "it-IT": "SPY x FAMILY CODE: White",
-        "es-ES": "Spy x Family Código: Blanco",
-        "de-AT": "SPY x FAMILY CODE: White",
-        "el-GR": "Spy x Family Code: White",
-        "es-MX": "SPY x FAMILY CÓDIGO: Blanco",
-        "fi-FI": "SPY×FAMILY CODE: WHITE",
-        "pl-PL": "Spy x Family Code: White",
-        "de-CH": "Spy x Family Code: White",
-        "hu-HU": "Spy × Family Code: White",
-        "uk-UA": "SPY х FAMILY: Код \"Білий\"",
-        "he-IL": "משפחה × חשאית: קוד לבן",
-        "pt-PT": "Spy x Family Código - Branco",
-        "ar-SA": "عائلة × جاسوس: العملية وايت",
-        "ro-RO": "Spy x Family Code: White",
-        "lt-LT": "Šnipas ir Šeima, Kodas: Balta"
-      },
-      "genre_ids": [
-        16,
-        35,
-        12,
-        28
-      ],
-      "directors_en": [
-        "Takashi Katagiri"
-      ]
-    },
     {
       "id": 546554,
       "title": "ナイブズ・アウト 名探偵と刃の館の秘密",
@@ -553,6 +348,205 @@
       ],
       "directors_en": [
         "Kelly Marcel"
+      ]
+    },
+    {
+      "id": 866463,
+      "title": "レプタイル －蜥蜴－",
+      "year": "2023",
+      "runtime": 136,
+      "poster": "/rlo12k337kJ0cpYGtvcXoJn8gqQ.jpg",
+      "start": "24:00",
+      "slot": "深夜の映画劇場",
+      "vote_average": 6.665,
+      "vote_count": 1342,
+      "genres": [
+        "犯罪",
+        "謎",
+        "スリラー",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Grant Singer"
+      ],
+      "original_title": "Reptile",
+      "translations": {
+        "pl-PL": "Gad",
+        "ko-KR": "탈피",
+        "uk-UA": "Плазуни",
+        "es-MX": "Reptiles",
+        "pt-BR": "Camaleões",
+        "th-TH": "ลอกคราบฆาตกร",
+        "zh-TW": "冷血動物",
+        "zh-CN": "冷血动物",
+        "cs-CZ": "Ještěr",
+        "es-ES": "Reptiles",
+        "he-IL": "רפטייל",
+        "hu-HU": "Hidegvér",
+        "ru-RU": "Рептилии",
+        "fa-IR": "خزنده",
+        "pt-PT": "Reptile",
+        "ar-SA": "كالحرباء",
+        "el-GR": "Ερπετά",
+        "da-DK": "Reptile",
+        "ja-JP": "レプタイル －蜥蜴－",
+        "hr-HR": "Reptil",
+        "ro-RO": "Reptilă",
+        "ca-ES": "Reptile",
+        "sl-SI": "Plazilec",
+        "bg-BG": "Влечуго",
+        "zh-HK": "血色蜕變",
+        "lt-LT": "Roplys",
+        "sr-RS": "Гмизавац"
+      },
+      "genre_ids": [
+        80,
+        9648,
+        53,
+        18
+      ],
+      "directors_en": [
+        "Grant Singer"
+      ]
+    },
+    {
+      "id": 644,
+      "title": "A.I.",
+      "year": "2001",
+      "runtime": 146,
+      "poster": "/5Ujgx3U0AkmzAejz7V4gQJ58RpA.jpg",
+      "start": "27:00",
+      "slot": "真夜中の映画劇場",
+      "vote_average": 7.078,
+      "vote_count": 7022,
+      "genres": [
+        "ドラマ",
+        "サイエンスフィクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "directors": [
+        "スティーヴン・スピルバーグ"
+      ],
+      "original_title": "A.I. Artificial Intelligence",
+      "translations": {
+        "de-DE": "A.I. - Künstliche Intelligenz",
+        "fr-FR": "A.I. Intelligence artificielle",
+        "ru-RU": "Искусственный разум",
+        "it-IT": "A.I. - Intelligenza Artificiale",
+        "es-ES": "A.I. Inteligencia Artificial",
+        "tr-TR": "Yapay Zeka",
+        "pt-PT": "A.I. Inteligência Artificial",
+        "zh-CN": "人工智能",
+        "hu-HU": "A.I. Mesterséges értelem",
+        "cs-CZ": "A.I.: Umělá inteligence",
+        "sv-SE": "A.I. Artificiell intelligens",
+        "th-TH": "จักรกลอัจฉริยะ",
+        "sr-RS": "Вештачка интелигенција",
+        "pl-PL": "A.I. Sztuczna inteligencja",
+        "da-DK": "A. I. - Kunstig intelligens",
+        "el-GR": "Α.Ι. Τεχνητή Νοημοσύνη",
+        "he-IL": "אינטליגנציה מלאכותית",
+        "ja-JP": "A.I.",
+        "ro-RO": "Inteligența artificială",
+        "uk-UA": "Штучний розум",
+        "ko-KR": "에이 아이",
+        "pt-BR": "A.I.: Inteligência Artificial",
+        "bg-BG": "A.I. Изкуствен интелект",
+        "fi-FI": "A.I. - Tekoäly",
+        "fr-CA": "A.I. Intelligence artificielle",
+        "hr-HR": "Umjetna inteligencija",
+        "no-NO": "A.I. Kunstig Intelligens",
+        "sk-SK": "A.I. Umelá inteligencia",
+        "zh-TW": "A.I.人工智慧",
+        "es-MX": "A.I. - Inteligencia Artificial",
+        "lt-LT": "Dirbtinis intelektas",
+        "zh-HK": "人工智能",
+        "et-EE": "A.I. - tehisintellekt",
+        "sl-SI": "A.I. - Umetna inteligenca",
+        "vi-VN": "Trí Tuệ Nhân Tạo",
+        "lv-LV": "Mākslīgais intelekts",
+        "ka-GE": "ხელოვნური ინტელექტი",
+        "ca-ES": "A.I. Intel·ligència Artificial"
+      },
+      "genre_ids": [
+        18,
+        878,
+        12
+      ],
+      "directors_en": [
+        "Steven Spielberg"
+      ]
+    },
+    {
+      "id": 763215,
+      "title": "ダムゼル/運命を拓きし者",
+      "year": "2024",
+      "runtime": 110,
+      "poster": "/vE4EmVEE0UedegLds7I3IJbTAvP.jpg",
+      "start": "30:00",
+      "slot": "早朝の映画劇場",
+      "vote_average": 6.969,
+      "vote_count": 3012,
+      "genres": [
+        "ファンタジー",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "ES",
+        "US"
+      ],
+      "directors": [
+        "ファン・カルロス・フレスナディージョ"
+      ],
+      "original_title": "Damsel",
+      "translations": {
+        "ru-RU": "Дева и дракон",
+        "fr-FR": "La Demoiselle et le dragon",
+        "ko-KR": "댐즐",
+        "th-TH": "Damsel: ดรุณีผู้พิชิต",
+        "uk-UA": "Діва проти біди",
+        "pt-PT": "A Donzela",
+        "hu-HU": "A hercegnő és a sárkány",
+        "zh-CN": "少女斗恶龙",
+        "pl-PL": "Dama",
+        "pt-BR": "Donzela",
+        "he-IL": "אם אין נסיך לי",
+        "vi-VN": "Thiếu nữ và ác long",
+        "zh-TW": "少女鬥惡龍",
+        "cs-CZ": "Mladá dáma",
+        "ja-JP": "ダムゼル/運命を拓きし者",
+        "hr-HR": "Dama",
+        "el-GR": "Δεσποσύνη",
+        "bg-BG": "Девица",
+        "ar-AE": "الآنسة",
+        "ar-SA": "الآنسة",
+        "zh-HK": "少女鬥惡龍",
+        "zh-SG": "少女斗恶龙",
+        "fr-CA": "La demoiselle et le dragon",
+        "hi-IN": "एक लड़की की अनोखी कहानी",
+        "ro-RO": "Domnița",
+        "ka-GE": "ქალწული",
+        "sk-SK": "Mladá dáma",
+        "fa-IR": "دوشیزه",
+        "lt-LT": "Mergina",
+        "az-AZ": "Qız və əjdaha",
+        "sr-RS": "Девица"
+      },
+      "genre_ids": [
+        14,
+        28,
+        12
+      ],
+      "directors_en": [
+        "Juan Carlos Fresnadillo"
       ]
     }
   ]
