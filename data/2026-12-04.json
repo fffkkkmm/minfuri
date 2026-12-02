@@ -1,0 +1,566 @@
+{
+  "broadcast_start": 9,
+  "films": [
+    {
+      "id": 1852,
+      "title": "ワールド・トレード・センター",
+      "year": "2006",
+      "runtime": 129,
+      "poster": "/mdzvYEjSNVhKl4imXkKJM1xgSxH.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Oliver Stone"
+      ],
+      "original_title": "World Trade Center",
+      "translations": {
+        "it-IT": "World Trade Center",
+        "ru-RU": "Башни-близнецы",
+        "tr-TR": "Dünya Ticaret Merkezi",
+        "pt-PT": "World Trade Center",
+        "es-ES": "World Trade Center",
+        "hu-HU": "World Trade Center",
+        "zh-CN": "世贸中心",
+        "cs-CZ": "World Trade Center",
+        "ja-JP": "ワールド・トレード・センター",
+        "el-GR": "Δίδυμοι Πύργοι",
+        "he-IL": "מגדלי התאומים",
+        "pt-BR": "As Torres Gêmeas",
+        "ko-KR": "월드 트레이드 센터",
+        "lv-LV": "Pasaules tirdzniecības centrs",
+        "uk-UA": "Всесвітній торговий центр",
+        "bg-BG": "Световният търговски център",
+        "zh-TW": "世貿中心",
+        "es-MX": "Las Torres Gemelas",
+        "sl-SI": "World Trade Center",
+        "lt-LT": "Pasaulio prekybos centras",
+        "zh-HK": "世貿中心",
+        "ro-RO": "World Trade Center: Urmele supraviețuitorilor",
+        "hr-HR": "Blizanci",
+        "th-TH": "เวิร์ลด เทรด เซนเตอร์",
+        "vi-VN": "Cận Kề Cái Chết",
+        "ca-ES": "World Trade Center",
+        "sr-RS": "Светски трговински центар"
+      },
+      "genre_ids": [
+        18,
+        36,
+        53
+      ],
+      "vote_average": 6.123,
+      "vote_count": 1911,
+      "genres": [
+        "ドラマ",
+        "履歴",
+        "スリラー"
+      ],
+      "countries": [
+        "US",
+        "DE"
+      ],
+      "directors": [
+        "オリバー・ストーン"
+      ]
+    },
+    {
+      "id": 7350,
+      "title": "最高の人生の見つけ方",
+      "year": "2007",
+      "runtime": 97,
+      "poster": "/iZCHEa3BS4ZD6T17uicBhQxHCoZ.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Rob Reiner"
+      ],
+      "original_title": "The Bucket List",
+      "translations": {
+        "de-DE": "Das Beste kommt zum Schluss",
+        "it-IT": "Non è mai troppo tardi",
+        "tr-TR": "Şimdi ya da Asla",
+        "es-ES": "Ahora o nunca",
+        "fr-FR": "Sans plus attendre",
+        "ru-RU": "Пока не сыграл в ящик",
+        "pt-PT": "Nunca é Tarde Demais",
+        "hu-HU": "A bakancslista",
+        "da-DK": "Nu eller aldrig",
+        "pl-PL": "Choć goni nas czas",
+        "sv-SE": "Nu eller aldrig",
+        "zh-CN": "遗愿清单",
+        "no-NO": "Nå eller aldri",
+        "cs-CZ": "Než si pro nás přijde",
+        "el-GR": "Επιθυμίες... στο Παρά Πέντε!",
+        "he-IL": "מתים על החיים",
+        "ja-JP": "最高の人生の見つけ方",
+        "ro-RO": "Ultimele dorințe",
+        "pt-BR": "Antes de Partir",
+        "ko-KR": "버킷리스트: 죽기 전에 꼭 하고 싶은 것들",
+        "uk-UA": "Список останніх бажань",
+        "nb-NO": "Nå eller aldri",
+        "bg-BG": "Ритни камбаната с финес",
+        "zh-TW": "一路玩到掛",
+        "sr-RS": "Листа последњих жеља",
+        "lv-LV": "Pirms nolikt karoti",
+        "ca-ES": "O ara o mai",
+        "zh-HK": "玩轉身前事",
+        "es-MX": "Antes de partir",
+        "sl-SI": "Preden se stegneva",
+        "be-BY": "Пакуль ногі носяць",
+        "hr-HR": "Imaš petlju?",
+        "sk-SK": "Kým si po nás príde",
+        "fi-FI": "Nyt tai ei koskaan",
+        "lt-LT": "Prieš pakratant kojas",
+        "ka-GE": "სანამ სიკვდილი მოვა",
+        "de-AT": "Das Beste kommt zum Schluss",
+        "de-CH": "Das Beste kommt zum Schluss",
+        "th-TH": "คู่เกลอ กวนไม่เสร็จ",
+        "ar-SA": "قائمة الرغبات",
+        "fr-CA": "Maintenant ou jamais"
+      },
+      "genre_ids": [
+        18,
+        35
+      ],
+      "vote_average": 7.2,
+      "vote_count": 4320,
+      "genres": [
+        "ドラマ",
+        "コメディ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ロブ・ライナー"
+      ]
+    },
+    {
+      "id": 8961,
+      "title": "バッドボーイズ２バッド",
+      "year": "2003",
+      "runtime": 146,
+      "poster": "/849KrSxNWj5LXap2D4Upfx2BLLG.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Michael Bay"
+      ],
+      "original_title": "Bad Boys II",
+      "translations": {
+        "fr-FR": "Bad Boys 2",
+        "ru-RU": "Плохие парни 2",
+        "es-ES": "Dos policías rebeldes II",
+        "nl-NL": "Bad Boys II",
+        "pt-PT": "Bad Boys II",
+        "hu-HU": "Bad Boys 2. - Már megint a rosszfiúk",
+        "cs-CZ": "Mizerové II",
+        "bg-BG": "Лоши момчета 2",
+        "da-DK": "Bad Boys II",
+        "sv-SE": "Bad Boys 2",
+        "zh-CN": "绝地战警2",
+        "no-NO": "Bad Boys 2",
+        "sr-RS": "Лоши момци 2",
+        "sk-SK": "Bad Boys 2",
+        "he-IL": "בחורים רעים 2",
+        "el-GR": "Τα Κακά Παιδιά II",
+        "ro-RO": "Băieți răi 2",
+        "tr-TR": "Çılgın İkili 2",
+        "pt-BR": "Os Bad Boys II",
+        "fr-CA": "Mauvais garçons II",
+        "ko-KR": "나쁜 녀석들 II",
+        "uk-UA": "Погані хлопці 2",
+        "zh-TW": "絕地戰警2",
+        "lt-LT": "Pašėlę vyrukai 2",
+        "es-MX": "Bad Boys II: Vuelven más rebeldes",
+        "th-TH": "คู่หูขวางนรก 2",
+        "ja-JP": "バッドボーイズ２バッド",
+        "hr-HR": "Zločesti dečki 2",
+        "et-EE": "Pahad poisid 2",
+        "ms-MY": "Good Cops: Bad Boys II",
+        "sl-SI": "Podli fantje 2",
+        "ar-SA": "فتيان اشقياء 2",
+        "zh-HK": "重案夢幻組 2",
+        "vi-VN": "Những Gã Trai Hư 2",
+        "fa-IR": "پسران بد ۲",
+        "ka-GE": "ცუდი ბიჭები 2",
+        "ca-ES": "Dos policies rebels 2",
+        "hi-IN": "बैड बॉयज़ 2",
+        "lv-LV": "Sliktie puiši 2"
+      },
+      "genre_ids": [
+        28,
+        80,
+        35
+      ],
+      "vote_average": 6.656,
+      "vote_count": 6247,
+      "genres": [
+        "アクション",
+        "犯罪",
+        "コメディ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "マイケル・ベイ"
+      ]
+    },
+    {
+      "id": 18360,
+      "title": "ナイト ミュージアム2",
+      "year": "2009",
+      "runtime": 105,
+      "poster": "/6TCWeHzKDlVhUEphAS0WK1Al2mL.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Shawn Levy"
+      ],
+      "original_title": "Night at the Museum: Battle of the Smithsonian",
+      "translations": {
+        "de-DE": "Nachts im Museum 2",
+        "fr-FR": "La Nuit au musée 2",
+        "it-IT": "Una notte al museo 2 - La fuga",
+        "hu-HU": "Éjszaka a múzeumban 2.",
+        "ru-RU": "Ночь в музее 2",
+        "tr-TR": "Müzede Bir Gece 2",
+        "nl-NL": "Night at the Museum: Battle of the Smithsonian",
+        "pt-PT": "À Noite, no Museu 2",
+        "el-GR": "Μια Νύχτα στο Μουσείο 2",
+        "es-ES": "Noche en el museo 2",
+        "sv-SE": "Natt på museet 2",
+        "cs-CZ": "Noc v muzeu 2",
+        "da-DK": "Nat på museet 2",
+        "zh-CN": "博物馆奇妙夜2：史密森尼之战",
+        "he-IL": "לילה מוטרף במוזיאון 2",
+        "pl-PL": "Noc w muzeum 2",
+        "sk-SK": "Noc v múzeu 2",
+        "no-NO": "Natt på museet 2",
+        "ja-JP": "ナイト ミュージアム2",
+        "bg-BG": "Нощ в музея 2",
+        "ko-KR": "박물관이 살아있다 2",
+        "ro-RO": "O noapte la muzeu 2",
+        "th-TH": "ไนท์ แอท เดอะ มิวเซียม: มหึมาพิพิธภัณฑ์ ดับเบิ้ลมันส์ทะลุโลก",
+        "uk-UA": "Ніч у музеї 2",
+        "fi-FI": "Yö museossa 2",
+        "pt-BR": "Uma Noite no Museu 2",
+        "fr-CA": "Une nuit au musée : La bataille du Smithsonian",
+        "sl-SI": "Noč v muzeju 2",
+        "nb-NO": "Natt på museet 2",
+        "sr-RS": "Луда ноћ у музеју 2: Битка за Смитсонијан",
+        "zh-TW": "博物館驚魂夜2",
+        "fa-IR": "شبی در موزه: نبرد اسمیت سونیان",
+        "es-MX": "Una Noche en el Museo 2: La Batalla del Smithsoniano",
+        "lv-LV": "Nakts muzejā 2",
+        "zh-HK": "翻生侏羅館 2",
+        "vi-VN": "Đêm Ở Viện Bảo Tàng: Trận Chiến Hoàng Gia",
+        "ka-GE": "ღამე მუზეუმში 2",
+        "ar-SA": "ليلة في المتحف: معركة سيمثسونيان",
+        "hr-HR": "Noć u muzeju 2",
+        "lt-LT": "Naktis muziejuje 2: Muziejų mūšis",
+        "ca-ES": "Nit al museu 2: Batalla al Smithsonian",
+        "et-EE": "Öö muuseumis 2"
+      },
+      "genre_ids": [
+        12,
+        14,
+        28,
+        35,
+        10751
+      ],
+      "vote_average": 6.154,
+      "vote_count": 7570,
+      "genres": [
+        "アドベンチャー",
+        "ファンタジー",
+        "アクション",
+        "コメディ",
+        "ファミリー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ショーン・レヴィ"
+      ]
+    },
+    {
+      "id": 381283,
+      "title": "マザー！",
+      "year": "2017",
+      "runtime": 121,
+      "poster": "/2Uo8UDDq2d4BACzhKVl73TNUeCQ.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Darren Aronofsky"
+      ],
+      "original_title": "mother!",
+      "translations": {
+        "fr-FR": "mother !",
+        "ko-KR": "마더!",
+        "de-DE": "Mother!",
+        "es-ES": "Madre!",
+        "el-GR": "Μητέρα!",
+        "da-DK": "Mother!",
+        "it-IT": "Madre!",
+        "uk-UA": "Мати!",
+        "pt-BR": "mãe!",
+        "tr-TR": "anne!",
+        "ru-RU": "Мама!",
+        "hu-HU": "Anyám!",
+        "pl-PL": "Mother!",
+        "zh-TW": "母親！",
+        "he-IL": "אמא!",
+        "sr-RS": "Мама!",
+        "cs-CZ": "Matka!",
+        "pt-PT": "mãe!",
+        "zh-CN": "母亲！",
+        "bg-BG": "Майка!",
+        "nl-NL": "Mother!",
+        "sk-SK": "matka!",
+        "ro-RO": "Mama!",
+        "fr-CA": "Mère !",
+        "fi-FI": "Mother!",
+        "hr-HR": "Majka!",
+        "ja-JP": "マザー！",
+        "th-TH": "มารดา!",
+        "es-MX": "¡Madre!",
+        "lt-LT": "Motina!",
+        "zh-HK": "媽媽!",
+        "ar-SA": "أم!",
+        "ka-GE": "დედა!",
+        "vi-VN": "mẹ!",
+        "ca-ES": "Mare!",
+        "fa-IR": "مادر!",
+        "sl-SI": "mati!",
+        "et-EE": "ema!",
+        "lv-LV": "Māt!"
+      },
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "vote_average": 6.941,
+      "vote_count": 7371,
+      "genres": [
+        "ホラー",
+        "謎"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ダーレン・アロノフスキー"
+      ]
+    },
+    {
+      "id": 499932,
+      "title": "悪魔はいつもそこに",
+      "year": "2020",
+      "runtime": 138,
+      "poster": "/8tzvHUkaXNXSzDokqWtZqX8Bipx.jpg",
+      "start": "24:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Antonio Campos"
+      ],
+      "original_title": "The Devil All the Time",
+      "translations": {
+        "es-ES": "El diablo a todas horas",
+        "bg-BG": "Дяволът през цялото време",
+        "ko-KR": "악마는 사라지지 않는다",
+        "fr-FR": "Le Diable, tout le temps",
+        "el-GR": "Πάντα ο Διάβολος",
+        "it-IT": "Le strade del male",
+        "es-MX": "El diablo a todas horas",
+        "zh-CN": "神弃之地",
+        "pt-PT": "Sempre o Diabo",
+        "pt-BR": "O Diabo de Cada Dia",
+        "uk-UA": "Диявол назавжди",
+        "ru-RU": "Дьявол всегда здесь",
+        "he-IL": "תמיד השטן",
+        "cs-CZ": "Ďábel",
+        "pl-PL": "Diabeł wcielony",
+        "hu-HU": "Mindig az ördöggel",
+        "zh-TW": "神棄之地",
+        "vi-VN": "Vùng Đất Bị Ruồng Bỏ",
+        "lt-LT": "Velnias visada šalia",
+        "th-TH": "ศรัทธาคนบาป",
+        "fa-IR": "شیطان تمام وقت",
+        "ja-JP": "悪魔はいつもそこに",
+        "sr-RS": "Ђаво је увек ту",
+        "ka-GE": "ეშმაკი ყოველთვის აქაა",
+        "fr-CA": "Le Diable, tout le temps",
+        "zh-HK": "神棄之地",
+        "sl-SI": "Ves čas hudič",
+        "ro-RO": "Întotdeauna diavolul",
+        "zh-SG": "神弃之地"
+      },
+      "genre_ids": [
+        80,
+        18,
+        53
+      ],
+      "vote_average": 7.165,
+      "vote_count": 3870,
+      "genres": [
+        "犯罪",
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "アントニオ・カンポス"
+      ]
+    },
+    {
+      "id": 373571,
+      "title": "ゴジラ キング・オブ・モンスターズ",
+      "year": "2019",
+      "runtime": 131,
+      "poster": "/5nV4du1uUf6LPHP5Q6WpgWxDDGH.jpg",
+      "start": "27:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Michael Dougherty"
+      ],
+      "original_title": "Godzilla: King of the Monsters",
+      "translations": {
+        "es-ES": "Godzilla: Rey de los Monstruos",
+        "fr-FR": "Godzilla II : Roi des Monstres",
+        "pt-PT": "Godzilla II: Rei dos Monstros",
+        "it-IT": "Godzilla II - King of the Monsters",
+        "uk-UA": "Ґодзілла II: Король монстрів",
+        "bg-BG": "Годзила: Кралят на чудовищата",
+        "ru-RU": "Годзилла 2: Король монстров",
+        "tr-TR": "Godzilla II: Canavarlar Kralı",
+        "pt-BR": "Godzilla II: Rei dos Monstros",
+        "de-DE": "Godzilla II: King of the Monsters",
+        "da-DK": "Godzilla II: King of the Monsters",
+        "el-GR": "Γκοτζίλα II: O Βασιλιάς των Τεράτων",
+        "ko-KR": "고질라: 킹 오브 몬스터",
+        "cs-CZ": "Godzilla II Král monster",
+        "zh-HK": "哥斯拉 II : 王者巨獸",
+        "sv-SE": "Godzilla II: King of the Monsters",
+        "hu-HU": "Godzilla II. - A Szörnyek királya",
+        "sr-RS": "Годзила 2: Краљ чудовишта",
+        "lt-LT": "Godzila II: monstrų karalius",
+        "he-IL": "גודזילה 2: מלך המפלצות",
+        "sk-SK": "Godzilla II: Kráľ monštier",
+        "pl-PL": "Godzilla II: Król potworów",
+        "zh-CN": "哥斯拉2：怪兽之王",
+        "ja-JP": "ゴジラ キング・オブ・モンスターズ",
+        "zh-TW": "哥吉拉 II 怪獸之王",
+        "hr-HR": "Godzilla: Kralj zvijeri",
+        "es-MX": "Godzilla 2: El rey de los monstruos",
+        "th-TH": "ก็อดซิลล่า 2 ราชันแห่งมอนสเตอร์",
+        "vi-VN": "Chúa Tể Godzilla: Đế Vương Bất Tử",
+        "ro-RO": "Godzilla II: Regele monștrilor",
+        "lv-LV": "Godzilla: Briesmoņu karalis",
+        "fr-CA": "Godzilla II : Roi des monstres",
+        "fi-FI": "Godzilla - King of the Monsters",
+        "sl-SI": "Godzila II: Kralj pošasti",
+        "ar-AE": "جودزيلا: ملك الوحوش",
+        "ka-GE": "გოძილა: ურჩხულების მეფე",
+        "ar-SA": "جودزيلا: ملك الوحوش",
+        "fa-IR": "گودزیلا: پادشاه هیولاها",
+        "ca-ES": "Godzilla: Rei dels monstres",
+        "de-AT": "Godzilla II: King of the Monsters",
+        "de-CH": "Godzilla II: King of the Monsters",
+        "zh-SG": "哥斯拉 2：怪兽之王",
+        "hi-IN": "गॉडज़िला II: किंग ऑफ द मॉन्स्टर्स"
+      },
+      "genre_ids": [
+        878,
+        28
+      ],
+      "vote_average": 6.678,
+      "vote_count": 7065,
+      "genres": [
+        "サイエンスフィクション",
+        "アクション"
+      ],
+      "countries": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "directors": [
+        "Michael Dougherty"
+      ]
+    },
+    {
+      "id": 654028,
+      "title": "クリスマス・クロニクル PART2",
+      "year": "2020",
+      "runtime": 112,
+      "poster": "/c93oj0H9XwXjQp1ftpfrfKXq2DX.jpg",
+      "start": "30:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Chris Columbus"
+      ],
+      "original_title": "The Christmas Chronicles: Part Two",
+      "translations": {
+        "it-IT": "Qualcuno salvi il Natale 2",
+        "bg-BG": "Коледните хроники 2",
+        "da-DK": "The Christmas Chronicles 2",
+        "fr-FR": "Les Chroniques de Noël : Deuxième partie",
+        "ru-RU": "Рождественские Хроники 2",
+        "ko-KR": "크리스마스 연대기: 두 번째 이야기",
+        "uk-UA": "Різдвяні хроніки. Частина друга",
+        "de-DE": "The Christmas Chronicles 2",
+        "pt-BR": "Crônicas de Natal: Parte Dois",
+        "cs-CZ": "Vánoční kronika: druhá část",
+        "zh-TW": "聖誕急救隊 2",
+        "fr-CA": "Les chroniques de Noël : Deuxième partie",
+        "pl-PL": "Kronika świąteczna: Część druga",
+        "hu-HU": "Karácsonyi krónikák: Második rész",
+        "el-GR": "Τα Χρονικά των Χριστουγέννων: Δεύτερο Μέρος",
+        "es-ES": "Crónicas de Navidad 2",
+        "es-MX": "Las Crónicas de Navidad 2",
+        "vi-VN": "Biên Niên Sử Giáng Sinh: Phần Hai",
+        "pt-PT": "Crónicas de Natal: Parte Dois",
+        "he-IL": "להציל את חג המולד: חלק שני",
+        "th-TH": "ผจญภัยพิทักษ์คริสต์มาส ภาค 2",
+        "sk-SK": "Vianočná kronika: druhá časť",
+        "zh-CN": "拯救圣诞记2",
+        "tr-TR": "The Christmas Chronicles: İkinci Kısım",
+        "hr-HR": "Božićne kronike 2",
+        "lt-LT": "Kalėdų kronikos 2",
+        "nl-NL": "The Christmas Chronicles 2",
+        "sv-SE": "The Christmas Chronicles 2",
+        "ja-JP": "クリスマス・クロニクル PART2",
+        "ro-RO": "Cronicile Crăciunului 2",
+        "ar-SA": "سجلات عيد الميلاد 2",
+        "sl-SI": "Božična kronika 2",
+        "ka-GE": "საშობაო ქრონიკები 2",
+        "zh-HK": "聖誕急救隊 2"
+      },
+      "genre_ids": [
+        10751,
+        14,
+        12,
+        35
+      ],
+      "vote_average": 6.493,
+      "vote_count": 1223,
+      "genres": [
+        "ファミリー",
+        "ファンタジー",
+        "アドベンチャー",
+        "コメディ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "クリス・コロンバス"
+      ]
+    }
+  ]
+}
