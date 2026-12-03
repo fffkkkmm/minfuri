@@ -2,7 +2,7 @@ name: Update program
 
 on:
   schedule:
-    - cron: '30 23 * * *'
+    - cron: '30 14 * * *'
   workflow_dispatch:
 
 permissions:
