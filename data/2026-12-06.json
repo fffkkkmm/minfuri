@@ -1,0 +1,580 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 454227,
+      "title": "アウトロー・キング スコットランドの英雄",
+      "year": "2018",
+      "runtime": 122,
+      "poster": "/rT49ousKUWN3dV7UlhaC9onTNdl.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "David Mackenzie"
+      ],
+      "original_title": "Outlaw King",
+      "translations": {
+        "fr-FR": "Outlaw King : Le Roi hors-la-loi",
+        "ko-KR": "아웃로 킹",
+        "ru-RU": "Король вне закона",
+        "he-IL": "מלחמתו של רוברט דה ברוס",
+        "pl-PL": "Król wyjęty spod prawa",
+        "es-ES": "El rey proscrito",
+        "el-GR": "Επικηρυγμένος Βασιλιάς",
+        "pt-BR": "Legítimo Rei",
+        "tr-TR": "Haydut Kral",
+        "bg-BG": "Кралят разбойник",
+        "it-IT": "Outlaw King - Il re fuorilegge",
+        "pt-PT": "Outlaw King",
+        "zh-TW": "不法國王",
+        "hu-HU": "Törvényen kívüli király",
+        "es-MX": "Legítimo rey",
+        "uk-UA": "Король поза законом",
+        "sl-SI": "Izobčeni kralj",
+        "cs-CZ": "Král psanec",
+        "ro-RO": "Regele proscris",
+        "fa-IR": "پادشاه یاغی",
+        "ja-JP": "アウトロー・キング スコットランドの英雄",
+        "ka-GE": "გარიყული მეფე",
+        "zh-HK": "逃犯國王",
+        "lt-LT": "Paskelbtas karaliumi",
+        "fr-CA": "Le roi hors-la-loi",
+        "zh-SG": "法外之王",
+        "th-TH": "กษัตริย์นอกขัตติยะ",
+        "vi-VN": "Vị Vua Trái Pháp",
+        "ca-ES": "El rei proscrit",
+        "hr-HR": "Izgubljeni kralj"
+      },
+      "genre_ids": [
+        28,
+        36,
+        10752
+      ],
+      "vote_average": 6.838,
+      "vote_count": 1800,
+      "genres": [
+        "アクション",
+        "履歴",
+        "戦争"
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "directors": [
+        "David Mackenzie"
+      ]
+    },
+    {
+      "id": 807,
+      "title": "セブン",
+      "year": "1995",
+      "runtime": 126,
+      "poster": "/2g97P45nSbzgiHxpNtrxXAw0Apa.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "David Fincher"
+      ],
+      "original_title": "Se7en",
+      "translations": {
+        "de-DE": "Sieben",
+        "ru-RU": "Семь",
+        "it-IT": "Seven",
+        "fr-FR": "Seven",
+        "es-ES": "Seven",
+        "hu-HU": "Hetedik",
+        "zh-CN": "七宗罪",
+        "tr-TR": "Yedi",
+        "nl-NL": "Seven",
+        "pt-PT": "Seven - 7 Pecados Mortais",
+        "fi-FI": "Seitsemän",
+        "pl-PL": "Siedem",
+        "sv-SE": "Seven",
+        "cs-CZ": "Sedm",
+        "da-DK": "Seven",
+        "sr-RS": "Седам",
+        "ja-JP": "セブン",
+        "he-IL": "שבעה חטאים",
+        "fa-IR": "هفت",
+        "bg-BG": "Седем",
+        "ko-KR": "세븐",
+        "pt-BR": "Seven - Os Sete Crimes Capitais",
+        "zh-TW": "火線追緝令",
+        "fr-CA": "Sept",
+        "uk-UA": "Сім",
+        "hr-HR": "Sedam",
+        "nb-NO": "Seven",
+        "no-NO": "Seven",
+        "sk-SK": "Sedem",
+        "es-MX": "Se7en: Los Siete Pecados Capitales",
+        "lt-LT": "Septyni",
+        "zh-HK": "七宗罪",
+        "vi-VN": "Thất Đại Tội",
+        "ka-GE": "7ვიდი",
+        "th-TH": "เซเว่น เจ็ดข้อต้องฆ่า",
+        "ar-SA": "سبعة",
+        "sl-SI": "Sedem",
+        "ca-ES": "Seven",
+        "et-EE": "Seitse",
+        "mk-MK": "Седум",
+        "lv-LV": "Septiņi",
+        "az-AZ": "Yeddi"
+      },
+      "genre_ids": [
+        80,
+        9648,
+        53
+      ],
+      "vote_average": 8.4,
+      "vote_count": 24344,
+      "genres": [
+        "犯罪",
+        "謎",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "デヴィッド・フィンチャー"
+      ]
+    },
+    {
+      "id": 1061990,
+      "title": "シティーハンター",
+      "year": "2024",
+      "runtime": 105,
+      "poster": "/fDvLdchCAhBNaTFs7CFwxtl7qWl.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Yuichi Satoh"
+      ],
+      "original_title": "シティーハンター",
+      "translations": {
+        "fr-FR": "Nicky Larson",
+        "en-US": "City Hunter",
+        "th-TH": "ซิตี้ฮันเตอร์",
+        "ko-KR": "시티헌터",
+        "ar-AE": "صياد المدينة",
+        "ar-SA": "صياد المدينة",
+        "zh-HK": "城市獵人",
+        "zh-SG": "城市猎人",
+        "zh-TW": "城市獵人",
+        "hr-HR": "City Hunter",
+        "cs-CZ": "City Hunter",
+        "da-DK": "City Hunter",
+        "nl-NL": "City Hunter",
+        "fi-FI": "City Hunter",
+        "fr-CA": "City Hunter",
+        "de-DE": "City Hunter",
+        "el-GR": "City Hunter",
+        "he-IL": "צייד עירוני",
+        "hi-IN": "सिटी हंटर",
+        "hu-HU": "City Hunter",
+        "id-ID": "City Hunter",
+        "it-IT": "City Hunter",
+        "ms-MY": "City Hunter",
+        "no-NO": "City Hunter",
+        "pl-PL": "City Hunter",
+        "pt-PT": "City Hunter",
+        "pt-BR": "City Hunter",
+        "ro-RO": "City Hunter",
+        "ru-RU": "Городской охотник",
+        "es-ES": "City Hunter",
+        "es-MX": "Cazador urbano",
+        "sv-SE": "City Hunter",
+        "tl-PH": "City Hunter",
+        "tr-TR": "Şehir Avcısı",
+        "uk-UA": "Міський мисливець",
+        "vi-VN": "Thợ Săn Thành Phố",
+        "zh-CN": "城市猎人"
+      },
+      "genre_ids": [
+        28,
+        35
+      ],
+      "vote_average": 6.511,
+      "vote_count": 278,
+      "genres": [
+        "アクション",
+        "コメディ"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "佐藤祐市"
+      ]
+    },
+    {
+      "id": 1593,
+      "title": "ナイト ミュージアム",
+      "year": "2006",
+      "runtime": 108,
+      "poster": "/az6rg3Ee0c5fZrPPHhxlafTioIs.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Shawn Levy"
+      ],
+      "original_title": "Night at the Museum",
+      "translations": {
+        "de-DE": "Nachts im Museum",
+        "fr-FR": "La Nuit au musée",
+        "it-IT": "Una notte al museo",
+        "hu-HU": "Éjszaka a múzeumban",
+        "ru-RU": "Ночь в Музее",
+        "tr-TR": "Müzede Bir Gece",
+        "pt-PT": "À Noite, no Museu",
+        "es-ES": "Noche en el museo",
+        "sv-SE": "Natt på museet",
+        "fi-FI": "Night at the museum - yö museossa",
+        "nl-NL": "Night at the Museum",
+        "el-GR": "Μια Νύχτα στο Μουσείο",
+        "da-DK": "Nat på museet",
+        "pl-PL": "Noc w muzeum",
+        "nb-NO": "Natt på Museet",
+        "cs-CZ": "Noc v muzeu",
+        "zh-CN": "博物馆奇妙夜",
+        "sk-SK": "Noc v múzeu",
+        "no-NO": "Natt på museet",
+        "ja-JP": "ナイト ミュージアム",
+        "he-IL": "לילה מוטרף במוזיאון",
+        "bg-BG": "Нощ в музея",
+        "ko-KR": "박물관이 살아있다!",
+        "ro-RO": "O noapte la muzeu",
+        "th-TH": "คืนมหัศจรรย์ พิพิธภัณฑ์มันส์ทะลุโลก",
+        "uk-UA": "Ніч у музеї",
+        "pt-BR": "Uma Noite no Museu",
+        "fr-CA": "Une nuit au musée",
+        "sr-RS": "Луда ноћ у музеју",
+        "zh-TW": "博物館驚魂夜",
+        "fa-IR": "شبی در موزه",
+        "es-MX": "Una noche en el museo",
+        "zh-HK": "翻生侏羅館",
+        "lt-LT": "Naktis muziejuje",
+        "sl-SI": "Noč v muzeju",
+        "lv-LV": "Nakts muzejā",
+        "vi-VN": "Đêm Ở Viện Bảo Tàng",
+        "ar-SA": "ليلة في المتحف",
+        "hi-IN": "म्युज़ीयम के अंदर फंस गया सिकंदर",
+        "hr-HR": "Noć u muzeju",
+        "ka-GE": "ღამე მუზეუმში",
+        "ca-ES": "Nit al museu",
+        "et-EE": "Öö muuseumis"
+      },
+      "genre_ids": [
+        14,
+        10751,
+        35
+      ],
+      "vote_average": 6.601,
+      "vote_count": 11405,
+      "genres": [
+        "ファンタジー",
+        "ファミリー",
+        "コメディ"
+      ],
+      "countries": [
+        "US",
+        "GB"
+      ],
+      "directors": [
+        "ショーン・レヴィ"
+      ]
+    },
+    {
+      "id": 950,
+      "title": "アイス・エイジ2",
+      "year": "2006",
+      "runtime": 92,
+      "poster": "/3dtrOoVYlK46m3wnA0DFPUefsFw.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Carlos Saldanha"
+      ],
+      "original_title": "Ice Age: The Meltdown",
+      "translations": {
+        "de-DE": "Ice Age 2 - Jetzt taut's",
+        "fr-FR": "L'Âge de glace 2",
+        "it-IT": "L'era glaciale 2 - Il disgelo",
+        "ru-RU": "Ледниковый период 2: Глобальное потепление",
+        "sv-SE": "Ice Age 2",
+        "hu-HU": "Jégkorszak 2. – Az olvadás",
+        "zh-CN": "冰川时代2：融冰之灾",
+        "nb-NO": "Istid 2",
+        "pt-PT": "A Idade do Gelo 2: Descongelados",
+        "tr-TR": "Buz Devri 2: Erime Başlıyor",
+        "es-ES": "Ice Age 2: El deshielo",
+        "cs-CZ": "Doba ledová 2: Obleva",
+        "pl-PL": "Epoka Lodowcowa 2: Odwilż",
+        "da-DK": "Ice Age 2: På tynd is",
+        "no-NO": "Istid 2",
+        "he-IL": "עידן הקרח 2: נמסים מצחוק",
+        "sk-SK": "Doba ľadová 2",
+        "th-TH": "ไอซ์ เอจ 2 เจาะยุคน้ำแข็งมหัศจรรย์",
+        "eu-ES": "Izotz Aroa: Urtze aldia",
+        "el-GR": "Η Εποχή των Παγετώνων 2: Η Απόψυξη",
+        "fi-FI": "Ice Age 2: Jäätikkö sulaa",
+        "ko-KR": "아이스 에이지 2",
+        "bg-BG": "Ледена епоха 2: Разтопяването",
+        "uk-UA": "Льодовиковий період 2: Глобальне потепління",
+        "ja-JP": "アイス・エイジ2",
+        "ro-RO": "Epoca de gheață 2: Dezghețul",
+        "pt-BR": "A Era do Gelo 2",
+        "fr-CA": "L'ère de glace : La fonte",
+        "ca-ES": "Ice Age 2: El desglaç",
+        "sr-RS": "Ледено доба 2: Отапање",
+        "hr-HR": "Ledeno doba 2: Zatopljenje",
+        "zh-TW": "冰原歷險記2",
+        "es-MX": "La era de hielo 2",
+        "fa-IR": "عصر یخبندان ۲: عصر آب",
+        "lt-LT": "Ledynmetis 2: Eros pabaiga",
+        "lv-LV": "Ledus laikmets 2 : Atkusnis",
+        "sl-SI": "Ledena doba 2: Otoplitev",
+        "et-EE": "Jääaeg 2: Suur sula",
+        "vi-VN": "Kỷ Băng Hà: Băng Tan",
+        "ka-GE": "დიდი გამყინვარება: გლობალური დათბობა",
+        "zh-HK": "冰河世紀2",
+        "ar-SA": "العصر الجليدي 2∶ الذوبان",
+        "is-IS": "Ísöld: Bráðnunin",
+        "hi-IN": "बर्फीली दुनिया",
+        "az-AZ": "Buz dövrü: Ərimə"
+      },
+      "genre_ids": [
+        16,
+        10751,
+        35,
+        12
+      ],
+      "vote_average": 6.731,
+      "vote_count": 10714,
+      "genres": [
+        "アニメーション",
+        "ファミリー",
+        "コメディ",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Carlos Saldanha"
+      ]
+    },
+    {
+      "id": 8871,
+      "title": "グリンチ",
+      "year": "2000",
+      "runtime": 105,
+      "poster": "/tDzcvt1WeDtTCOk0VsgIRhaVF1Q.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Ron Howard"
+      ],
+      "original_title": "How the Grinch Stole Christmas",
+      "translations": {
+        "de-DE": "Der Grinch",
+        "fr-FR": "Le Grinch",
+        "it-IT": "Il Grinch",
+        "es-ES": "El Grinch",
+        "ru-RU": "Гринч - Похититель Рождества",
+        "hu-HU": "A Grincs",
+        "sv-SE": "Grinchen - julen är stulen",
+        "zh-CN": "圣诞怪杰",
+        "cs-CZ": "Grinch",
+        "pl-PL": "Grinch: Świąt nie będzie",
+        "da-DK": "Grinchen: Julen er stjålet",
+        "pt-PT": "Grinch",
+        "el-GR": "Ο Κατεργάρης των Χριστουγέννων",
+        "bg-BG": "Гринч",
+        "he-IL": "הגרינץ'",
+        "no-NO": "Grinchen",
+        "ja-JP": "グリンチ",
+        "ro-RO": "Cum a furat Grinch Crăciunul",
+        "sk-SK": "Ako Grinch ukradol Vianoce",
+        "pt-BR": "O Grinch",
+        "uk-UA": "Як Ґрінч украв Різдво",
+        "tr-TR": "Grinç",
+        "fr-CA": "Le Grincheux qui voulait gâcher Noël",
+        "es-MX": "El Grinch",
+        "fa-IR": "چگونه گرینچ کریسمس را دزدید؟",
+        "zh-TW": "鬼靈精",
+        "ko-KR": "그린치",
+        "lt-LT": "Kaip Grinčas Kalėdas vogė",
+        "zh-HK": "聖誕怪傑",
+        "sl-SI": "Kako je Grinch ukradel božič",
+        "sr-RS": "Како је Гринч украо Божић",
+        "fi-FI": "The Grinch",
+        "hr-HR": "Kako je Grinch ukrao Božić",
+        "lv-LV": "Kā Grinčs nozaga Ziemassvētkus",
+        "ka-GE": "როგორ მოიპარა გრინჩმა შობა",
+        "vi-VN": "Grinch Đã Đánh Cắp Giáng Sinh Như Thế Nào",
+        "th-TH": "เดอะ กริ๊นช์ ตัวเขียวป่วนเมือง",
+        "eu-ES": "Nola Grinch-ek Gabonak lapurtu zituen",
+        "ar-SA": "كيف الغرينش سرق عيد الميلاد",
+        "de-AT": "Der Grinch",
+        "ar-AE": "كيف الغرينش سرق عيد الميلاد",
+        "be-BY": "Як Грынч скраў Раство",
+        "bs-BS": "Kako je Grinch ukrao Božić",
+        "ce-CE": "Гринч — Рождество лачкъийнарг",
+        "ha-HA": "Yadda Grinch ya sace Kirsimeti",
+        "hy-AM": "Ինչպես Գրինչը գողացավ Ծննդյան տոները",
+        "mk-MK": "Како Гринч го украде Божиќ",
+        "nb-NO": "Grinchen",
+        "nn-NN": "Grinchen",
+        "pa-IN": "ਡਾ. ਸਿਉਸ\" ਗ੍ਰਿੰਚ ਨੇ ਕ੍ਰਿਸਮਸ ਕਿਵੇਂ ਚੋਰੀ ਕੀਤੀ",
+        "ur-PK": "ہاؤ دی گرنچ اسٹول کرسمس",
+        "zh-SG": "鬼灵精",
+        "de-CH": "Der Grinch",
+        "eo-EO": "Kiel la Grinĉo Ŝtelis Kristnaskon",
+        "la-LA": "Quomodo Invidiosulus Nomine Grinchus Christi Natalem Abrogaverit",
+        "tt-TT": "Гринч Раштуаны ничек урлаган"
+      },
+      "genre_ids": [
+        10751,
+        35,
+        14
+      ],
+      "vote_average": 6.781,
+      "vote_count": 8639,
+      "genres": [
+        "ファミリー",
+        "コメディ",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US",
+        "DE"
+      ],
+      "directors": [
+        "ロン・ハワード"
+      ]
+    },
+    {
+      "id": 405774,
+      "title": "バード・ボックス",
+      "year": "2018",
+      "runtime": 124,
+      "poster": "/svXzQXTCGoaCp2cd6dVGHD7m7fG.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Susanne Bier"
+      ],
+      "original_title": "Bird Box",
+      "translations": {
+        "es-ES": "A ciegas",
+        "bg-BG": "Кутия за птици",
+        "ru-RU": "Птичий короб",
+        "ko-KR": "버드 박스",
+        "cs-CZ": "V pasti",
+        "pl-PL": "Nie otwieraj oczu",
+        "de-DE": "Bird Box - Schließe deine Augen",
+        "he-IL": "קופסת הציפורים",
+        "pt-PT": "Às Cegas",
+        "el-GR": "Με τα Μάτια Κλειστά",
+        "zh-CN": "蒙上你的眼",
+        "zh-TW": "蒙上你的眼",
+        "lt-LT": "Paukščio narvelis",
+        "es-MX": "Bird Box: A ciegas",
+        "hu-HU": "Madarak a dobozban",
+        "zh-HK": "蒙上你的眼",
+        "ar-SA": "صندوق الطيور",
+        "uk-UA": "Пташиний короб",
+        "th-TH": "มอง อย่าให้เห็น",
+        "sr-RS": "Кутија за птице",
+        "hr-HR": "Kućica za ptice",
+        "ro-RO": "Bird Box: Orbește",
+        "fr-CA": "Froid aux yeux",
+        "sl-SI": "Slepa groza",
+        "vi-VN": "Lồng Chim",
+        "ka-GE": "ჩიტის ყუთი",
+        "ja-JP": "バード・ボックス",
+        "fa-IR": "جعبه پرنده"
+      },
+      "genre_ids": [
+        27,
+        53,
+        18
+      ],
+      "vote_average": 6.813,
+      "vote_count": 11014,
+      "genres": [
+        "ホラー",
+        "スリラー",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "スサンネ・ビア"
+      ]
+    },
+    {
+      "id": 449406,
+      "title": "ビーボ",
+      "year": "2021",
+      "runtime": 99,
+      "poster": "/cHCFxXTaBO6kU0nd7xu1zKqKpr4.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Kirk DeMicco"
+      ],
+      "original_title": "Vivo",
+      "translations": {
+        "de-DE": "Vivo - Voller Leben",
+        "ru-RU": "Виво",
+        "es-ES": "Vivo",
+        "zh-CN": "蜜熊的音乐奇旅",
+        "uk-UA": "Живу",
+        "ko-KR": "비보의 살아있는 모험",
+        "pt-BR": "A Jornada de Vivo",
+        "tr-TR": "Vivo",
+        "ja-JP": "ビーボ",
+        "nl-NL": "Vivo",
+        "vi-VN": "Chú Gấu Vivo",
+        "hu-HU": "Az életteli Vivo",
+        "ro-RO": "Vivo",
+        "he-IL": "וִיווֹ",
+        "zh-TW": "維沃的精彩生活",
+        "th-TH": "วีโว่",
+        "es-MX": "Vivo",
+        "hr-HR": "Vivo",
+        "zh-HK": "蜜熊仔維沃",
+        "sr-RS": "Виво",
+        "lt-LT": "Vivo",
+        "fa-IR": "ویوو",
+        "ka-GE": "ვივო",
+        "sk-SK": "Medvedík Vivo a jeho veľké dobrodružstvo"
+      },
+      "genre_ids": [
+        16,
+        10751,
+        35,
+        10402
+      ],
+      "vote_average": 7.229,
+      "vote_count": 810,
+      "genres": [
+        "アニメーション",
+        "ファミリー",
+        "コメディ",
+        "音楽"
+      ],
+      "countries": [
+        "US",
+        "HK"
+      ],
+      "directors": [
+        "Kirk DeMicco"
+      ]
+    }
+  ]
+}
