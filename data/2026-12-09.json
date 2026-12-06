@@ -1,0 +1,518 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 1151949,
+      "title": "ロスト・イン・シャドー",
+      "year": "2024",
+      "runtime": 145,
+      "poster": "/umMwstD2e80ugiL9Hk4njuJq8p3.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Timo Tjahjanto"
+      ],
+      "original_title": "The Shadow Strays",
+      "translations": {
+        "fr-FR": "L'Ombre Rebelle",
+        "ko-KR": "섀도우의 13",
+        "th-TH": "นักฆ่าเงาล่าทรชน",
+        "uk-UA": "Відступна тінь",
+        "pt-BR": "Através das Sombras",
+        "ja-JP": "ロスト・イン・シャドー",
+        "zh-CN": "叛影浪客",
+        "de-DE": "Codename 13",
+        "pl-PL": "Błędny cień",
+        "hu-HU": "Kóbor árnyék",
+        "nl-NL": "De Schaduw Verdwaalt",
+        "cs-CZ": "Ze stínů",
+        "tr-TR": "Asi 13",
+        "es-MX": "Fuera de las sombras",
+        "es-ES": "Fuera de las sombras",
+        "el-GR": "Η Αδέσποτη των Σκιών",
+        "ro-RO": "Nume de cod 13",
+        "zh-TW": "叛影浪客",
+        "he-IL": "מתוך הצללים",
+        "ru-RU": "Выйти из тени",
+        "vi-VN": "Sát thủ mật danh 13",
+        "fa-IR": "سایه‌گردها",
+        "pt-PT": "Perdida na Sombra",
+        "ar-AE": "المتمردة الشاردة",
+        "ar-SA": "المتمردة الشاردة",
+        "zh-HK": "叛影浪客",
+        "zh-SG": "叛影浪客",
+        "hr-HR": "Lutalice iz Sjena",
+        "fr-CA": "L'Ombre rebelle",
+        "hi-IN": "द शैडो स्ट्रेज़",
+        "bg-BG": "Бездомни сенки",
+        "sk-SK": "Z tieňov",
+        "ka-GE": "მოხეტიალე ჩრდილი",
+        "nl-BE": "De Schaduw Verdwaalt",
+        "ur-PK": "دی شیڈو اسٹریز",
+        "af-ZA": "Die Skaduwee Raak Verlore"
+      },
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "vote_average": 7.279,
+      "vote_count": 373,
+      "genres": [
+        "アクション",
+        "犯罪",
+        "スリラー"
+      ],
+      "countries": [
+        "ID"
+      ],
+      "directors": [
+        "ティモ・ジャヤント"
+      ]
+    },
+    {
+      "id": 17339,
+      "title": "ナバロンの嵐",
+      "year": "1978",
+      "runtime": 114,
+      "poster": "/8JWKEthHzNiIw42RW7EXNnudXJ8.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Guy Hamilton"
+      ],
+      "original_title": "Force 10 from Navarone",
+      "translations": {
+        "cs-CZ": "Oddíl 10 z Navarone",
+        "it-IT": "Forza 10 da Navarone",
+        "fr-FR": "L'ouragan vient de Navarone",
+        "hu-HU": "Navarone ágyúi 2. – Az új különítmény",
+        "pt-PT": "Os Comandos de Navarone",
+        "sv-SE": "Styrka 10 från Navarone",
+        "de-DE": "Der wilde Haufen von Navarone",
+        "es-ES": "Fuerza 10 de Navarone",
+        "da-DK": "Styrke 10 fra Navarone",
+        "el-GR": "Δύναμη 10 από το Ναβαρόνε",
+        "pl-PL": "Komandosi z Navarony",
+        "ja-JP": "ナバロンの嵐",
+        "uk-UA": "Загін 10 із Наварону",
+        "fi-FI": "Navaronen haukat",
+        "tr-TR": "Navarone'dan 10. Bölük",
+        "zh-CN": "纳瓦隆第十突击队",
+        "zh-TW": "六壯士續集",
+        "ru-RU": "Отряд 10 из Навароне",
+        "ko-KR": "나바론 요새 2",
+        "fa-IR": "نیرو 10 از ناوارون",
+        "pt-BR": "O Comando 10 de Navarone",
+        "es-MX": "Fuerza 10 de Navarone",
+        "ka-GE": "რაზმი 10 ნავარონედან",
+        "ca-ES": "Força 10 de Navarone",
+        "he-IL": "כוח 10 מנברון",
+        "ro-RO": "Uraganul vine de la Navarone",
+        "fr-CA": "L'ouragan vient de Navarone",
+        "zh-HK": "六壯士續集",
+        "sk-SK": "Oddiel 10 z Navarone"
+      },
+      "genre_ids": [
+        18,
+        12,
+        10752
+      ],
+      "vote_average": 6.262,
+      "vote_count": 376,
+      "genres": [
+        "ドラマ",
+        "アドベンチャー",
+        "戦争"
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "directors": [
+        "ガイ・ハミルトン"
+      ]
+    },
+    {
+      "id": 338947,
+      "title": "ヘル・レイザー",
+      "year": "2022",
+      "runtime": 121,
+      "poster": "/dUJMnglUY9v9SKJZduFSGzxzQGH.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "David Bruckner"
+      ],
+      "original_title": "Hellraiser",
+      "translations": {
+        "ko-KR": "헬레이저",
+        "pt-BR": "Hellraiser: Renascido do Inferno",
+        "ru-RU": "Восставший из ада",
+        "zh-CN": "养鬼吃人",
+        "uk-UA": "Повсталий з пекла",
+        "hr-HR": "Gospodari pakla",
+        "es-MX": "Hellraiser: Ella",
+        "hu-HU": "Kísértetház",
+        "zh-TW": "養鬼吃人",
+        "fa-IR": "دردسرساز",
+        "vi-VN": "Ma Đinh",
+        "tr-TR": "Şeytan Pusuda Bekliyor",
+        "lt-LT": "Prisikėlęs iš pragaro",
+        "sl-SI": "Gospodar pekla",
+        "he-IL": "מעורר השאול",
+        "th-TH": "บิดเปิดผี",
+        "zh-HK": "猛鬼追魂",
+        "ja-JP": "ヘル・レイザー",
+        "sr-RS": "Господари пакла"
+      },
+      "genre_ids": [
+        27,
+        53
+      ],
+      "vote_average": 6.229,
+      "vote_count": 1157,
+      "genres": [
+        "ホラー",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "David Bruckner"
+      ]
+    },
+    {
+      "id": 638,
+      "title": "ロスト・ハイウェイ",
+      "year": "1997",
+      "runtime": 134,
+      "poster": "/yvhm2D43DUHFzywEkfZqNitmq4O.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "David Lynch"
+      ],
+      "original_title": "Lost Highway",
+      "translations": {
+        "tr-TR": "Kayıp Otoban",
+        "it-IT": "Strade perdute",
+        "pt-PT": "Estrada Perdida",
+        "es-ES": "Carretera perdida",
+        "zh-CN": "妖夜慌踪",
+        "ru-RU": "Шоссе в никуда",
+        "pl-PL": "Zagubiona autostrada",
+        "sr-RS": "Изгубљени аутопут",
+        "el-GR": "Χαμένη Λεωφόρος",
+        "hu-HU": "Lost Highway - Útvesztőben",
+        "he-IL": "כביש אבוד",
+        "uk-UA": "Шосе в нікуди",
+        "ko-KR": "로스트 하이웨이",
+        "pt-BR": "A Estrada Perdida",
+        "sl-SI": "Izgubljena cesta",
+        "ja-JP": "ロスト・ハイウェイ",
+        "es-MX": "Por el lado oscuro del camino",
+        "zh-TW": "驚狂",
+        "bg-BG": "Изгубената магистрала",
+        "sk-SK": "Lost Highway",
+        "ka-GE": "დაკარგული ავტომაგისტრალი",
+        "ro-RO": "Metamorfoze",
+        "fa-IR": "بزرگراه گمشده",
+        "zh-HK": "妖夜慌蹤",
+        "ca-ES": "Carretera perduda",
+        "th-TH": "ถนนพิศวง",
+        "et-EE": "Kadunud kiirtee",
+        "hr-HR": "Izgubljena autocesta",
+        "lv-LV": "Ceļš uz nekurieni",
+        "lt-LT": "Pamirštas greitkelis",
+        "fr-CA": "Route perdue"
+      },
+      "genre_ids": [
+        18,
+        53,
+        9648
+      ],
+      "vote_average": 7.554,
+      "vote_count": 3151,
+      "genres": [
+        "ドラマ",
+        "スリラー",
+        "謎"
+      ],
+      "countries": [
+        "FR",
+        "US"
+      ],
+      "directors": [
+        "デヴィッド・リンチ"
+      ]
+    },
+    {
+      "id": 409,
+      "title": "イングリッシュ・ペイシェント",
+      "year": "1996",
+      "runtime": 162,
+      "poster": "/q9eoZ215sUNGIYcEVFOSbFBRnJw.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Anthony Minghella"
+      ],
+      "original_title": "The English Patient",
+      "translations": {
+        "de-DE": "Der englische Patient",
+        "hu-HU": "Az angol beteg",
+        "es-ES": "El paciente inglés",
+        "fi-FI": "Englantilainen potilas",
+        "it-IT": "Il paziente inglese",
+        "fr-FR": "Le Patient anglais",
+        "ru-RU": "Английский пациент",
+        "da-DK": "Den engelske patient",
+        "pt-PT": "O Paciente Inglês",
+        "cs-CZ": "Anglický pacient",
+        "tr-TR": "İngiliz Hasta",
+        "zh-CN": "英国病人",
+        "no-NO": "Den Engelske Pasienten",
+        "pl-PL": "Angielski pacjent",
+        "he-IL": "הפצוע האנגלי",
+        "uk-UA": "Англійський пацієнт",
+        "ja-JP": "イングリッシュ・ペイシェント",
+        "ro-RO": "Pacientul englez",
+        "el-GR": "Ο Άγγλος Ασθενής",
+        "ko-KR": "잉글리쉬 페이션트",
+        "pt-BR": "O Paciente Inglês",
+        "sl-SI": "Angleški pacient",
+        "bg-BG": "Английският пациент",
+        "sv-SE": "Den engelske patienten",
+        "zh-TW": "英倫情人",
+        "lt-LT": "Anglas ligonis",
+        "lv-LV": "Angļu pacients",
+        "es-MX": "El Paciente Inglés",
+        "sk-SK": "Anglický pacient",
+        "fa-IR": "بیمار انگلیسی",
+        "vi-VN": "Bệnh Nhân Người Anh",
+        "ka-GE": "ინგლისელი პაციენტი",
+        "ca-ES": "El pacient anglès",
+        "th-TH": "ในความทรงจำ...ความรักอยู่ได้ชั่วนิรันดร์",
+        "zh-HK": "別問我是誰",
+        "fr-CA": "Le Patient anglais",
+        "hr-HR": "Engleski pacijent",
+        "sr-RS": "Енглески пацијент"
+      },
+      "genre_ids": [
+        18,
+        10749,
+        10752
+      ],
+      "vote_average": 7.126,
+      "vote_count": 2525,
+      "genres": [
+        "ドラマ",
+        "ロマンス",
+        "戦争"
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "directors": [
+        "アンソニー・ミンゲラ"
+      ]
+    },
+    {
+      "id": 1241983,
+      "title": "トレイン・ドリームズ",
+      "year": "2025",
+      "runtime": 102,
+      "poster": "/iSa2xkP81EKOxRGCZFja1Cdna87.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Clint Bentley"
+      ],
+      "original_title": "Train Dreams",
+      "translations": {
+        "ko-KR": "기차의 꿈",
+        "ru-RU": "Сны поездов",
+        "nl-NL": "Treindromen",
+        "uk-UA": "Потяг у снах",
+        "pl-PL": "Sny o pociągach",
+        "th-TH": "ทางรถไฟสายฝัน",
+        "he-IL": "חלומות רכבת",
+        "cs-CZ": "Sny o vlacích",
+        "tr-TR": "Tren Düşleri",
+        "es-ES": "Sueños de trenes",
+        "zh-CN": "火车梦",
+        "hr-HR": "Snovi na tračnicama",
+        "pt-BR": "Sonhos de Trem",
+        "vi-VN": "Giấc mơ xe lửa",
+        "es-MX": "Sueños de trenes",
+        "sl-SI": "Sanje na tirih",
+        "ar-AE": "أحلام قطار",
+        "ar-SA": "أحلام قطار",
+        "zh-SG": "火车梦",
+        "zh-HK": "鐵路夢影",
+        "zh-TW": "火車大夢",
+        "el-GR": "Όνειρα Τραίνων",
+        "fr-CA": "Rêves de train",
+        "hu-HU": "Az álmok vágányán",
+        "ja-JP": "トレイン・ドリームズ",
+        "hi-IN": "ट्रेन ड्रीम्स",
+        "pt-PT": "Sonhos e Comboios",
+        "ro-RO": "Trenul din vis",
+        "no-NO": "Togdrømmer",
+        "fa-IR": "قطار رویاها",
+        "bg-BG": "Влакови мечти",
+        "lt-LT": "Traukinio svajonės",
+        "ca-ES": "Somnis de trens"
+      },
+      "genre_ids": [
+        18
+      ],
+      "vote_average": 7.3,
+      "vote_count": 1295,
+      "genres": [
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Clint Bentley"
+      ]
+    },
+    {
+      "id": 82,
+      "title": "マイアミ・バイス",
+      "year": "2006",
+      "runtime": 132,
+      "poster": "/1KGD2g0wOc7WBfHc5G19reLHQxk.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Michael Mann"
+      ],
+      "original_title": "Miami Vice",
+      "translations": {
+        "fr-FR": "Miami Vice : Deux Flics à Miami",
+        "cs-CZ": "Miami Vice",
+        "es-ES": "Corrupción en Miami",
+        "pt-PT": "Miami Vice",
+        "hu-HU": "Miami Vice",
+        "zh-CN": "迈阿密风云",
+        "ru-RU": "Полиция Майами: Отдел нравов",
+        "sr-RS": "Пороци Мајамија",
+        "he-IL": "מיאמי וייס",
+        "ko-KR": "마이애미 바이스",
+        "uk-UA": "Поліція Маямі",
+        "bg-BG": "Маями Вайс",
+        "sk-SK": "Miami Vice",
+        "lt-LT": "Majamio policija",
+        "th-TH": "ไมอามี่ ไวซ์ คู่เดือดไมอามี่",
+        "ja-JP": "マイアミ・バイス",
+        "fr-CA": "Deux flics à Miami",
+        "ka-GE": "მაიამის პოლიცია",
+        "zh-HK": "邁阿密風雲",
+        "zh-TW": "邁阿密風雲",
+        "vi-VN": "Chuyên án Miami",
+        "de-AT": "Miami Vice",
+        "hi-IN": "मियामी वाइस"
+      },
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "vote_average": 6.155,
+      "vote_count": 2199,
+      "genres": [
+        "アクション",
+        "犯罪",
+        "スリラー"
+      ],
+      "countries": [
+        "DE",
+        "US"
+      ],
+      "directors": [
+        "マイケル・マン"
+      ]
+    },
+    {
+      "id": 752623,
+      "title": "ザ・ロストシティ",
+      "year": "2022",
+      "runtime": 112,
+      "poster": "/iSoAJQzZL0lsLAOu41WH1KPGzSZ.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Aaron Nee",
+        "Adam Nee"
+      ],
+      "original_title": "The Lost City",
+      "translations": {
+        "ru-RU": "Затерянный город",
+        "es-ES": "La ciudad perdida",
+        "fr-FR": "Le secret de la cité perdue",
+        "ko-KR": "로스트 시티",
+        "pt-BR": "Cidade Perdida",
+        "de-DE": "The Lost City - Das Geheimnis der verlorenen Stadt",
+        "hu-HU": "Az elveszett város",
+        "fr-CA": "La cité perdue",
+        "uk-UA": "Загублене місто",
+        "he-IL": "העיר האבודה",
+        "tr-TR": "Kayıp Şehir",
+        "th-TH": "ผจญภัยนครสาบสูญ",
+        "el-GR": "Η Χαμένη Πόλη",
+        "sk-SK": "Stratené mesto",
+        "zh-TW": "失落謎城",
+        "hr-HR": "Izgubljeni grad",
+        "pl-PL": "Zaginione miasto",
+        "ka-GE": "რომანი დაკარგულ ქალაქში",
+        "cs-CZ": "Ztracené město",
+        "zh-CN": "迷失之城",
+        "vi-VN": "Thành Phố Mất Tích",
+        "pt-PT": "A Cidade Perdida",
+        "bg-BG": "Изгубеният град",
+        "es-MX": "La ciudad perdida",
+        "ar-SA": "المدينة المفقودة",
+        "ro-RO": "Orașul pierdut",
+        "lt-LT": "Prarastas miestas",
+        "zh-HK": "失驚無神闖謎城",
+        "sr-RS": "Изгубљени град",
+        "lv-LV": "Zudusī pilsēta",
+        "ja-JP": "ザ・ロストシティ",
+        "sl-SI": "Izgubljeno mesto",
+        "fa-IR": "شهر گمشده",
+        "ca-ES": "La ciutat perduda",
+        "mk-MK": "Изгубениот град",
+        "bs-BS": "Izgubljeni grad",
+        "zh-SG": "迷失之城",
+        "et-EE": "Kadunud linn",
+        "de-AT": "The Lost City - Das Geheimnis der verlorenen Stadt",
+        "az-AZ": "İtirilmiş Şəhər"
+      },
+      "genre_ids": [
+        28,
+        12,
+        35
+      ],
+      "vote_average": 6.417,
+      "vote_count": 4236,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "コメディ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Aaron Nee",
+        "Adam Nee"
+      ]
+    }
+  ]
+}
