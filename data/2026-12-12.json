@@ -1,0 +1,521 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 430447,
+      "title": "メアリと魔女の花",
+      "year": "2017",
+      "runtime": 102,
+      "poster": "/jFYarFQI5rS59uc5MobARLTiGip.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Hiromasa Yonebayashi"
+      ],
+      "original_title": "メアリと魔女の花",
+      "translations": {
+        "en-US": "Mary and The Witch's Flower",
+        "it-IT": "Mary e il fiore della strega",
+        "fr-FR": "Mary et la fleur de la sorcière",
+        "ko-KR": "메리와 마녀의 꽃",
+        "ru-RU": "Мэри и ведьмин цветок",
+        "ja-JP": "メアリと魔女の花",
+        "sr-RS": "Мери и вештичји цвет",
+        "es-ES": "Mary y la flor de la Bruja",
+        "zh-CN": "玛丽与魔女之花",
+        "th-TH": "แมรี่ผจญแดนแม่มด",
+        "pt-BR": "Mary e a Flor da Feiticeira",
+        "sv-SE": "Mary och häxans blomma",
+        "fa-IR": "ماری و گل جادوگر",
+        "uk-UA": "Мері і відьомська квітка",
+        "pt-PT": "Mary e a Flor da Feiticeira",
+        "zh-TW": "瑪麗與魔女之花",
+        "he-IL": "קוסמים ליום אחד: הפרח המכושף",
+        "da-DK": "Mary og troldkvindens blomst",
+        "cs-CZ": "Mary a čarodějná květina",
+        "de-DE": "Mary und die Blume der Hexen",
+        "pl-PL": "Mary i kwiat czarownicy",
+        "hu-HU": "Mary és a varázsvirág",
+        "nl-NL": "Meari to Majo no Hana",
+        "es-MX": "Mary y la flor de la hechicera",
+        "bg-BG": "Мери и цветето на вещицата",
+        "no-NO": "Maya og hekseblomsten",
+        "tr-TR": "Meari to majo no hana",
+        "ar-SA": "ماري وزهرة الساحرة",
+        "fi-FI": "Mary ja Noidankukka",
+        "ca-ES": "Mary i la flor de la bruixa",
+        "sk-SK": "Maria a čarovný kvietok",
+        "zh-HK": "瑪麗與魔女之花",
+        "ro-RO": "Mary și floarea vrăjitoarei",
+        "vi-VN": "Mary và Đóa Hoa Phù Thuỷ",
+        "hr-HR": "Mary i čarobni cvijet",
+        "el-GR": "Mary and The Witch's Flower"
+      },
+      "genre_ids": [
+        16,
+        12,
+        10751,
+        14
+      ],
+      "vote_average": 7.2,
+      "vote_count": 960,
+      "genres": [
+        "アニメーション",
+        "アドベンチャー",
+        "ファミリー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "米林宏昌"
+      ]
+    },
+    {
+      "id": 697843,
+      "title": "タイラー・レイク －命の奪還－2",
+      "year": "2023",
+      "runtime": 122,
+      "poster": "/Akvsb4wO6VfSrE0a2HZ9EDoimgv.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Sam Hargrave"
+      ],
+      "original_title": "Extraction 2",
+      "translations": {
+        "pt-BR": "Resgate 2",
+        "ru-RU": "Тайлер Рейк: операция по спасению 2",
+        "fr-FR": "Tyler Rake 2",
+        "hu-HU": "Tyler Rake: A kimenekítés 2.",
+        "uk-UA": "Евакуація 2",
+        "ar-AE": "إكستراكشن 2",
+        "he-IL": "טיילר רייק: חילוץ 2",
+        "cs-CZ": "Vyproštění 2",
+        "es-ES": "Tyler Rake 2",
+        "es-MX": "Misión de rescate 2",
+        "pl-PL": "Tyler Rake 2",
+        "ko-KR": "익스트랙션 2",
+        "th-TH": "คนระห่ำภารกิจเดือด 2",
+        "de-DE": "Tyler Rake: Extraction 2",
+        "it-IT": "Tyler Rake 2",
+        "vi-VN": "Tyler Rake: Nhiệm vụ giải cứu 2",
+        "zh-CN": "惊天营救2",
+        "ja-JP": "タイラー・レイク －命の奪還－2",
+        "zh-TW": "驚天營救 2",
+        "pt-PT": "Tyler Rake: Operação de Resgate 2",
+        "hr-HR": "Cijena spasa 2",
+        "ar-SA": "إكستراكشن 2",
+        "el-GR": "Τάιλερ Ρέικ: Η Φυγάδευση 2",
+        "fa-IR": "استخراج ۲",
+        "sr-RS": "Цена спаса 2",
+        "sl-SI": "Reševanje 2",
+        "zh-HK": "驚天營救 2",
+        "ro-RO": "Operațiunea de recuperare 2",
+        "bg-BG": "Изтегляне 2",
+        "sk-SK": "Extraction 2",
+        "lt-LT": "Evakuacija 2",
+        "fr-CA": "Tyler Rake 2",
+        "zh-SG": "惊天营救 2",
+        "hi-IN": "एक्सट्रैक्शन 2",
+        "ka-GE": "დახსნა 2"
+      },
+      "genre_ids": [
+        28,
+        53,
+        80
+      ],
+      "vote_average": 7.372,
+      "vote_count": 3179,
+      "genres": [
+        "アクション",
+        "スリラー",
+        "犯罪"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "サム・ハーグレイヴ"
+      ]
+    },
+    {
+      "id": 685274,
+      "title": "機動戦士ガンダム 閃光のハサウェイ",
+      "year": "2021",
+      "runtime": 96,
+      "poster": "/rZ0JtG3VUWYGuE7j5JlmCQlcssl.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Shukou Murase"
+      ],
+      "original_title": "機動戦士ガンダム 閃光のハサウェイ",
+      "translations": {
+        "en-US": "Mobile Suit Gundam Hathaway",
+        "es-ES": "Mobile Suit Gundam Hathaway",
+        "pl-PL": "Mobile Suit Gundam Hathaway",
+        "fr-FR": "Mobile Suit Gundam : L'éclat de Hathaway",
+        "zh-CN": "机动战士高达 闪光的哈萨维",
+        "pt-BR": "Mobile Suit Gundam Hathaway",
+        "pt-PT": "Mobile Suit Gundam Hathaway",
+        "ko-KR": "기동전사 건담: 섬광의 하사웨이",
+        "zh-HK": "機動戰士高達：閃光之凱薩衛",
+        "zh-TW": "機動戰士鋼彈：閃光的哈薩威",
+        "it-IT": "Mobile Suit Gundam Hathaway",
+        "es-MX": "Mobile Suit Gundam Hathaway",
+        "vi-VN": "Chiến Sĩ Cơ Động Gundam: Tia Chớp Hathaway",
+        "de-DE": "Mobile Suit Gundam Hathaway",
+        "tr-TR": "Mobile Suit Gundam Hathaway",
+        "th-TH": "โมบิลสูท กันดั้ม ฮาธาเวย์ส แฟลช",
+        "fr-CA": "Mobile Suit Gundam : L'éclat de Hathaway",
+        "cs-CZ": "Mobile Suit Gundam Hathaway",
+        "he-IL": "חליפה ניידת גנדאם: הפלאש של הת'אוויי",
+        "hu-HU": "Mobile Suit Gundam Hathaway",
+        "el-GR": "Mobile Suit Gundam Hathaway",
+        "ro-RO": "Mobile Suit Gundam Hathaway",
+        "ru-RU": "Мобильный воин Гандам: вспышка Хэтэуэя"
+      },
+      "genre_ids": [
+        16,
+        28,
+        18,
+        878
+      ],
+      "vote_average": 7.2,
+      "vote_count": 161,
+      "genres": [
+        "アニメーション",
+        "アクション",
+        "ドラマ",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "村瀬修功"
+      ]
+    },
+    {
+      "id": 273477,
+      "title": "ゾンビーワールドへようこそ",
+      "year": "2015",
+      "runtime": 93,
+      "poster": "/nosFvSgLGv5vSEDuGYQ6Nst3UMj.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Christopher Landon"
+      ],
+      "original_title": "Scouts Guide to the Zombie Apocalypse",
+      "translations": {
+        "es-ES": "Zombie camp",
+        "de-DE": "Scouts vs. Zombies - Handbuch zur Zombie-Apokalypse",
+        "ru-RU": "Скауты против зомби",
+        "fr-FR": "Manuel de survie à l'apocalypse zombie",
+        "pt-PT": "Guia do Escuteiro Para o Apocalipse Zombie",
+        "cs-CZ": "Skautův průvodce zombie apokalypsou",
+        "ko-KR": "좀비 서바이벌 가이드",
+        "el-GR": "Προσκοπικό Εγχειρίδιο για την Αντιμετώπιση μιας Ζόμπι Αποκάλυψης",
+        "lt-LT": "Skautai prieš zombius",
+        "zh-CN": "童军手册之僵尸启示录",
+        "pl-PL": "Łowcy zombie",
+        "he-IL": "שבט הזומבים",
+        "it-IT": "Manuale scout per l'apocalisse zombie",
+        "sk-SK": "Skautov sprievodca zombie apokalypsou",
+        "tr-TR": "İzciler Zombilere Karşı",
+        "pt-BR": "Como Sobreviver a um Ataque Zumbi",
+        "uk-UA": "Скаути проти зомбі",
+        "hu-HU": "Cserkészkézikönyv zombiapokalipszis esetére",
+        "es-MX": "A La Mierda Con Los Zombis",
+        "zh-TW": "殭屍教戰守則",
+        "bg-BG": "Скаутски наръчник при зомби апокалипсис",
+        "lv-LV": "Skauti pret zombijiem",
+        "fr-CA": "Manuel de survie à l'apocalypse zombie",
+        "th-TH": "3 ลูกเสือปะทะซอมบี้",
+        "ja-JP": "ゾンビーワールドへようこそ",
+        "vi-VN": "Thây Ma & Quỷ Sứ",
+        "ro-RO": "Cum scăpăm de zombi, frate?",
+        "ar-SA": "دليل الكشافة عند هجوم الزومبي",
+        "zh-HK": "殭屍教戰守則",
+        "de-AT": "Scouts vs. Zombies - Handbuch zur Zombie-Apokalypse"
+      },
+      "genre_ids": [
+        35,
+        27
+      ],
+      "vote_average": 6.594,
+      "vote_count": 2255,
+      "genres": [
+        "コメディ",
+        "ホラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "クリストファー・ランドン"
+      ]
+    },
+    {
+      "id": 545609,
+      "title": "タイラー・レイク －命の奪還－",
+      "year": "2020",
+      "runtime": 116,
+      "poster": "/3WB9isHb8jzCpN2lA1oEJEFV3xH.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Sam Hargrave"
+      ],
+      "original_title": "Extraction",
+      "translations": {
+        "bg-BG": "Изтегляне",
+        "fr-FR": "Tyler Rake",
+        "de-DE": "Tyler Rake: Extraction",
+        "it-IT": "Tyler Rake",
+        "ru-RU": "Тайлер Рейк: Операция по спасению",
+        "pt-BR": "Resgate",
+        "pl-PL": "Tyler Rake: Ocalenie",
+        "el-GR": "Τάιλερ Ρέικ: Η Φυγάδευση",
+        "ko-KR": "익스트랙션",
+        "he-IL": "טיילר רייק: חילוץ",
+        "ar-SA": "إكستراكشن",
+        "pt-PT": "Tyler Rake: Operação de Resgate",
+        "hu-HU": "Tyler Rake: A kimenekítés",
+        "es-ES": "Tyler Rake",
+        "zh-CN": "惊天营救",
+        "cs-CZ": "Vyproštění",
+        "zh-TW": "驚天營救",
+        "th-TH": "คนระห่ำภารกิจเดือด",
+        "fr-CA": "Tyler Rake",
+        "ja-JP": "タイラー・レイク －命の奪還－",
+        "es-MX": "Misión de rescate",
+        "vi-VN": "Tyler Rake: Nhiệm vụ giải cứu",
+        "sr-RS": "Цена спаса",
+        "uk-UA": "Евакуація",
+        "ka-GE": "დახსნა",
+        "zh-HK": "驚天營救",
+        "fa-IR": "استخراج",
+        "ar-AE": "إكستراكشن",
+        "ro-RO": "Operațiunea de recuperare",
+        "hr-HR": "Cijena spasa",
+        "ca-ES": "Tyler Rake: Missió de rescat",
+        "zh-SG": "惊天营救",
+        "hi-IN": "एक्सट्रैक्शन"
+      },
+      "genre_ids": [
+        28,
+        53
+      ],
+      "vote_average": 7.272,
+      "vote_count": 6943,
+      "genres": [
+        "アクション",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "サム・ハーグレイヴ"
+      ]
+    },
+    {
+      "id": 4643,
+      "title": "守護神",
+      "year": "2006",
+      "runtime": 139,
+      "poster": "/ro0mkWaXubqzDmCs2Jdx2DllhAG.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Andrew Davis"
+      ],
+      "original_title": "The Guardian",
+      "translations": {
+        "de-DE": "Jede Sekunde zählt - The Guardian",
+        "it-IT": "The Guardian - Salvataggio in mare",
+        "tr-TR": "Koruyucu",
+        "fr-FR": "Coast Guards",
+        "ru-RU": "Спасатель",
+        "pt-PT": "O Guardião",
+        "hu-HU": "Hullámtörők",
+        "es-ES": "The Guardian",
+        "pl-PL": "Patrol",
+        "zh-CN": "惊涛大冒险",
+        "cs-CZ": "Záchranáři",
+        "el-GR": "Ο Φύλακας",
+        "da-DK": "The Guardian",
+        "ro-RO": "Gardianul",
+        "uk-UA": "Рятівник",
+        "he-IL": "המגן",
+        "ko-KR": "가디언",
+        "pt-BR": "Anjos da Vida: Mais Bravos que o Mar",
+        "bg-BG": "Пазителят",
+        "es-MX": "Guardianes de altamar",
+        "lv-LV": "Glābējs",
+        "zh-TW": "海防最前線",
+        "lt-LT": "Gelbėtojas",
+        "th-TH": "วีรบุรุษพันธุ์อึด ฝ่าทะเลเดือด",
+        "zh-HK": "驚濤搶救",
+        "fi-FI": "The Guardian - Meripelastaja",
+        "ja-JP": "守護神",
+        "sk-SK": "Záchranári",
+        "sr-RS": "Чувар"
+      },
+      "genre_ids": [
+        28,
+        12,
+        18
+      ],
+      "vote_average": 7.132,
+      "vote_count": 1783,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "アンドリュー・デイヴィス"
+      ]
+    },
+    {
+      "id": 299054,
+      "title": "エクスペンダブルズ ニューブラッド",
+      "year": "2023",
+      "runtime": 103,
+      "poster": "/cqNlq0CfRY2QvQul8kD3spb8fFJ.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Scott Waugh"
+      ],
+      "original_title": "Expend4bles",
+      "translations": {
+        "de-DE": "The Expendables 4",
+        "fr-FR": "Expendables 4",
+        "ro-RO": "Expendables 4: Eroi de sacrificiu",
+        "es-ES": "Los mercenarios 4",
+        "he-IL": "בלתי נשכחים 4",
+        "pt-PT": "Os Mercen4rios",
+        "pt-BR": "Os Mercenários 4",
+        "bg-BG": "Непобедимите 4",
+        "ru-RU": "Неудержимые 4",
+        "it-IT": "I mercen4ri - Expendables",
+        "zh-CN": "敢死队4：最终章",
+        "tr-TR": "Cehennem Melekleri 4",
+        "ko-KR": "익스펜더블 4",
+        "uk-UA": "Нестримні 4",
+        "vi-VN": "Biệt Đội Đánh Thuê 4",
+        "zh-TW": "浴血任務4",
+        "ar-SA": "المرتزقة ٤",
+        "cs-CZ": "Expend4bles: Postr4datelní",
+        "el-GR": "Οι Αναλώσιμοι 4",
+        "pl-PL": "Niezniszczalni 4",
+        "es-MX": "Los indestructibles 4",
+        "lt-LT": "Nesunaikinami 4",
+        "hu-HU": "Feláldozh4tók",
+        "zh-HK": "轟天猛將4",
+        "th-TH": "โคตรคนทีมมหากาฬ 4",
+        "hr-HR": "Plaćenici 4",
+        "ca-ES": "Els mercen4ris",
+        "ja-JP": "エクスペンダブルズ ニューブラッド",
+        "sk-SK": "Expendables 4",
+        "fa-IR": "بی‌مصرف‌ها ۴",
+        "sr-RS": "Плаћеници 4",
+        "da-DK": "The Expendables 4",
+        "sl-SI": "Plačanci 4",
+        "fr-CA": "Les s4crifiés",
+        "ka-GE": "შეუჩერებელნი 4",
+        "et-EE": "Palgasõdurid 4",
+        "lv-LV": "Neiznīcināmie 4",
+        "no-NO": "Expendables 4"
+      },
+      "genre_ids": [
+        28,
+        12,
+        53
+      ],
+      "vote_average": 5.996,
+      "vote_count": 2034,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "スリラー"
+      ],
+      "countries": [
+        "BG",
+        "FR",
+        "US",
+        "GR"
+      ],
+      "directors": [
+        "スコット・ウォー"
+      ]
+    },
+    {
+      "id": 581600,
+      "title": "スペンサー・コンフィデンシャル",
+      "year": "2020",
+      "runtime": 110,
+      "poster": "/4hSG6svBpCdv3MvMCR5Dkl2GnCi.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Peter Berg"
+      ],
+      "original_title": "Spenser Confidential",
+      "translations": {
+        "he-IL": "הצדק של ספנסר",
+        "el-GR": "Σπένσερ: Εμπιστευτικό",
+        "ru-RU": "Правосудие Спенсера",
+        "ko-KR": "스펜서 컨피덴셜",
+        "pt-BR": "Troco em Dobro",
+        "pl-PL": "Śledztwo Spensera",
+        "es-ES": "Spenser: confidencial",
+        "hu-HU": "Spenser az igazság nyomában",
+        "bg-BG": "Конфиденциално за Спенсър",
+        "tr-TR": "Spenser Kanunları",
+        "zh-CN": "斯宾塞的机密任务",
+        "es-MX": "Spenser: confidencial",
+        "cs-CZ": "Spravedlnost podle Spensera",
+        "zh-TW": "史賓賽的機密任務",
+        "pt-PT": "Spenser: Confidencial",
+        "uk-UA": "Спенсер: Конфіденційно",
+        "fr-CA": "Spenser : la justice à tout prix",
+        "th-TH": "สเปนเซอร์ ลุย ล่า ปราบทรชน",
+        "sr-RS": "Спенсер - поверљиво",
+        "ka-GE": "სპენსერის მართლმსაჯულება",
+        "vi-VN": "Công lý của Spenser",
+        "fa-IR": "محرمانه اسپنسر",
+        "ja-JP": "スペンサー・コンフィデンシャル",
+        "ug-UG": "مەخپى ۋەزىپە",
+        "zh-HK": "隱俠：地下正義"
+      },
+      "genre_ids": [
+        35,
+        28,
+        53
+      ],
+      "vote_average": 6.496,
+      "vote_count": 2630,
+      "genres": [
+        "コメディ",
+        "アクション",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ピーター・バーグ"
+      ]
+    }
+  ]
+}
