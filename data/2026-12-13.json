@@ -1,0 +1,581 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 940721,
+      "title": "ゴジラ-1.0",
+      "year": "2023",
+      "runtime": 125,
+      "poster": "/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Takashi Yamazaki"
+      ],
+      "original_title": "ゴジラ-1.0",
+      "translations": {
+        "en-US": "Godzilla Minus One",
+        "pl-PL": "Godzilla Minus One",
+        "it-IT": "Godzilla Minus One",
+        "pt-BR": "Godzilla Minus One",
+        "ko-KR": "고질라 마이너스 원",
+        "fr-FR": "Godzilla Minus One",
+        "de-DE": "Godzilla Minus One",
+        "zh-CN": "哥斯拉-1.0",
+        "ru-RU": "Годзилла: Минус один",
+        "es-MX": "Godzilla Minus One",
+        "hr-HR": "Godzilla minus jedan",
+        "nl-NL": "Godzilla Minus One",
+        "es-ES": "Godzilla Minus One",
+        "el-GR": "Godzilla Minus One",
+        "vi-VN": "Godzilla Minus One",
+        "uk-UA": "Ґодзілла: Мінус один",
+        "pt-PT": "Godzilla Minus One",
+        "tr-TR": "Godzilla Minus One",
+        "sv-SE": "Godzilla Minus One",
+        "cs-CZ": "Godzilla Minus One",
+        "zh-TW": "哥吉拉-1.0",
+        "ka-GE": "გოძილა მინუს ერთი",
+        "sl-SI": "Godzilla minus ena",
+        "fa-IR": "گودزیلا منهای یک",
+        "sr-RS": "Годзила минус један",
+        "hu-HU": "Godzilla Minus One",
+        "lt-LT": "Godzila -1.0",
+        "zh-HK": "哥斯拉-1.0",
+        "ar-SA": "غودزيلا ناقص واحد",
+        "da-DK": "Godzilla Minus One",
+        "he-IL": "Godzilla Minus One",
+        "ro-RO": "Godzilla Minus One",
+        "bg-BG": "Годзила минус едно",
+        "fi-FI": "Godzilla Minus One",
+        "id-ID": "Godzilla Minus One",
+        "sk-SK": "Godzilla Minus One",
+        "th-TH": "Godzilla Minus One",
+        "ar-AE": "غودزيلا ناقص واحد",
+        "zh-SG": "哥斯拉-1.0",
+        "hi-IN": "Godzilla Minus One",
+        "ms-MY": "Godzilla Minus One",
+        "no-NO": "Godzilla Minus One",
+        "tl-PH": "Godzilla Minus One",
+        "ca-ES": "Godzilla Mens Un",
+        "be-BY": "Гадзіла мінус адзін",
+        "lo-LO": "ກັອດຊິລລາ ໄມນັສວັນ",
+        "az-AZ": "Godzilla: Mənfi Bir",
+        "et-EE": "Godzilla Minus One"
+      },
+      "genre_ids": [
+        878,
+        27,
+        28
+      ],
+      "vote_average": 7.632,
+      "vote_count": 3812,
+      "genres": [
+        "サイエンスフィクション",
+        "ホラー",
+        "アクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "山崎貴"
+      ]
+    },
+    {
+      "id": 272,
+      "title": "バットマン ビギンズ",
+      "year": "2005",
+      "runtime": 140,
+      "poster": "/mpdTFukLMNAALO2j0yfViyoI2TF.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Christopher Nolan"
+      ],
+      "original_title": "Batman Begins",
+      "translations": {
+        "hu-HU": "Batman: Kezdődik!",
+        "tr-TR": "Batman Başlıyor",
+        "pt-PT": "Batman - O Início",
+        "ru-RU": "Бэтмен: Начало",
+        "zh-CN": "蝙蝠侠：侠影之谜",
+        "pl-PL": "Batman - Początek",
+        "bg-BG": "Батман в началото",
+        "he-IL": "באטמן מתחיל",
+        "cs-CZ": "Batman začíná",
+        "el-GR": "Μπάτμαν: Η αρχή",
+        "sl-SI": "Batman: Na začetku",
+        "sr-RS": "Бетмен почиње",
+        "sk-SK": "Batman začína",
+        "ja-JP": "バットマン ビギンズ",
+        "th-TH": "แบทแมน บีกินส์",
+        "ko-KR": "배트맨 비긴즈",
+        "fa-IR": "بتمن آغاز می‌کند",
+        "ro-RO": "Batman - Începuturi",
+        "zh-TW": "蝙蝠俠：開戰時刻",
+        "fr-CA": "Batman : Le commencement",
+        "uk-UA": "Бетмен: Початок",
+        "es-MX": "Batman inicia",
+        "lt-LT": "Betmenas: pradžia",
+        "et-EE": "Batman alustab",
+        "lv-LV": "Betmens: sākums",
+        "eo-EO": "Kiropterviro Komenciĝas",
+        "zh-HK": "蝙蝠俠—俠影之謎",
+        "vi-VN": "Người Dơi Bắt Đầu",
+        "uz-UZ": "Betmen: Muqaddima",
+        "ka-GE": "ბეტმენი: დასაწყისი",
+        "ar-SA": "بداية باتمان",
+        "gl-ES": "Batman Empeza",
+        "hr-HR": "Batman: Početak",
+        "ca-ES": "Batman begins",
+        "hi-IN": "बैटमैन बिगॅन्स",
+        "de-AT": "Batman Begins",
+        "ur-PK": "بیٹمین بگنز",
+        "be-BY": "Бэтмэн: Пачатак"
+      },
+      "genre_ids": [
+        18,
+        80,
+        28
+      ],
+      "vote_average": 7.734,
+      "vote_count": 23674,
+      "genres": [
+        "ドラマ",
+        "犯罪",
+        "アクション"
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "directors": [
+        "クリストファー・ノーラン"
+      ]
+    },
+    {
+      "id": 374205,
+      "title": "ONE PIECE FILM GOLD",
+      "year": "2016",
+      "runtime": 120,
+      "poster": "/jXL61GC8DzVJCK6gFSPpBmdSbFn.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Hiroaki Miyamoto"
+      ],
+      "original_title": "ONE PIECE FILM GOLD",
+      "translations": {
+        "en-US": "One Piece Film: GOLD",
+        "es-ES": "One Piece Gold",
+        "fr-FR": "One Piece: Gold",
+        "ru-RU": "Ван-Пис: Золото",
+        "it-IT": "One Piece Gold - Il film",
+        "de-DE": "One Piece: Film Gold",
+        "ko-KR": "원피스 필름 골드",
+        "zh-CN": "海贼王：黄金城",
+        "pt-BR": "One Piece Gold: O Filme",
+        "zh-TW": "航海王：GOLD",
+        "ca-ES": "One Piece: Gold",
+        "el-GR": "One Piece Film: Gold",
+        "pt-PT": "One Piece Gold",
+        "nl-NL": "One Piece Film: Gold",
+        "es-MX": "One Piece Gold: La película",
+        "tr-TR": "One Piece Film: Gold",
+        "th-TH": "วันพีช ฟิลม์ โกลด์",
+        "vi-VN": "One Piece: GOLD",
+        "zh-HK": "ONE PIECE FILM GOLD"
+      },
+      "genre_ids": [
+        28,
+        16,
+        12,
+        35
+      ],
+      "vote_average": 7.226,
+      "vote_count": 562,
+      "genres": [
+        "アクション",
+        "アニメーション",
+        "アドベンチャー",
+        "コメディ"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "宮元宏彰"
+      ]
+    },
+    {
+      "id": 400710,
+      "title": "フラットライナーズ",
+      "year": "2017",
+      "runtime": 111,
+      "poster": "/kz95HXP3Q7KMaK3nIHbas50cNyB.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Niels Arden Oplev"
+      ],
+      "original_title": "Flatliners",
+      "translations": {
+        "fr-FR": "L'Expérience interdite",
+        "es-ES": "Enganchados a la muerte",
+        "uk-UA": "Коматозники",
+        "he-IL": "קו הדממה",
+        "it-IT": "Flatliners - Linea mortale",
+        "bg-BG": "Линия на смъртта",
+        "el-GR": "Ταξιδιώτες στην Άλλη Ζωή",
+        "pt-BR": "Além da Morte",
+        "hu-HU": "Egyenesen át",
+        "ru-RU": "Коматозники",
+        "sk-SK": "Hráči so smrťou",
+        "cs-CZ": "Hráči se smrtí",
+        "tr-TR": "Çizgi Ötesi",
+        "zh-TW": "別闖陰陽界",
+        "sr-RS": "Танка линија смрти",
+        "pl-PL": "Linia życia",
+        "fr-CA": "Lignes interdites",
+        "pt-PT": "Linha Mortal",
+        "zh-CN": "灵异空间",
+        "es-MX": "Línea mortal: al límite",
+        "ko-KR": "플랫라이너",
+        "th-TH": "ขอตายวูบเดียว",
+        "hr-HR": "Tanka linija smrti",
+        "lv-LV": "Aiz dzīvības robežas",
+        "ja-JP": "フラットライナーズ",
+        "lt-LT": "Besivaikantys mirtį",
+        "zh-HK": "靈異空間",
+        "ro-RO": "Linia morții",
+        "sl-SI": "Tanka linija smrti",
+        "ar-SA": "الخط الفاصل",
+        "vi-VN": "Trải Nghiệm Điểm Chết",
+        "ka-GE": "სიკვდილის ზღვარზე",
+        "ar-AE": "الخط الفاصل",
+        "zh-SG": "灵异空间",
+        "bs-BS": "Tanka linija smrti",
+        "mk-MK": "Тенката линија на смртта",
+        "sq-AL": "Në vijën e vdekjes",
+        "fa-IR": "مرگ بازان"
+      },
+      "genre_ids": [
+        18,
+        27,
+        53
+      ],
+      "vote_average": 5.638,
+      "vote_count": 2468,
+      "genres": [
+        "ドラマ",
+        "ホラー",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Niels Arden Oplev"
+      ]
+    },
+    {
+      "id": 1330021,
+      "title": "親愛なる八本脚の友だち",
+      "year": "2026",
+      "runtime": 114,
+      "poster": "/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Olivia Newman"
+      ],
+      "original_title": "Remarkably Bright Creatures",
+      "translations": {
+        "ko-KR": "아쿠아리움이 문을 닫으면",
+        "uk-UA": "Напрочуд кмітливі створіння",
+        "it-IT": "Creature luminose",
+        "pt-BR": "Criaturas Extraordinariamente Brilhantes",
+        "fr-FR": "De si remarquables créatures",
+        "th-TH": "อควาเรียมสำหรับคน หมึก และสิ่งของ",
+        "es-MX": "Criaturas luminosas",
+        "zh-CN": "幸运有八只触手",
+        "es-ES": "Criaturas luminosas",
+        "hu-HU": "A boldogságnak nyolc karja van",
+        "zh-TW": "明亮燦爛的你",
+        "bg-BG": "Забележително ярки създания",
+        "de-DE": "Das Glück hat acht Arme",
+        "tr-TR": "Olağanüstü Akıllı Yaratıklar",
+        "ar-AE": "مخلوقات مشرقة بشكل مبهر",
+        "hr-HR": "Neobično pametna stvorenja",
+        "zh-SG": "幸运有八只触手",
+        "zh-HK": "明亮燦爛的你",
+        "cs-CZ": "Pozoruhodně bystrá stvoření",
+        "ar-SA": "مخلوقات مشرقة بشكل مبهر",
+        "fi-FI": "Merkillisen fiksuja olentoja",
+        "el-GR": "Πανέξυπνα Πλάσματα",
+        "he-IL": "יצורים נבונים להפליא",
+        "fr-CA": "De si remarquables créatures",
+        "da-DK": "Lykken har otte arme",
+        "hi-IN": "रिमार्केबली ब्राइट क्रीचर्स",
+        "ja-JP": "親愛なる八本脚の友だち",
+        "ru-RU": "Необычайно умные создания",
+        "sv-SE": "Sällsynt kloka varelser",
+        "ro-RO": "Remarcabile făpturi inteligente",
+        "pl-PL": "Niezwykle szlachetne stworzenia",
+        "pt-PT": "Criaturas Extremamente Inteligentes",
+        "vi-VN": "Kỷ vật vô giá",
+        "sr-RS": "Изузетно блистава створења"
+      },
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "vote_average": 8.302,
+      "vote_count": 1057,
+      "genres": [
+        "ドラマ",
+        "謎"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Olivia Newman"
+      ]
+    },
+    {
+      "id": 481084,
+      "title": "アダムス・ファミリー",
+      "year": "2019",
+      "runtime": 87,
+      "poster": "/vrQHL8himPbcfUhPKCVQKwMNriP.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Conrad Vernon",
+        "Greg Tiernan"
+      ],
+      "original_title": "The Addams Family",
+      "translations": {
+        "fr-FR": "La Famille Addams",
+        "it-IT": "La famiglia Addams",
+        "es-ES": "La familia Addams",
+        "bg-BG": "Семейство Адамс",
+        "uk-UA": "Родина Адамсів",
+        "ru-RU": "Семейка Аддамс",
+        "tr-TR": "Addams Ailesi",
+        "ko-KR": "아담스 패밀리",
+        "de-DE": "Die Addams Family",
+        "sv-SE": "Familjen Addams",
+        "el-GR": "Η Οικογένεια Άνταμς",
+        "da-DK": "Familien Addams",
+        "he-IL": "משפחת אדמס",
+        "fi-FI": "Perhe Addams",
+        "cs-CZ": "Addamsova rodina",
+        "sk-SK": "Rodina Addamsovcov",
+        "pt-PT": "A Família Addams",
+        "hu-HU": "Addams Family",
+        "es-MX": "Los Locos Addams",
+        "pt-BR": "A Família Addams",
+        "zh-CN": "亚当斯一家",
+        "fr-CA": "La famille Addams",
+        "pl-PL": "Rodzina Addamsów",
+        "sr-RS": "Породица Адамс",
+        "zh-TW": "阿達一族",
+        "vi-VN": "Gia Đình Addams",
+        "nl-NL": "The Addams Family",
+        "lt-LT": "Adamsų šeimynėlė",
+        "th-TH": "ตระกูลนี้ผียังหลบ",
+        "lv-LV": "Adamsu ģimene",
+        "hr-HR": "Obitelj Addams",
+        "fa-IR": "خانواده آدامز",
+        "zh-HK": "愛登士家庭",
+        "et-EE": "Addamsite suguvõsa",
+        "ka-GE": "ადამსების ოჯახი",
+        "ja-JP": "アダムス・ファミリー",
+        "ro-RO": "Familia Addams",
+        "de-AT": "Die Addams Family",
+        "de-CH": "Die Addams Family",
+        "nb-NO": "Familien Addams",
+        "no-NO": "Familien Addams",
+        "nn-NN": "Familien Addams",
+        "ar-SA": "عائلة آدم",
+        "sl-SI": "Pri Addamsovih",
+        "is-IS": "Addams fjölskyldan"
+      },
+      "genre_ids": [
+        10751,
+        16,
+        35,
+        14
+      ],
+      "vote_average": 6.61,
+      "vote_count": 2582,
+      "genres": [
+        "ファミリー",
+        "アニメーション",
+        "コメディ",
+        "ファンタジー"
+      ],
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "directors": [
+        "コンラッド・ヴァーノン",
+        "Greg Tiernan"
+      ]
+    },
+    {
+      "id": 1616687,
+      "title": "逆襲",
+      "year": "2026",
+      "runtime": 140,
+      "poster": "/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Sidharta Tata"
+      ],
+      "original_title": "Serangan Balik",
+      "translations": {
+        "en-US": "Never Surrender",
+        "de-DE": "Never Surrender",
+        "nl-NL": "Never Surrender",
+        "pt-BR": "Sem Desistir",
+        "pl-PL": "Nie poddamy się",
+        "es-ES": "No nos rendimos",
+        "th-TH": "สู้ไม่ถอย",
+        "zh-HK": "絕境反擊",
+        "fi-FI": "Never Surrender",
+        "cs-CZ": "Nikdy se nevzdávej",
+        "zh-CN": "绝境反击",
+        "tr-TR": "Asla Teslim Olma",
+        "it-IT": "Never Surrender",
+        "fr-FR": "Never Surrender",
+        "ko-KR": "네버 서렌더",
+        "pt-PT": "Não Nos Rendemos",
+        "el-GR": "Μην Παραδίνεσαι Ποτέ",
+        "hu-HU": "Soha nem adjuk fel",
+        "sk-SK": "Nikdy sa nevzdávaj",
+        "zh-TW": "絕境反擊",
+        "he-IL": "משיבים מלחמה",
+        "ca-ES": "Sense rendició",
+        "bg-BG": "Контраатака",
+        "es-MX": "No nos rendimos",
+        "ar-AE": "لا تستسلم أبدًا",
+        "fr-CA": "Sans baisser les bras",
+        "zh-SG": "绝境反击",
+        "ar-SA": "لا تستسلم أبدًا",
+        "da-DK": "Never Surrender",
+        "hr-HR": "Bez predaje",
+        "hi-IN": "नेवर सरेंडर",
+        "no-NO": "Never Surrender",
+        "ja-JP": "逆襲",
+        "ro-RO": "Nu te da bătut niciodată",
+        "tl-PH": "Never Surrender",
+        "vi-VN": "Không đầu hàng",
+        "ru-RU": "Никогда не сдавайся",
+        "sv-SE": "Never Surrender",
+        "uk-UA": "Ми не здамося",
+        "fa-IR": "هرگز تسلیم نشو"
+      },
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "vote_average": 6.904,
+      "vote_count": 99,
+      "genres": [
+        "アクション",
+        "犯罪",
+        "スリラー"
+      ],
+      "countries": [
+        "ID"
+      ],
+      "directors": [
+        "Sidharta Tata"
+      ]
+    },
+    {
+      "id": 15512,
+      "title": "モンスターVSエイリアン",
+      "year": "2009",
+      "runtime": 95,
+      "poster": "/7yt3KWZad4coxxvDl0RAKldknYF.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Rob Letterman",
+        "Conrad Vernon"
+      ],
+      "original_title": "Monsters vs Aliens",
+      "translations": {
+        "fr-FR": "Monstres contre Aliens",
+        "it-IT": "Mostri contro alieni",
+        "hu-HU": "Szörnyek az űrlények ellen",
+        "fi-FI": "Möröt vastaan muukalaiset",
+        "ru-RU": "Монстры против пришельцев",
+        "tr-TR": "Canavarlar Yaratıklara Karşı",
+        "es-ES": "Monstruos contra alienígenas",
+        "pt-PT": "Monstros vs. Aliens",
+        "cs-CZ": "Monstra vs. Vetřelci",
+        "da-DK": "Monsters mod Aliens",
+        "zh-CN": "大战外星人",
+        "pl-PL": "Potwory kontra Obcy",
+        "sk-SK": "Monštrá vs. Votrelci",
+        "bg-BG": "Чудовища срещу извънземни",
+        "he-IL": "מפלצות נגד חייזרים",
+        "el-GR": "Τέρατα κι εξωγήινοι",
+        "uk-UA": "Монстри проти чужих",
+        "ro-RO": "Monștri contra extratereștri",
+        "pt-BR": "Monstros vs Alienígenas",
+        "ko-KR": "몬스터 vs 에이리언",
+        "ca-ES": "Monstres contra alienígenes",
+        "fa-IR": "هیولاها علیه بیگانگان",
+        "hr-HR": "Čudovišta protiv vanzemaljaca",
+        "lt-LT": "Monstrai prieš ateivius",
+        "lv-LV": "Monstri pret atnācējiem",
+        "es-MX": "Monstruos vs. aliens",
+        "zh-TW": "怪獸大戰外星人",
+        "uz-UZ": "Monstrlar o‘zga sayyoraliklarga qarshi",
+        "th-TH": "มอนสเตอร์ ปะทะ เอเลี่ยน",
+        "ja-JP": "モンスターVSエイリアン",
+        "ka-GE": "ურჩხულები უცხოპლანეტელების წინააღმდეგ",
+        "sr-RS": "Чудовишта против ванземаљаца",
+        "et-EE": "Koletised tulnukate vastu",
+        "vi-VN": "Quái Vật Ác Chiến Người Ngoài Hành Tinh",
+        "fr-CA": "Monstres contre Aliens",
+        "zh-HK": "天煞撞正怪怪獸",
+        "sl-SI": "Pošasti proti Nezemljanom",
+        "ar-SA": "الوحوش ضد الفضائيين",
+        "mk-MK": "Чудовишта против вонземјани",
+        "de-AT": "Monsters vs Aliens"
+      },
+      "genre_ids": [
+        16,
+        10751,
+        12,
+        878
+      ],
+      "vote_average": 6.273,
+      "vote_count": 5231,
+      "genres": [
+        "アニメーション",
+        "ファミリー",
+        "アドベンチャー",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ロブ・レターマン",
+        "コンラッド・ヴァーノン"
+      ]
+    }
+  ]
+}
