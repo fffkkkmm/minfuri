@@ -1,0 +1,513 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 1151949,
+      "title": "ロスト・イン・シャドー",
+      "year": "2024",
+      "runtime": 145,
+      "poster": "/umMwstD2e80ugiL9Hk4njuJq8p3.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Timo Tjahjanto"
+      ],
+      "original_title": "The Shadow Strays",
+      "translations": {
+        "fr-FR": "L'Ombre Rebelle",
+        "ko-KR": "섀도우의 13",
+        "th-TH": "นักฆ่าเงาล่าทรชน",
+        "uk-UA": "Відступна тінь",
+        "pt-BR": "Através das Sombras",
+        "ja-JP": "ロスト・イン・シャドー",
+        "zh-CN": "叛影浪客",
+        "de-DE": "Codename 13",
+        "pl-PL": "Błędny cień",
+        "hu-HU": "Kóbor árnyék",
+        "nl-NL": "De Schaduw Verdwaalt",
+        "cs-CZ": "Ze stínů",
+        "tr-TR": "Asi 13",
+        "es-MX": "Fuera de las sombras",
+        "es-ES": "Fuera de las sombras",
+        "el-GR": "Η Αδέσποτη των Σκιών",
+        "ro-RO": "Nume de cod 13",
+        "zh-TW": "叛影浪客",
+        "he-IL": "מתוך הצללים",
+        "ru-RU": "Выйти из тени",
+        "vi-VN": "Sát thủ mật danh 13",
+        "fa-IR": "سایه‌گردها",
+        "pt-PT": "Perdida na Sombra",
+        "ar-AE": "المتمردة الشاردة",
+        "ar-SA": "المتمردة الشاردة",
+        "zh-HK": "叛影浪客",
+        "zh-SG": "叛影浪客",
+        "hr-HR": "Lutalice iz Sjena",
+        "fr-CA": "L'Ombre rebelle",
+        "hi-IN": "द शैडो स्ट्रेज़",
+        "bg-BG": "Бездомни сенки",
+        "sk-SK": "Z tieňov",
+        "ka-GE": "მოხეტიალე ჩრდილი",
+        "nl-BE": "De Schaduw Verdwaalt",
+        "ur-PK": "دی شیڈو اسٹریز",
+        "af-ZA": "Die Skaduwee Raak Verlore"
+      },
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "vote_average": 7.276,
+      "vote_count": 374,
+      "genres": [
+        "アクション",
+        "犯罪",
+        "スリラー"
+      ],
+      "countries": [
+        "ID"
+      ],
+      "directors": [
+        "ティモ・ジャヤント"
+      ]
+    },
+    {
+      "id": 1630409,
+      "title": "2バッドガイズ",
+      "year": "2026",
+      "runtime": 134,
+      "poster": "/cVdkTHD9GPfwIUqfjRsATdqlfVR.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Surapong Ploensang"
+      ],
+      "original_title": "คนเดือดทวงแค้น",
+      "translations": {
+        "en-US": "The Debt Collector",
+        "pt-BR": "O Cobrador de Dívidas",
+        "it-IT": "The Debt Collector",
+        "cs-CZ": "Dluhy se neodpouštějí",
+        "zh-CN": "末路讨债人",
+        "es-ES": "El cobrador de deudas",
+        "hu-HU": "A behajtó",
+        "fr-FR": "The Debt Collector",
+        "el-GR": "Συλλέκτης Χρεών",
+        "bg-BG": "Колекторът",
+        "ko-KR": "채권추심원",
+        "tr-TR": "Alacaklı",
+        "fa-IR": "شرخر",
+        "ja-JP": "2バッドガイズ",
+        "zh-HK": "難為收數佬",
+        "es-MX": "El Cobrador De Deudas",
+        "pl-PL": "Windykator",
+        "pt-PT": "O Cobrador de Dívidas",
+        "he-IL": "הגובֶה",
+        "ar-SA": "محصّل الديون",
+        "ru-RU": "Коллектор",
+        "ro-RO": "Recuperatorul de datorii",
+        "zh-TW": "末路討債人",
+        "uk-UA": "Колектор",
+        "vi-VN": "Kẻ Thu Nợ",
+        "sk-SK": "Dlhy sa neodpúšťajú"
+      },
+      "genre_ids": [
+        28,
+        53,
+        80
+      ],
+      "vote_average": 7.773,
+      "vote_count": 154,
+      "genres": [
+        "アクション",
+        "スリラー",
+        "犯罪"
+      ],
+      "countries": [
+        "TH"
+      ],
+      "directors": [
+        "สุรพงษ์ เพลินแสง"
+      ]
+    },
+    {
+      "id": 39103,
+      "title": "ドラゴンボールZ 激突!!100億パワーの戦士たち",
+      "year": "1992",
+      "runtime": 46,
+      "poster": "/oL1SqYJFcMtebCopP04RE3ylE4M.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Daisuke Nishio"
+      ],
+      "original_title": "ドラゴンボールZ 激突!!100億パワーの戦士たち",
+      "translations": {
+        "en-US": "Dragon Ball Z: The Return of Cooler",
+        "it-IT": "Dragon Ball Z - L'invasione di Neo Namek",
+        "fr-FR": "Dragon Ball Z - Cent Mille Guerriers de métal",
+        "de-DE": "Dragonball Z: Coolers Rückkehr",
+        "es-ES": "Dragon Ball Z꞉ ¡Choque! Los Guerreros de 10.000 Millones de Poder",
+        "pt-PT": "Dragon Ball Z - O Poder Misterioso",
+        "zh-CN": "龙珠Z剧场版6：激突!!100亿能量的战士们",
+        "he-IL": "דרגון בול זי: שובו של קולר",
+        "ca-ES": "Bola de drac Z: Lluita entre guerrers de força il·limitada",
+        "nl-NL": "Dragonball Z - The Return Of Cooler",
+        "pt-BR": "Dragon Ball Z: O Retorno de Cooler",
+        "hu-HU": "Dragon Ball Z Mozifilm 6 - Összecsapás! A harcos, kinek ereje 10 milliárd egység",
+        "es-MX": "Dragon Ball Z: Los Guerreros más Poderosos",
+        "ja-JP": "ドラゴンボールZ 激突!!100億パワーの戦士たち",
+        "tr-TR": "Dragon Ball Z: Soğutucunun Dönüşü",
+        "ko-KR": "드래곤볼 Z 극장판 6: 격돌!! 100억 파워의 전사들!",
+        "zh-TW": "七龍珠Z：激鬥!百億能量的戰士們",
+        "ru-RU": "Драконий жемчуг Зет 6: Сила 10 миллиардов воинов",
+        "th-TH": "ดราก้อนบอลแซด เดอะมูฟวี่ 06: การกลับมาของคูลเลอร์",
+        "zh-HK": "龍珠 Z：一百億能量戰士",
+        "vi-VN": "Bảy Viên Ngọc Rồng: Sự Trở Lại Của Cooler",
+        "ar-SA": "دراغون بول زد: عودة كُولر",
+        "el-GR": "Dragon Ball Z: Η Εισβολή στο Νεονάμεκ",
+        "da-DK": "Dragon Ball Z: Kampen mod de 10 milliarder"
+      },
+      "genre_ids": [
+        28,
+        16,
+        878
+      ],
+      "vote_average": 6.467,
+      "vote_count": 1130,
+      "genres": [
+        "アクション",
+        "アニメーション",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "西尾大介"
+      ]
+    },
+    {
+      "id": 646097,
+      "title": "レベル・リッジ",
+      "year": "2024",
+      "runtime": 131,
+      "poster": "/jH3K7tgXrPfLuBSKNQHITAsx4LP.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Jeremy Saulnier"
+      ],
+      "original_title": "Rebel Ridge",
+      "translations": {
+        "ko-KR": "레블 리지",
+        "ar-AE": "ريبل ريدج",
+        "ar-SA": "ريبل ريدج",
+        "zh-HK": "逆嶺",
+        "zh-SG": "逆岭",
+        "zh-TW": "逆嶺",
+        "he-IL": "‫רבל רידג'‫",
+        "hi-IN": "रैबल रिज",
+        "ja-JP": "レベル・リッジ",
+        "ru-RU": "Ребел Ридж",
+        "th-TH": "เรเบลริดจ์: ผ่าเมืองอยุติธรรม",
+        "uk-UA": "Ребел-Ридж",
+        "ka-GE": "მეამბოხე ქედი",
+        "fa-IR": "مرز طغیانگری",
+        "bg-BG": "Хребет на бунтовниците",
+        "lt-LT": "Sukilėlių kalnagūbris",
+        "sr-RS": "Ребел Риџ"
+      },
+      "genre_ids": [
+        80,
+        28,
+        53,
+        18
+      ],
+      "vote_average": 6.971,
+      "vote_count": 1840,
+      "genres": [
+        "犯罪",
+        "アクション",
+        "スリラー",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Jeremy Saulnier"
+      ]
+    },
+    {
+      "id": 939243,
+      "title": "ソニック × シャドウ TOKYO MISSION",
+      "year": "2024",
+      "runtime": 110,
+      "poster": "/u7MkhOKrp0ngssms7pSOJ5EDz4g.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Jeff Fowler"
+      ],
+      "original_title": "Sonic the Hedgehog 3",
+      "translations": {
+        "ko-KR": "수퍼 소닉 3",
+        "pt-BR": "Sonic 3: O Filme",
+        "hu-HU": "Sonic, a sündisznó 3.",
+        "vi-VN": "Nhím Sonic 3",
+        "el-GR": "Sonic: Η Ταινία 3",
+        "fr-FR": "Sonic 3, le film",
+        "sl-SI": "Ježek Sonic 3",
+        "ar-SA": "سونيك القنفذ 3",
+        "uk-UA": "Їжак Сонік 3",
+        "th-TH": "โซนิค เดอะ เฮดจ์ฮ็อก 3",
+        "es-MX": "Sonic 3: La película",
+        "cs-CZ": "Ježek Sonic 3",
+        "pl-PL": "Sonic 3. Szybki jak błyskawica",
+        "es-ES": "Sonic 3: La película",
+        "ro-RO": "Sonic ariciul 3",
+        "it-IT": "Sonic 3 - Il film",
+        "ka-GE": "ზღარბი სონიკი 3",
+        "zh-CN": "刺猬索尼克3",
+        "sr-RS": "Соников филм 3",
+        "zh-TW": "音速小子3",
+        "ru-RU": "Соник в кино 3",
+        "bg-BG": "Соник: Филмът 3",
+        "tr-TR": "Kirpi Sonic 3",
+        "ja-JP": "ソニック × シャドウ TOKYO MISSION",
+        "he-IL": "סוניק הסרט 3",
+        "zh-HK": "超音鼠大電影 3",
+        "hr-HR": "Sonic: Super jež 3",
+        "pt-PT": "Sonic 3: O Filme",
+        "sk-SK": "Ježko SONIC 3",
+        "et-EE": "Siil Sonic 3",
+        "lt-LT": "Ežiukas Sonic 3",
+        "fa-IR": "سونیک خارپشت ۳",
+        "az-AZ": "Sonik 3",
+        "fr-CA": "Sonic le hérisson 3",
+        "lv-LV": "Soniks 3: Filma",
+        "de-AT": "Sonic the Hedgehog 3",
+        "is-IS": "Broddgölturinn Sonic 3",
+        "sq-AL": "Sonik iriqi 3"
+      },
+      "genre_ids": [
+        28,
+        878,
+        35,
+        10751
+      ],
+      "vote_average": 7.588,
+      "vote_count": 3585,
+      "genres": [
+        "アクション",
+        "サイエンスフィクション",
+        "コメディ",
+        "ファミリー"
+      ],
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "directors": [
+        "Jeff Fowler"
+      ]
+    },
+    {
+      "id": 529216,
+      "title": "嵐の中で",
+      "year": "2018",
+      "runtime": 129,
+      "poster": "/tWVTt1jmvSS8ufwJ5FWQR8zMrpo.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Oriol Paulo"
+      ],
+      "original_title": "Durante la tormenta",
+      "translations": {
+        "en-US": "Mirage",
+        "fr-FR": "Mirage",
+        "zh-CN": "海市蜃楼",
+        "el-GR": "Η Οφθαλμαπάτη",
+        "pl-PL": "Fatamorgana",
+        "it-IT": "Durante la tormenta",
+        "pt-BR": "Durante a Tormenta",
+        "sv-SE": "Under stormen",
+        "de-DE": "Parallelwelten",
+        "zh-TW": "幻象",
+        "tr-TR": "Fırtına Anı",
+        "uk-UA": "Під час грози",
+        "ru-RU": "Во время грозы",
+        "da-DK": "Fatamorgana",
+        "pt-PT": "Durante la tormenta",
+        "he-IL": "מיראז'",
+        "ko-KR": "폭풍의 시간",
+        "es-MX": "Durante la tormenta",
+        "hu-HU": "Káprázat",
+        "cs-CZ": "Záhadná bouře",
+        "zh-HK": "幻象",
+        "bg-BG": "По време на бурята",
+        "ro-RO": "Realități alternative",
+        "ka-GE": "ჭექა-ქუხილის დროს",
+        "vi-VN": "Ảo Ảnh",
+        "ca-ES": "Durant la tempesta",
+        "fi-FI": "Myrskyn aikana",
+        "ja-JP": "嵐の中で",
+        "lt-LT": "Miražas",
+        "no-NO": "Fatamorgana",
+        "th-TH": "ภาพลวงตา",
+        "hr-HR": "Za vrijeme oluje"
+      },
+      "genre_ids": [
+        53,
+        18,
+        9648,
+        14
+      ],
+      "vote_average": 7.452,
+      "vote_count": 2114,
+      "genres": [
+        "スリラー",
+        "ドラマ",
+        "謎",
+        "ファンタジー"
+      ],
+      "countries": [
+        "ES"
+      ],
+      "directors": [
+        "オリオル・パウロ"
+      ]
+    },
+    {
+      "id": 546554,
+      "title": "ナイブズ・アウト 名探偵と刃の館の秘密",
+      "year": "2019",
+      "runtime": 131,
+      "poster": "/eaGuYK7NqmWNF0hvjotd3Rg1NHE.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Rian Johnson"
+      ],
+      "original_title": "Knives Out",
+      "translations": {
+        "bg-BG": "Вади ножовете",
+        "fr-FR": "À couteaux tirés",
+        "da-DK": "Knives Out - Var det mord?",
+        "ru-RU": "Достать ножи",
+        "it-IT": "Cena con delitto - Knives Out",
+        "ko-KR": "나이브스 아웃",
+        "es-ES": "Puñales por la espalda",
+        "cs-CZ": "Na nože",
+        "pt-BR": "Entre Facas e Segredos",
+        "hu-HU": "Tőrbe ejtve",
+        "fi-FI": "Veitset esiin - kaikki ovat epäiltyjä",
+        "el-GR": "Στα Μαχαίρια",
+        "tr-TR": "Bıçaklar Çekildi",
+        "uk-UA": "Ножі наголо",
+        "sk-SK": "Na nože",
+        "es-MX": "Entre Navajas y Secretos",
+        "zh-CN": "利刃出鞘",
+        "he-IL": "רצח כתוב היטב",
+        "pl-PL": "Na noże",
+        "zh-TW": "鋒迴路轉",
+        "ro-RO": "La cuțite",
+        "vi-VN": "Kẻ đâm lén",
+        "lt-LT": "Ištraukti peiliai",
+        "fr-CA": "À couteaux tirés",
+        "zh-HK": "神探白朗：福比利大宅謀殺案",
+        "sr-RS": "Нож у леђа",
+        "de-DE": "Knives Out - Mord ist Familiensache",
+        "pt-PT": "Knives Out: Todos São Suspeitos",
+        "ja-JP": "ナイブズ・アウト 名探偵と刃の館の秘密",
+        "sl-SI": "Nož v hrbet",
+        "hr-HR": "Nož u leđa",
+        "th-TH": "ฆาตกรรมหรรษา ใครฆ่าคุณปู่",
+        "lv-LV": "Uz nažiem",
+        "ar-SA": "أخرجوا السكاكين",
+        "ka-GE": "დანების ამოღება",
+        "ar-AE": "اخرجوا السكاكين",
+        "fa-IR": "چاقوکشی",
+        "ca-ES": "Punyals per l'esquena",
+        "zh-SG": "利刃出鞘",
+        "de-AT": "Knives Out - Mord ist Familiensache",
+        "de-CH": "Knives Out - Mord ist Familiensache",
+        "et-EE": "Nugade peal",
+        "az-AZ": "Bıçaqlar çəkildi"
+      },
+      "genre_ids": [
+        35,
+        80,
+        9648
+      ],
+      "vote_average": 7.844,
+      "vote_count": 14947,
+      "genres": [
+        "コメディ",
+        "犯罪",
+        "謎"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ライアン・ジョンソン"
+      ]
+    },
+    {
+      "id": 14943,
+      "title": "クローズZERO",
+      "year": "2007",
+      "runtime": 130,
+      "poster": "/jbBNNIAZkwYvRktUZeLuJ7pqVS4.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Takashi Miike"
+      ],
+      "original_title": "クローズZERO",
+      "translations": {
+        "en-US": "Crows Zero",
+        "fr-FR": "Crows Zero",
+        "de-DE": "Crows Zero",
+        "es-ES": "Crows Zero",
+        "zh-CN": "热血高校",
+        "it-IT": "Crows Zero",
+        "ru-RU": "Вороны: Начало",
+        "pt-PT": "Operação Corvo",
+        "cs-CZ": "Crows Zero",
+        "tr-TR": "Crows Zero",
+        "pt-BR": "Operação Corvo",
+        "ko-KR": "크로우즈 제로",
+        "sv-SE": "Crows Zero",
+        "ja-JP": "クローズZERO",
+        "es-MX": "El instituto de los cuervos 1",
+        "nl-NL": "Kurôzu Zero",
+        "zh-TW": "熱血高校",
+        "vi-VN": "Bá Vương Học Đường",
+        "th-TH": "เรียกเขาว่าอีกา",
+        "zh-HK": "熱血高校",
+        "uk-UA": "Ворони: Зеро"
+      },
+      "genre_ids": [
+        28,
+        35,
+        80
+      ],
+      "vote_average": 7.098,
+      "vote_count": 415,
+      "genres": [
+        "アクション",
+        "コメディ",
+        "犯罪"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "三池崇史"
+      ]
+    }
+  ]
+}
