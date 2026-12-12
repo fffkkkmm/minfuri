@@ -1,0 +1,545 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 915935,
+      "title": "落下の解剖学",
+      "year": "2023",
+      "runtime": 151,
+      "poster": "/rwXOCzzad5fPbydyJvECQmK0eHg.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Justine Triet"
+      ],
+      "original_title": "Anatomie d'une chute",
+      "translations": {
+        "en-US": "Anatomy of a Fall",
+        "it-IT": "Anatomia di una caduta",
+        "de-DE": "Anatomie eines Falls",
+        "es-ES": "Anatomía de una caída",
+        "ru-RU": "Анатомия падения",
+        "zh-CN": "坠落的审判",
+        "cs-CZ": "Anatomie pádu",
+        "he-IL": "אנטומיה של נפילה",
+        "es-MX": "Anatomía de una Caída",
+        "hu-HU": "Egy zuhanás anatómiája",
+        "ko-KR": "추락의 해부",
+        "el-GR": "Ανατομία Μιας Πτώσης",
+        "uk-UA": "Анатомія падіння",
+        "sv-SE": "Fritt fall",
+        "th-TH": "เขาบอกว่าเธอฆ่า",
+        "nl-NL": "Anatomy of a Fall",
+        "ar-SA": "تشريح السقوط",
+        "pt-PT": "Anatomia de Uma Queda",
+        "tr-TR": "Bir Düşüşün Anatomisi",
+        "zh-HK": "墮下的對證",
+        "vi-VN": "Kỳ Án Trên Đồi Tuyết",
+        "pt-BR": "Anatomia de uma Queda",
+        "sl-SI": "Anatomija padca",
+        "pl-PL": "Anatomia upadku",
+        "zh-TW": "墜惡真相",
+        "ca-ES": "Anatomia d’una caiguda",
+        "bg-BG": "Анатомия на едно падане",
+        "sr-RS": "Анатомија пада",
+        "ro-RO": "Anatomia unei prăbușiri",
+        "da-DK": "Frit Fald",
+        "ja-JP": "落下の解剖学",
+        "fa-IR": "آناتومی یک سقوط",
+        "ka-GE": "ვარდნის ანატომია",
+        "lt-LT": "Kryčio anatomija",
+        "fi-FI": "Putoamisen anatomia",
+        "sk-SK": "Anatómia pádu",
+        "et-EE": "Langemise anatoomia",
+        "lv-LV": "Kritiena anatomija"
+      },
+      "genre_ids": [
+        53,
+        9648,
+        80
+      ],
+      "vote_average": 7.509,
+      "vote_count": 3647,
+      "genres": [
+        "スリラー",
+        "謎",
+        "犯罪"
+      ],
+      "countries": [
+        "FR"
+      ],
+      "directors": [
+        "ジュスティーヌ・トリエ"
+      ]
+    },
+    {
+      "id": 581032,
+      "title": "この茫漠たる荒野で",
+      "year": "2020",
+      "runtime": 118,
+      "poster": "/xIoB3HAnnPwdjnjOBqReMKlaCA9.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Paul Greengrass"
+      ],
+      "original_title": "News of the World",
+      "translations": {
+        "ru-RU": "Новости со всех концов света",
+        "fr-FR": "La Mission",
+        "cs-CZ": "Zprávy ze světa",
+        "pt-BR": "Relatos do Mundo",
+        "it-IT": "Notizie dal mondo",
+        "tr-TR": "Dünyadan Haberler",
+        "hu-HU": "A kapitány küldetése",
+        "zh-TW": "讀報人",
+        "es-ES": "Noticias del gran mundo",
+        "es-MX": "Noticias del Mundo",
+        "ko-KR": "뉴스 오브 더 월드",
+        "zh-CN": "世界新闻",
+        "el-GR": "Του Κόσμου τα Νέα",
+        "nl-NL": "News of the World",
+        "pl-PL": "Nowiny ze świata",
+        "pt-PT": "Notícias do Mundo",
+        "uk-UA": "Новини з усього світу",
+        "he-IL": "חדשות העולם הגדול",
+        "vi-VN": "Chuyến Đi Định Mệnh",
+        "bg-BG": "Новини от света",
+        "lt-LT": "Pasaulio naujienos",
+        "de-DE": "Neues aus der Welt",
+        "ar-SA": "أخبار العالم",
+        "th-TH": "สู่เส้นทางกลับบ้าน",
+        "ja-JP": "この茫漠たる荒野で",
+        "zh-HK": "結叛同行",
+        "sr-RS": "Вести из света",
+        "sl-SI": "Novice sveta",
+        "fr-CA": "La mission",
+        "sk-SK": "Zprávy zo sveta",
+        "fa-IR": "اخبار جهان",
+        "et-EE": "Uudiseid laiast ilmast",
+        "ro-RO": "Noutăți din lumea largă"
+      },
+      "genre_ids": [
+        18,
+        37
+      ],
+      "vote_average": 6.896,
+      "vote_count": 2048,
+      "genres": [
+        "ドラマ",
+        "西洋"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ポール・グリーングラス"
+      ]
+    },
+    {
+      "id": 1522689,
+      "title": "私たちが結婚を決めた理由 それから",
+      "year": "2026",
+      "runtime": 112,
+      "poster": "/bryabj342aiJaPirbcxMdS6Tde6.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Tyler Perry"
+      ],
+      "original_title": "Why Did I Get Married Again?",
+      "translations": {
+        "uk-UA": "Навіщо ми одружуємося знову?",
+        "ko-KR": "내가 왜 또 결혼했을까?",
+        "ro-RO": "Oare de ce m-am căsătorit?",
+        "zh-CN": "我为什么又结婚了？",
+        "es-ES": "¿Por qué me casé, entonces?",
+        "pt-PT": "Mas Afinal, Porque É Que Me Casei?",
+        "pt-BR": "Por Que Eu Me Casei de Novo?",
+        "tr-TR": "Neden Tekrar Evlendim?",
+        "he-IL": "למה התחתנתי שוב?",
+        "de-DE": "Auch Liebe macht mal Ferien 3",
+        "fr-FR": "Pourquoi je me suis marié, déjà ?",
+        "el-GR": "Γιατί Παντρεύτηκα Είπαμε;",
+        "bg-BG": "Защо се ожених отново?",
+        "cs-CZ": "Proč jsem se to vlastně ženil?",
+        "ar-AE": "لماذا نتزوج ثانية؟",
+        "zh-HK": "我為甚麼結婚 3",
+        "ar-SA": "لماذا نتزوج ثانية؟",
+        "zh-SG": "我为什么又结婚了？",
+        "zh-TW": "結婚真好 3",
+        "fi-FI": "Miksi menin naimisiin taas?",
+        "fr-CA": "Pourquoi je me suis marié, déjà?",
+        "hr-HR": "Brak je mrak 3",
+        "ja-JP": "私たちが結婚を決めた理由 それから",
+        "hu-HU": "Miért is házasodtam meg?",
+        "es-MX": "¿Por qué me casé, entonces?",
+        "ru-RU": "Зачем мы опять женимся?",
+        "pl-PL": "Małżeństwa i ich przekleństwa 3",
+        "vi-VN": "Tại sao tôi lại kết hôn nữa?",
+        "th-TH": "วิวาห์ป่วนชวนอลวน... อีกแล้ว",
+        "lt-LT": "Kodėl aš vėl susituokiau?"
+      },
+      "genre_ids": [
+        35,
+        10749,
+        18
+      ],
+      "vote_average": 6.5,
+      "vote_count": 52,
+      "genres": [
+        "コメディ",
+        "ロマンス",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "タイラー・ペリー"
+      ]
+    },
+    {
+      "id": 860508,
+      "title": "ウィスパーマン",
+      "year": "2026",
+      "runtime": 114,
+      "poster": "/6UqflU8Qqkz7Dq4swJPqs0ZJjY4.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "James Ashcroft"
+      ],
+      "original_title": "The Whisper Man",
+      "translations": {
+        "ko-KR": "위스퍼맨",
+        "es-ES": "Susurran tu nombre",
+        "de-DE": "Der Kinderflüsterer",
+        "uk-UA": "Шепотун",
+        "hr-HR": "Šaptač",
+        "pl-PL": "Szeptacz",
+        "es-MX": "Susurran tu nombre",
+        "it-IT": "L'uomo dei sussurri",
+        "zh-CN": "耳语者",
+        "ja-JP": "ウィスパーマン",
+        "pt-BR": "O Homem que Sussurra",
+        "hu-HU": "A Suttogó",
+        "ru-RU": "Шепот за окном",
+        "pt-PT": "O Homem dos Sussurros",
+        "th-TH": "เสียงกระซิบ",
+        "vi-VN": "Người thì thầm",
+        "ca-ES": "Xiuxiuegen el teu nom",
+        "cs-CZ": "Našeptávač",
+        "bg-BG": "Шепнещият",
+        "he-IL": "איש הלחישות",
+        "zh-TW": "耳語人",
+        "tr-TR": "Fısıltı Adam",
+        "ar-AE": "الهامس",
+        "ar-SA": "الهامس",
+        "fi-FI": "Kuiskaaja",
+        "zh-HK": "耳語人",
+        "zh-SG": "耳语人",
+        "hi-IN": "द व्हिस्पर मैन",
+        "el-GR": "Ο Ψιθυριστής",
+        "fr-CA": "L'homme aux murmures",
+        "ro-RO": "Omul Șoapta",
+        "no-NO": "Barnehviskeren",
+        "ur-PK": "دی وسپر مین",
+        "fa-IR": "مرد نجواگر",
+        "ka-GE": "მოჩურჩულე",
+        "lt-LT": "Šnabždėtojas",
+        "sr-RS": "Шаптач"
+      },
+      "genre_ids": [
+        80,
+        18,
+        53
+      ],
+      "vote_average": 6.757,
+      "vote_count": 1080,
+      "genres": [
+        "犯罪",
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "James Ashcroft"
+      ]
+    },
+    {
+      "id": 124905,
+      "title": "GODZILLA ゴジラ",
+      "year": "2014",
+      "runtime": 123,
+      "poster": "/yoFw7jHtnUeRg4bCnuv7CA1Ytqq.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Gareth Edwards"
+      ],
+      "original_title": "Godzilla",
+      "translations": {
+        "zh-CN": "哥斯拉",
+        "ru-RU": "Годзилла",
+        "pt-PT": "Godzilla",
+        "sk-SK": "Godzilla",
+        "el-GR": "Γκοτζίλα",
+        "he-IL": "גודזילה",
+        "cs-CZ": "Godzilla",
+        "pl-PL": "Godzilla",
+        "th-TH": "ก็อดซิลล่า",
+        "lt-LT": "Godzila",
+        "bg-BG": "Годзила",
+        "ja-JP": "GODZILLA ゴジラ",
+        "ko-KR": "고질라",
+        "ar-SA": "غودزيلا",
+        "uk-UA": "Ґодзілла",
+        "zh-TW": "哥吉拉",
+        "es-MX": "Godzilla",
+        "zh-HK": "哥斯拉",
+        "sr-RS": "Годзила",
+        "sl-SI": "Godzila",
+        "vi-VN": "Chúa Tể Godzilla",
+        "hr-HR": "Godzilla",
+        "hi-IN": "गॉडज़िला",
+        "ka-GE": "გოძილა",
+        "fa-IR": "گودزیلا",
+        "id-ID": "Godzilla",
+        "be-BY": "Гадзіла"
+      },
+      "genre_ids": [
+        28,
+        18,
+        878
+      ],
+      "vote_average": 6.371,
+      "vote_count": 10229,
+      "genres": [
+        "アクション",
+        "ドラマ",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ギャレス・エドワーズ"
+      ]
+    },
+    {
+      "id": 829560,
+      "title": "愛は、新たな日々へ",
+      "year": "2022",
+      "runtime": 112,
+      "poster": "/qHbH6hGbzT5XQdpvQd7JItLfpr3.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Barbara Białowąs",
+        "Tomasz Mandes"
+      ],
+      "original_title": "Kolejne 365 dni",
+      "translations": {
+        "en-US": "The Next 365 Days",
+        "es-ES": "365 días más",
+        "fr-FR": "365 jours : L'Année d'après",
+        "pt-BR": "365 Dias Finais",
+        "uk-UA": "Наступні 365 днів",
+        "zh-HK": "禁室 365 天之後：明日之慾",
+        "de-DE": "365 Days - Noch ein Tag",
+        "ko-KR": "또 다른 365일",
+        "th-TH": "อีก 365 วัน",
+        "it-IT": "Altri 365 giorni",
+        "nl-NL": "The Next 365 Days",
+        "cs-CZ": "Dalších 365 dní",
+        "fi-FI": "The Next 365 Days",
+        "hu-HU": "365 nap: Egy újabb nap",
+        "tr-TR": "365 Gün Daha",
+        "fr-CA": "365 jours : L'année d'après",
+        "sv-SE": "The Next 365 Days",
+        "es-MX": "365 días más",
+        "ro-RO": "Următoarele 365 de zile",
+        "ja-JP": "愛は、新たな日々へ",
+        "hr-HR": "Još 365 dana",
+        "vi-VN": "365 Ngày Tiếp Theo",
+        "el-GR": "Οι Επόμενες 365 Μέρες",
+        "ru-RU": "Еще 365 дней",
+        "he-IL": "365 הימים הבאים",
+        "lt-LT": "Kitos 365 dienos",
+        "ar-SA": "الـ 365 يومًا التالية",
+        "pt-PT": "Mais 365 Dias",
+        "zh-TW": "再現之慾",
+        "sk-SK": "365 dní - ďalších 365 dní",
+        "bg-BG": "365  дни: Следващите",
+        "sl-SI": "Naslednjih 365 dni",
+        "ka-GE": "შემდეგი 365 დღე"
+      },
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "vote_average": 6.36,
+      "vote_count": 1366,
+      "genres": [
+        "ロマンス",
+        "ドラマ"
+      ],
+      "countries": [
+        "PL"
+      ],
+      "directors": [
+        "Tomasz Mandes",
+        "Barbara Białowąs"
+      ]
+    },
+    {
+      "id": 274,
+      "title": "羊たちの沈黙",
+      "year": "1991",
+      "runtime": 118,
+      "poster": "/aXDd5Nwwr9M8erJo3C7u0ehoeG5.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Jonathan Demme"
+      ],
+      "original_title": "The Silence of the Lambs",
+      "translations": {
+        "de-DE": "Das Schweigen der Lämmer",
+        "ru-RU": "Молчание ягнят",
+        "fr-FR": "Le Silence des agneaux",
+        "hu-HU": "A Bárányok hallgatnak",
+        "it-IT": "Il silenzio degli innocenti",
+        "tr-TR": "Kuzuların Sessizliği",
+        "pt-PT": "O Silêncio dos Inocentes",
+        "fi-FI": "Uhrilampaat",
+        "es-ES": "El silencio de los corderos",
+        "zh-CN": "沉默的羔羊",
+        "pl-PL": "Milczenie owiec",
+        "cs-CZ": "Mlčení jehňátek",
+        "sv-SE": "När lammen tystnar",
+        "da-DK": "Ondskabens øjne",
+        "sr-RS": "Кад јагањци утихну",
+        "ja-JP": "羊たちの沈黙",
+        "el-GR": "Η Σιωπή των Αμνών",
+        "he-IL": "שתיקת הכבשים",
+        "uk-UA": "Мовчання ягнят",
+        "ro-RO": "Tăcerea mieilor",
+        "fa-IR": "سکوت بره‌ها",
+        "bg-BG": "Мълчанието на агнетата",
+        "ko-KR": "양들의 침묵",
+        "pt-BR": "O Silêncio dos Inocentes",
+        "fr-CA": "Le silence des agneaux",
+        "lt-LT": "Avinėlių tylėjimas",
+        "et-EE": "Voonakeste vaikimine",
+        "no-NO": "Nattsvermeren",
+        "vi-VN": "Sự Im Lặng Của Bầy Cừu",
+        "sl-SI": "Ko jagenjčki obmolknejo",
+        "sk-SK": "Mlčanie jahniat",
+        "ca-ES": "El silenci dels anyells",
+        "zh-TW": "沉默的羔羊",
+        "nb-NO": "Nattsvermeren",
+        "lv-LV": "Jēru klusēšana",
+        "zh-HK": "沉默的羔羊",
+        "es-MX": "El Silencio de los Inocentes",
+        "th-TH": "อำมหิตไม่เงียบ",
+        "ar-SA": "صمت الحملان",
+        "hr-HR": "Kad jaganjci utihnu",
+        "ka-GE": "კრავთა დუმილი"
+      },
+      "genre_ids": [
+        80,
+        53,
+        18
+      ],
+      "vote_average": 8.346,
+      "vote_count": 19024,
+      "genres": [
+        "犯罪",
+        "スリラー",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ジョナサン・デミ"
+      ]
+    },
+    {
+      "id": 431530,
+      "title": "バッド・ママのクリスマス",
+      "year": "2017",
+      "runtime": 104,
+      "poster": "/gPNHolu7AGnrB7r5kvJRRTfwMFR.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Scott Moore",
+        "Jon Lucas"
+      ],
+      "original_title": "A Bad Moms Christmas",
+      "translations": {
+        "fr-FR": "Bad Moms 2",
+        "it-IT": "Bad Moms 2 - Mamme molto più cattive",
+        "ru-RU": "Очень плохие мамочки 2",
+        "uk-UA": "Дуже погані матусі 2",
+        "de-DE": "Bad Moms 2",
+        "hu-HU": "Rossz anyák karácsonya",
+        "tr-TR": "Eyvah Annem Dağıttı 2",
+        "he-IL": "אמהות רעות 2: לשרוד את החג",
+        "sk-SK": "Matky rebelky: Šťastné a veselé",
+        "pt-BR": "Perfeita é a Mãe 2",
+        "bg-BG": "Палави мамчета по Коледа",
+        "pl-PL": "Złe mamuśki 2: Jak przetrwać święta",
+        "es-ES": "El Gran Desmadre (Malas Madres 2)",
+        "sr-RS": "Опасне маме 2: Божић",
+        "el-GR": "Μαμάδες Με Κακή Διαγωγή: Χριστούγεννα Εκτός Ελέγχου",
+        "zh-CN": "坏妈妈的圣诞节",
+        "ro-RO": "Mame bune și nebune 2",
+        "es-MX": "La Navidad de las madres rebeldes",
+        "pt-PT": "Mães à Solta 2",
+        "cs-CZ": "Matky na tahu o Vánocích",
+        "ko-KR": "배드 맘스 크리스마스",
+        "fr-CA": "Les mères indignes se tapent Noël",
+        "fi-FI": "Bad Moms 2",
+        "lv-LV": "Sliktās mammas 2",
+        "ja-JP": "バッド・ママのクリスマス",
+        "lt-LT": "Blogos mamos ir jų Kalėdos",
+        "no-NO": "Bad Moms 2",
+        "zh-HK": "C 奶同學會 2",
+        "zh-TW": "阿姐響叮噹",
+        "th-TH": "คริสต์มาสป่วนแก๊งแม่ชวนคึก",
+        "sl-SI": "Poredne mame 2: Božič",
+        "hr-HR": "Božić kod zločestih mama",
+        "ca-ES": "Males mares 2",
+        "de-AT": "Bad Moms 2",
+        "de-CH": "Bad Moms 2",
+        "zh-SG": "坏妈妈的圣诞节",
+        "ar-SA": "الأمهات السيئات وعيد الميلاد",
+        "ar-AE": "الأمهات السيئات وعيد الميلاد",
+        "vi-VN": "Những Bà Mẹ \"Ngoan\": Giáng Sinh",
+        "ka-GE": "ცუდი დედიკოები 2: ახალი წელი"
+      },
+      "genre_ids": [
+        35
+      ],
+      "vote_average": 6.307,
+      "vote_count": 2269,
+      "genres": [
+        "コメディ"
+      ],
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "directors": [
+        "Scott Moore",
+        "Jon Lucas"
+      ]
+    }
+  ]
+}
