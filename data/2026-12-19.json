@@ -1,0 +1,513 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 602063,
+      "title": "るろうに剣心 最終章 The Final",
+      "year": "2021",
+      "runtime": 138,
+      "poster": "/51RcNHA3QdoJox2ewtpzPSDyEVR.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Keishi Otomo"
+      ],
+      "original_title": "るろうに剣心 最終章 The Final",
+      "translations": {
+        "en-US": "Rurouni Kenshin: The Final",
+        "fr-FR": "Kenshin : L’Achèvement",
+        "zh-CN": "浪客剑心最终章：人诛篇",
+        "it-IT": "Rurouni Kenshin - The Final",
+        "pt-BR": "Samurai X: O Final",
+        "pl-PL": "Rurouni Kenshin: The Final - Part 4",
+        "es-MX": "Samurái X: El fin",
+        "ko-KR": "바람의 검심 최종장: 더 파이널",
+        "th-TH": "รูโรนิ เคนชิน ซามูไรพเนจร ปัจฉิมบท",
+        "zh-TW": "神劍闖江湖︰The Final",
+        "el-GR": "Rurouni Kenshin: Το Τέλος",
+        "de-DE": "Rurouni Kenshin: The Final",
+        "es-ES": "Kenshin, el guerrero samurái: El final",
+        "vi-VN": "Lãng Khách Kenshin: Hồi Kết",
+        "hu-HU": "Rurouni Kenshin: A vég",
+        "he-IL": "רורואוני קנשין: סוף דבר",
+        "ru-RU": "Бродяга Кэнсин: Финал",
+        "uk-UA": "Мандрівний Кеншін. Кінець",
+        "zh-HK": "浪客劍心 最終章 The Final",
+        "ja-JP": "るろうに剣心 最終章 The Final",
+        "cs-CZ": "Potulný samuraj Kenšin: Konec",
+        "tr-TR": "Rurouni Kenshin: Final",
+        "lt-LT": "Klajoklis Kenšinas: Paskutinis skyrius I dalis",
+        "pt-PT": "Kenshin: O Samurai Errante: O Final",
+        "ro-RO": "Kenshin Rătăcitorul: Sfârşitul",
+        "bg-BG": "Скитникът Кеншин: Финалът",
+        "sk-SK": "Potulný samuraj Kenšin: Koniec",
+        "id-ID": "Rurouni Kenshin: The Final"
+      },
+      "genre_ids": [
+        28,
+        12,
+        36,
+        18
+      ],
+      "vote_average": 7.675,
+      "vote_count": 579,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "履歴",
+        "ドラマ"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "大友啓史"
+      ]
+    },
+    {
+      "id": 76492,
+      "title": "モンスター・ホテル",
+      "year": "2012",
+      "runtime": 91,
+      "poster": "/8GjJVJ7WcxY0cMJLUAOLaHhHPCs.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Genndy Tartakovsky"
+      ],
+      "original_title": "Hotel Transylvania",
+      "translations": {
+        "fr-FR": "Hôtel Transylvanie",
+        "ru-RU": "Монстры на каникулах",
+        "de-DE": "Hotel Transsilvanien",
+        "es-ES": "Hotel Transilvania",
+        "zh-CN": "精灵旅社",
+        "he-IL": "מפלצת של מלון",
+        "vi-VN": "Khách Sạn Huyền Bí",
+        "cs-CZ": "Hotel Transylvánie",
+        "nl-NL": "Hotel Transsylvanië - Hotel Vol Monsters",
+        "tr-TR": "Otel Transilvanya",
+        "hu-HU": "Hotel Transylvania - Ahol a szörnyek lazulnak",
+        "pl-PL": "Hotel Transylwania",
+        "sv-SE": "Hotell Transylvanien",
+        "bg-BG": "Хотел Трансилвания",
+        "el-GR": "Ξενοδοχείο για Τέρατα",
+        "sk-SK": "Hotel Transylvánia",
+        "th-TH": "โรงแรมผี หนีไปพักร้อน",
+        "ja-JP": "モンスター・ホテル",
+        "ro-RO": "Hotel Transilvania",
+        "ko-KR": "몬스터 호텔",
+        "fa-IR": "هتل ترانسیلوانیا",
+        "pt-BR": "Hotel Transilvânia",
+        "uk-UA": "Монстри на канікулах",
+        "sr-RS": "Хотел Трансилванија",
+        "fr-CA": "Hôtel Transylvanie",
+        "zh-TW": "尖叫旅社",
+        "ca-ES": "Hotel Transsilvània",
+        "lv-LV": "Viesnīca Transilvānija",
+        "hr-HR": "Hotel Transilvanija",
+        "lt-LT": "Monstrų viešbutis",
+        "zh-HK": "鬼靈精怪大酒店",
+        "sl-SI": "Hotel Transilvanija",
+        "so-SO": "Huteelka Wuxuushta",
+        "ar-SA": "فندق ترانسلفانيا",
+        "ka-GE": "სასტუმრო ტრანსილვანია",
+        "et-EE": "Hotell Transilvaania",
+        "is-IS": "Hótel Transylvanía",
+        "de-AT": "Hotel Transsilvanien",
+        "az-AZ": "Bədheybətlər tətildə",
+        "si-LK": "රාක්ෂ භවන"
+      },
+      "genre_ids": [
+        16,
+        35,
+        10751,
+        14
+      ],
+      "vote_average": 6.976,
+      "vote_count": 9567,
+      "genres": [
+        "アニメーション",
+        "コメディ",
+        "ファミリー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Genndy Tartakovsky"
+      ]
+    },
+    {
+      "id": 999644,
+      "title": "バト・ミツバにはゼッタイ呼ばないから",
+      "year": "2023",
+      "runtime": 103,
+      "poster": "/ukpifWBW2xEmMtJX4bCpoNpWEr2.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Sammi Cohen"
+      ],
+      "original_title": "You Are So Not Invited to My Bat Mitzvah",
+      "translations": {
+        "es-ES": "Ni de coña estás invitada a mi bat mitsvá",
+        "pt-BR": "Você Não Tá Convidada pro Meu Bat Mitzvá!",
+        "fr-FR": "Tu peux oublier ma bat-mitsva !",
+        "ko-KR": "내 성인식에 절대 오지 마!",
+        "de-DE": "Du bist sowas von nicht zu meiner Bat-Mizwa eingeladen",
+        "pl-PL": "Nie jesteś zaproszona na moją bat micwę",
+        "uk-UA": "Тебе не запрошено на мою бат-міцву",
+        "it-IT": "Non sei invitata al mio bat mitzvah",
+        "th-TH": "บัทมิซวาห์ฉัน อย่าได้ฝันว่าจะชวนเธอ",
+        "he-IL": "את מה-זה לא מוזמנת לבת מצווה שלי",
+        "hu-HU": "Ne merészelj eljönni a bát micvámra",
+        "zh-CN": "别幻想来我的成年礼",
+        "cs-CZ": "Rozhodně nejsi zvaná na mou bat micvu!",
+        "tr-TR": "Bat Mitzvah'ıma Kesinlikle Davetli Değilsin",
+        "es-MX": "¡No estás invitada a mi bat Mitzvah!",
+        "pt-PT": "Nem Penses Que Te Vou Convidar Para o Meu Bat Mitzvah",
+        "vi-VN": "Cậu Đừng Hòng Được Mời Đến Bat Mitzvah",
+        "zh-TW": "我的成年禮誠摯不邀你",
+        "el-GR": "Να Μην Έρθεις στο Μπατ Μιτσβά Μου",
+        "ru-RU": "И не подумай прийти на мою бат-мицву",
+        "hr-HR": "Nisi pozvana na moju bat micvu",
+        "lt-LT": "Tu nekviečiamas į mano Bat Mitzvah",
+        "zh-HK": "成人禮咪亂嚟",
+        "ja-JP": "バト・ミツバにはゼッタイ呼ばないから"
+      },
+      "genre_ids": [
+        35,
+        18
+      ],
+      "vote_average": 6.461,
+      "vote_count": 558,
+      "genres": [
+        "コメディ",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Sammi Cohen"
+      ]
+    },
+    {
+      "id": 1126166,
+      "title": "フライト・リスク",
+      "year": "2025",
+      "runtime": 91,
+      "poster": "/eCEiUCS47NI48PwFcFa36kanPoK.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Mel Gibson"
+      ],
+      "original_title": "Flight Risk",
+      "translations": {
+        "ko-KR": "플라이트 리스크",
+        "tr-TR": "Ölümcül Uçuş",
+        "es-ES": "Amenaza en el aire",
+        "fr-FR": "Vol à haut risque",
+        "uk-UA": "Небезпечний рейс",
+        "pl-PL": "3000 metrów nad ziemią",
+        "th-TH": "นรกยึดไฟลต์",
+        "he-IL": "טיסה מסוכנת",
+        "ru-RU": "Особо опасный пассажир",
+        "zh-CN": "插翅难飞",
+        "es-MX": "Amenaza en el aire",
+        "vi-VN": "Cuộc Đào Tẩu Trên Không",
+        "pt-BR": "Ameaça no Ar",
+        "hr-HR": "Rizičan let",
+        "fa-IR": "خطر پرواز",
+        "el-GR": "Επικίνδυνη Πτήση",
+        "zh-HK": "高空殺機",
+        "ro-RO": "Zbor riscant",
+        "zh-TW": "失速機劫",
+        "lt-LT": "Aukščio įkaitai",
+        "bg-BG": "Риск от бягство",
+        "cs-CZ": "Riziko útěku",
+        "pt-PT": "Flight Risk - Voo de Alto Risco",
+        "ja-JP": "フライト・リスク",
+        "sl-SI": "Tvegani let",
+        "et-EE": "Lennurisk",
+        "ar-AE": "مخاطر الطيران",
+        "ar-SA": "مخاطر الطيران",
+        "fr-CA": "Vol à haut risque",
+        "it-IT": "Flight Risk - Trappola ad alta quota",
+        "ka-GE": "სახიფათო რეისი",
+        "hu-HU": "Őrizetben",
+        "ca-ES": "Amenaça a l'aire",
+        "eu-ES": "Mehatxua Airean"
+      },
+      "genre_ids": [
+        28,
+        53
+      ],
+      "vote_average": 5.887,
+      "vote_count": 1292,
+      "genres": [
+        "アクション",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "メル・ギブソン"
+      ]
+    },
+    {
+      "id": 1239146,
+      "title": "ウッディー・ウッドペッカー サマーキャンプ",
+      "year": "2024",
+      "runtime": 100,
+      "poster": "/6hw6zvAsBSMyDxnk68XPpjZZyvz.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Jonathan A. Rosenbaum"
+      ],
+      "original_title": "Woody Woodpecker Goes to Camp",
+      "translations": {
+        "pt-BR": "Pica-Pau: As Férias no Acampamento",
+        "ko-KR": "우디 우드페커 캠프에 가다",
+        "es-MX": "El Pájaro Loco se va de campamento",
+        "fr-CA": "Woody le pic : Alerte au camp",
+        "hr-HR": "Pero Djetlić u ljetnom kampu",
+        "cs-CZ": "Datel Woody jede na tábor",
+        "da-DK": "Søren Spætte på sommerlejr",
+        "fi-FI": "Nakke Nakuttaja kesäleirillä",
+        "fr-FR": "Woody Woodpecker : Alerte en colo",
+        "de-DE": "Woody Woodpecker geht ins Camp",
+        "el-GR": "Ο Γούντι ο Τρυποκάρυδος Πάει Κατασκήνωση",
+        "zh-HK": "啄木鳥伍迪去露營 WooHoo",
+        "hu-HU": "Fakopáncs Frici a nyári táborban",
+        "hi-IN": "वुडी वुडपेकर और कैंप में मौज-मस्ती",
+        "he-IL": "וודי הנקר במחנה קיץ",
+        "it-IT": "Picchiarello al campo estivo",
+        "ja-JP": "ウッディー・ウッドペッカー サマーキャンプ",
+        "nl-NL": "Woody Woodpecker gaat op kamp",
+        "no-NO": "Hakke Hakkespett på sommerleir",
+        "pl-PL": "Dzięciołek Woody jedzie na obóz",
+        "pt-PT": "Pica-Pau: Campo de Férias",
+        "ro-RO": "Ciocănitoarea Woody merge în tabără",
+        "zh-SG": "啄木鸟伍迪去夏令营",
+        "es-ES": "El Pájaro Loco ¡Lío en el campamento!",
+        "sv-SE": "Hacke Hackspett på sommarläger",
+        "zh-TW": "啄木鳥伍迪來去夏令營",
+        "th-TH": "วู้ดดี้ เจ้านกหัวขวาน ไปค่าย",
+        "tr-TR": "Ağaçkakan Woody Yaz Kampında",
+        "uk-UA": "Дятел Вуді вирушає у табір",
+        "ar-AE": "وودي نقار الخشب في المعسكر الصيفي",
+        "vi-VN": "Chim gõ kiến Woody đi trại hè",
+        "ru-RU": "Вуди Вудпекер в летнем лагере",
+        "zh-CN": "啄木鸟伍迪2",
+        "sl-SI": "Detel Nagajivček gre v kamp",
+        "fa-IR": "وودی دارکوبه به کمپ می‌رود"
+      },
+      "genre_ids": [
+        10751,
+        35,
+        16
+      ],
+      "vote_average": 6.3,
+      "vote_count": 217,
+      "genres": [
+        "ファミリー",
+        "コメディ",
+        "アニメーション"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ジョナサン・A・ローゼンバウム"
+      ]
+    },
+    {
+      "id": 39324,
+      "title": "ドラゴンボールZ 絶望への反抗!! 残された超戦士・悟飯とトランクス",
+      "year": "1993",
+      "runtime": 48,
+      "poster": "/ypB8TC3I3dxiPRNe2lS0KXOi8Ky.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Yoshihiro Ueda"
+      ],
+      "original_title": "ドラゴンボールZ 絶望への反抗!! 残された超戦士・悟飯とトランクス",
+      "translations": {
+        "en-US": "Dragon Ball Z: The History of Trunks",
+        "fr-FR": "Dragon Ball Z - L'Histoire de Trunks",
+        "de-DE": "Dragonball Z Special: Die Geschichte von Trunks - Das Trunks Special",
+        "pt-PT": "Dragon Ball Z - O Desafio Final",
+        "es-ES": "Dragon Ball Z: ¡Resistencia Hasta la Desesperación! Los Dos Súper Guerreros Supervivientes, Gohan y Trunks",
+        "it-IT": "Dragon Ball Z - La storia di Trunks",
+        "hu-HU": "Dragon Ball Z Special 2 - Ellenszegülés a kétségbeesésnek!",
+        "he-IL": "דרגון בול זי: ההיסטוריה של טראנקס",
+        "ca-ES": "Bola de drac Z: En Son Gohan i en Trunks",
+        "pt-BR": "Dragon Ball Z: Gohan e Trunks, os Guerreiros do Futuro",
+        "ja-JP": "ドラゴンボールZ 絶望への反抗!! 残された超戦士・悟飯とトランクス",
+        "es-MX": "Dragon Ball Z: Los dos Guerreros del Futuro Gohan y Trunks",
+        "zh-CN": "龙珠Z：绝望的反抗!! 残留的超战士・悟饭和特兰克斯",
+        "nl-NL": "Dragon Ball Z: The History Trunks",
+        "ko-KR": "드래곤볼 Z: 절망에 대한 반격! 남겨진 슈퍼 전사",
+        "ru-RU": "Драконий жемчуг Зет: Стойкие бойцы — Гохан и Транкс",
+        "el-GR": "Dragon Ball Z: Η Ιστορία του Τρανκς",
+        "lt-LT": "Drakonų kova Z: Trankso istorija",
+        "zh-TW": "七龍珠Z： 向絕望反抗！！殘存的超戰士．悟飯與特南克斯",
+        "tr-TR": "Dragon Ball Z: The History of Trunks",
+        "zh-HK": "龍珠 Z 向絕望反抗! ! 殘存的超戰士‧悟飯與杜拉格斯"
+      },
+      "genre_ids": [
+        16,
+        28,
+        878
+      ],
+      "vote_average": 7.655,
+      "vote_count": 640,
+      "genres": [
+        "アニメーション",
+        "アクション",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "上田芳裕"
+      ]
+    },
+    {
+      "id": 347969,
+      "title": "The Ridiculous 6",
+      "year": "2015",
+      "runtime": 119,
+      "poster": "/kPc80jywR5Nm2KIQjkY5i4VXSx4.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Frank Coraci"
+      ],
+      "original_title": "The Ridiculous 6",
+      "translations": {
+        "pt-PT": "The Ridiculous 6",
+        "fr-FR": "The Ridiculous 6",
+        "el-GR": "6 και Γελοίοι",
+        "tr-TR": "Efsane 6'lı",
+        "ko-KR": "리디큘러스 6",
+        "ro-RO": "Cei 6 caraghioși",
+        "ru-RU": "Нелепая шестёрка",
+        "cs-CZ": "Šest směšných",
+        "he-IL": "6 המגוחכים",
+        "pt-BR": "Os 6 Ridículos",
+        "bg-BG": "Абсурдната шестица",
+        "uk-UA": "Недолуга шістка",
+        "zh-CN": "荒唐六蛟龙",
+        "hu-HU": "Nevetséges hatos",
+        "es-MX": "Los 6 Ridículos",
+        "sl-SI": "Smešnih 6",
+        "th-TH": "หกโคบาลบ้า ซ่าระห่ำเมือง",
+        "lt-LT": "Nevykėlių 6",
+        "vi-VN": "Bộ 6 Dở Hơi",
+        "zh-TW": "荒唐六蛟龍",
+        "zh-HK": "荒唐六蛟龍",
+        "hr-HR": "Šestorica šašavih",
+        "fr-CA": "Les Six Ridicules"
+      },
+      "genre_ids": [
+        37,
+        35,
+        12
+      ],
+      "vote_average": 5.256,
+      "vote_count": 1620,
+      "genres": [
+        "西洋",
+        "コメディ",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "フランク・コラチ"
+      ]
+    },
+    {
+      "id": 1679730,
+      "title": "THE RIBBON HERO リボンヒーロー",
+      "year": "2026",
+      "runtime": 112,
+      "poster": "/79APJkTug1OzTrTtTmSmy2TgSuU.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Yuki Igarashi"
+      ],
+      "original_title": "THE RIBBON HERO リボンヒーロー",
+      "translations": {
+        "en-US": "THE RIBBON HERO",
+        "pt-BR": "A Heroína da Fita",
+        "es-MX": "La heroína del moño",
+        "ko-KR": "리본 히어로",
+        "ro-RO": "Eroul cu panglică",
+        "fr-FR": "L'Héroïne au ruban",
+        "uk-UA": "Героїня зі стрічкою",
+        "nl-NL": "THE RIBBON HERO",
+        "it-IT": "THE RIBBON HERO",
+        "pl-PL": "THE RIBBON HERO",
+        "zh-CN": "缎带英雄",
+        "es-ES": "La heroína del lazo",
+        "el-GR": "Η Ηρωίδα με την Κορδέλα",
+        "ru-RU": "Герой ленты",
+        "pt-PT": "THE RIBBON HERO",
+        "zh-HK": "緞帶英雄",
+        "ar-SA": "البطلة ذات الربطة الحمراء",
+        "de-DE": "The Ribbon Hero",
+        "zh-SG": "缎带英雄",
+        "ar-AE": "البطلة ذات الربطة الحمراء",
+        "cs-CZ": "THE RIBBON HERO",
+        "da-DK": "The Ribbon Hero",
+        "fi-FI": "The Ribbon Hero",
+        "zh-TW": "緞帶英雄",
+        "hr-HR": "THE RIBBON HERO",
+        "fr-CA": "L'Héroïne au ruban",
+        "hi-IN": "द रिबन हीरो",
+        "hu-HU": "A masnis hős",
+        "he-IL": "הגיבורה עם הסרט",
+        "id-ID": "THE RIBBON HERO",
+        "no-NO": "The Ribbon Hero",
+        "ms-MY": "THE RIBBON HERO",
+        "sv-SE": "The Ribbon Hero",
+        "th-TH": "เดอะริบบิ้นฮีโร่",
+        "tl-PH": "THE RIBBON HERO",
+        "vi-VN": "Nữ hiệp ruy băng",
+        "tr-TR": "THE RIBBON HERO"
+      },
+      "genre_ids": [
+        16,
+        14,
+        18,
+        28
+      ],
+      "vote_average": 6.468,
+      "vote_count": 31,
+      "genres": [
+        "アニメーション",
+        "ファンタジー",
+        "ドラマ",
+        "アクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "五十嵐祐貴"
+      ]
+    }
+  ]
+}
