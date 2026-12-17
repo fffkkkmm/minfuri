@@ -1,0 +1,503 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 1062807,
+      "title": "劇場版 SPY×FAMILY CODE: White",
+      "year": "2023",
+      "runtime": 110,
+      "poster": "/vhhoEknGGKknvNXyEKXhtuJSIDz.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Takashi Katagiri"
+      ],
+      "original_title": "劇場版 SPY×FAMILY CODE: White",
+      "translations": {
+        "en-US": "SPY x FAMILY CODE: White",
+        "vi-VN": "Gia Đình x Điệp Viên Mã: Trắng",
+        "zh-CN": "间谍过家家 代号：白",
+        "pt-BR": "SPY x FAMILY CÓDIGO: Branco",
+        "tr-TR": "Spy x Family Code: White",
+        "id-ID": "SPY×FAMILY CODE: White",
+        "de-DE": "SPY x FAMILY CODE: White",
+        "nl-NL": "SPY×FAMILY CODE: White",
+        "zh-TW": "SPY×FAMILY 間諜家家酒 CODE：White",
+        "zh-HK": "劇場版 SPY×FAMILY CODE: White",
+        "ko-KR": "극장판 스파이 패밀리 코드 : 화이트",
+        "fr-FR": "SPY x FAMILY CODE: White",
+        "ru-RU": "Семья шпиона – Код: Белый",
+        "th-TH": "สปาย x แฟมิลี โค้ด ไวท์",
+        "it-IT": "SPY x FAMILY CODE: White",
+        "es-ES": "Spy x Family Código: Blanco",
+        "de-AT": "SPY x FAMILY CODE: White",
+        "el-GR": "Spy x Family Code: White",
+        "es-MX": "SPY x FAMILY CÓDIGO: Blanco",
+        "fi-FI": "SPY×FAMILY CODE: WHITE",
+        "pl-PL": "Spy x Family Code: White",
+        "de-CH": "Spy x Family Code: White",
+        "hu-HU": "Spy × Family Code: White",
+        "uk-UA": "SPY х FAMILY: Код \"Білий\"",
+        "he-IL": "משפחה × חשאית: קוד לבן",
+        "pt-PT": "Spy x Family Código - Branco",
+        "ar-SA": "عائلة × جاسوس: العملية وايت",
+        "ro-RO": "Spy x Family Code: White",
+        "lt-LT": "Šnipas ir Šeima, Kodas: Balta"
+      },
+      "genre_ids": [
+        16,
+        35,
+        12,
+        28
+      ],
+      "vote_average": 7.249,
+      "vote_count": 710,
+      "genres": [
+        "アニメーション",
+        "コメディ",
+        "アドベンチャー",
+        "アクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "片桐崇"
+      ]
+    },
+    {
+      "id": 1223601,
+      "title": "SISU/シス 復讐の血闘",
+      "year": "2025",
+      "runtime": 89,
+      "poster": "/uQ61BBy6fa4awIvpD4f5FowF1D5.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Jalmari Helander"
+      ],
+      "original_title": "Sisu 2",
+      "translations": {
+        "en-US": "Sisu: Road to Revenge",
+        "es-ES": "Sisu: Camino a la venganza",
+        "de-DE": "Sisu: Road to Revenge",
+        "et-EE": "Sisu: teekond kättemaksuni",
+        "ko-KR": "시수: 복수의 길",
+        "fr-FR": "Sisu : Le Chemin de la vengeance",
+        "he-IL": "סיסו: הדרך לנקמה",
+        "uk-UA": "Безсмертний: Дорога помсти",
+        "ar-SA": "سيسو: الطريق إلى الإنتقام",
+        "pt-BR": "SISU: Estrada da Vingança",
+        "vi-VN": "Già Gân Báo Thù 2",
+        "hu-HU": "Sisu - A bosszú útja",
+        "hr-HR": "Sisu: Put do osvete",
+        "zh-CN": "永生战士2",
+        "es-MX": "Sisu: Camino a la venganza",
+        "ru-RU": "Бессмертный: Кровавая дорога домой",
+        "th-TH": "เฒ่ามหากาฬ 2",
+        "zh-TW": "黃金硬漢：殺出血路",
+        "el-GR": "Sisu 2: Ο Δρόμος της Εκδίκησης",
+        "nl-NL": "Sisu: Road to Revenge",
+        "pt-PT": "Sisu: Estrada da Vingança",
+        "cs-CZ": "Sisu: Odplata",
+        "bg-BG": "Воля: Пътят към отмъщението",
+        "pl-PL": "Sisu: Droga do zemsty",
+        "tr-TR": "Sisu: İntikam Yolu",
+        "ro-RO": "Sisu: Drumul răzbunării",
+        "no-NO": "Sisu: Road to Revenge",
+        "sl-SI": "Sisu: Pot do maščevanja",
+        "fa-IR": "سیسو: جاده انتقام",
+        "it-IT": "Sisu: Il vendicatore",
+        "ka-GE": "სისუ 2: შურისძიების გზა",
+        "lv-LV": "Sisu: Atriebības ceļš",
+        "sk-SK": "Sisu: Odplata",
+        "lt-LT": "Sisu: Keršto kelias",
+        "hi-IN": "सिसु: रोड टू रिवेंज",
+        "ja-JP": "SISU/シス 復讐の血闘"
+      },
+      "genre_ids": [
+        28,
+        10752,
+        53
+      ],
+      "vote_average": 7.264,
+      "vote_count": 990,
+      "genres": [
+        "アクション",
+        "戦争",
+        "スリラー"
+      ],
+      "countries": [
+        "FI",
+        "GB"
+      ],
+      "directors": [
+        "Jalmari Helander"
+      ]
+    },
+    {
+      "id": 606402,
+      "title": "夜叉 －容赦なき工作戦－",
+      "year": "2022",
+      "runtime": 125,
+      "poster": "/6sQPw1Dr8s4nlYqKbwns89r9uO.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Na Hyun"
+      ],
+      "original_title": "야차",
+      "translations": {
+        "ko-KR": "야차",
+        "en-US": "Yaksha: Ruthless Operations",
+        "de-DE": "Yaksha: Ruthless Operations",
+        "th-TH": "ปฏิบัติการยักษ์ล้มยักษ์",
+        "fr-FR": "Yaksha, un démon en mission",
+        "pt-BR": "Yaksha: Operação Implacável",
+        "it-IT": "Yaksha",
+        "zh-CN": "夜叉",
+        "vi-VN": "Yaksha: Nhiệm Vụ Tàn Khốc",
+        "cs-CZ": "Jakša: Nekompromisní operace",
+        "zh-TW": "夜叉：浴血諜戰",
+        "sv-SE": "Yaksha: Ruthless Operations",
+        "es-MX": "Yaksha: Operaciones despiadadas",
+        "uk-UA": "Якша: Агент, що не знає жалю",
+        "es-ES": "Yaksha: Ruthless Operations",
+        "tr-TR": "Yaksha: Acımak Yok",
+        "ru-RU": "Якша: Суровые методы",
+        "el-GR": "Yaksha: Χωρίς Έλεος",
+        "hr-HR": "Nemilosrdne misije",
+        "hu-HU": "Kegyetlen hadműveletek",
+        "he-IL": "יאקשה: מבצעים מיוחדים",
+        "lt-LT": "Jakša: Negailestingos operacijos",
+        "ja-JP": "夜叉 －容赦なき工作戦－",
+        "zh-HK": "夜叉：浴血諜戰",
+        "ar-AE": "ياكشا: عمليات وحشية",
+        "ar-SA": "ياكشا : عمليات وحشية",
+        "ro-RO": "Yaksha: Fără scrupule",
+        "pl-PL": "Yaksha: Decydująca Misja",
+        "sl-SI": "Yaksha: Neusmiljene operacije"
+      },
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "vote_average": 6.618,
+      "vote_count": 272,
+      "genres": [
+        "アクション",
+        "犯罪",
+        "スリラー"
+      ],
+      "countries": [
+        "KR",
+        "TW"
+      ],
+      "directors": [
+        "나현"
+      ]
+    },
+    {
+      "id": 297222,
+      "title": "PK／ピーケイ",
+      "year": "2014",
+      "runtime": 153,
+      "poster": "/5kS6s6MY2l0U8KMHj6S7tEcTjGH.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Rajkumar Hirani"
+      ],
+      "original_title": "पीके",
+      "translations": {
+        "en-US": "PK",
+        "pt-PT": "PK",
+        "el-GR": "PK",
+        "zh-CN": "我的个神啊",
+        "es-ES": "P.K. (Peekay)",
+        "nl-NL": "PK",
+        "ru-RU": "ПиКей",
+        "de-DE": "PK - Andere Sterne, andere Sitten",
+        "fr-FR": "PK",
+        "tr-TR": "PK",
+        "ko-KR": "피케이: 별에서 온 얼간이",
+        "he-IL": "פי קיי",
+        "cs-CZ": "PK",
+        "pt-BR": "PK",
+        "uk-UA": "ПіКей",
+        "zh-TW": "來自星星的傻瓜PK",
+        "zh-HK": "來自星星的 PK",
+        "ja-JP": "PK／ピーケイ",
+        "fa-IR": "پی کی",
+        "es-MX": "PK",
+        "th-TH": "ผู้ชายปาฏิหาริย์",
+        "id-ID": "PK",
+        "vi-VN": "Ngây Thơ",
+        "lt-LT": "PK",
+        "ka-GE": "პიქეი",
+        "ar-SA": "بي كي",
+        "ro-RO": "PK"
+      },
+      "genre_ids": [
+        35,
+        18,
+        878
+      ],
+      "vote_average": 7.696,
+      "vote_count": 1262,
+      "genres": [
+        "コメディ",
+        "ドラマ",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "directors": [
+        "Rajkumar Hirani"
+      ]
+    },
+    {
+      "id": 295830,
+      "title": "進撃の巨人 ATTACK ON TITAN",
+      "year": "2015",
+      "runtime": 98,
+      "poster": "/hQdsjMnSjB5IY1uMViG8B6HdiKn.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Shinji Higuchi"
+      ],
+      "original_title": "進撃の巨人 ATTACK ON TITAN",
+      "translations": {
+        "en-US": "Attack on Titan",
+        "fr-FR": "L'Attaque des Titans : L’Avancée des géants",
+        "zh-CN": "进击的巨人真人版：前篇",
+        "es-ES": "Ataque a los Titanes",
+        "sv-SE": "Attack on Titan",
+        "ru-RU": "Атака Титанов. Фильм первый: Жестокий мир",
+        "nl-NL": "Attack on Titan II",
+        "pt-PT": "Ataque dos Titãs",
+        "de-DE": "Attack on Titan",
+        "ko-KR": "진격의 거인 파트1",
+        "cs-CZ": "Shingeki no kyojin: Zenpen",
+        "el-GR": "Attack on Titan",
+        "pt-BR": "Ataque dos Titãs",
+        "th-TH": "ผ่าพิภพไททัน",
+        "pl-PL": "Atak Tytanów",
+        "hu-HU": "Attack on Titan - A film",
+        "it-IT": "L'attacco dei giganti",
+        "zh-TW": "進擊的巨人",
+        "es-MX": "Ataque de los Titanes",
+        "uk-UA": "Атака титанів. Фiльм перший: Жорстокий свiт",
+        "tr-TR": "Titan Saldırısı",
+        "vi-VN": "Đại chiến Titan",
+        "zh-HK": "進擊的巨人",
+        "ka-GE": "ტიტანებზე შეტევა",
+        "he-IL": "מתקפת הטיטאנים"
+      },
+      "genre_ids": [
+        27,
+        28,
+        878
+      ],
+      "vote_average": 6.3,
+      "vote_count": 921,
+      "genres": [
+        "ホラー",
+        "アクション",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "樋口真嗣"
+      ]
+    },
+    {
+      "id": 1008953,
+      "title": "フレッシュ?! イン・ハイスクール",
+      "year": "2024",
+      "runtime": 92,
+      "poster": "/hQlFyelFIyBDKrm9B1ghlA4KJmr.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Dave Chernin",
+        "John Chernin"
+      ],
+      "original_title": "Incoming",
+      "translations": {
+        "pt-BR": "Os Novatos",
+        "ko-KR": "신입생",
+        "fr-FR": "Les Nouveaux",
+        "th-TH": "Incoming: มือใหม่ไฮสกูล",
+        "tr-TR": "Çömezler",
+        "es-MX": "Inexpertos",
+        "it-IT": "Incoming - I nuovi arrivati",
+        "ja-JP": "フレッシュ?! イン・ハイスクール",
+        "zh-CN": "高中新丁",
+        "pl-PL": "Pierwszaki",
+        "es-ES": "Inexpertos",
+        "uk-UA": "Новачки",
+        "hu-HU": "Négy gólya",
+        "cs-CZ": "Ucha",
+        "he-IL": "טתניקים",
+        "fa-IR": "پیش رو",
+        "ar-AE": "الطلاب الجدد",
+        "ar-SA": "الطلاب الجدد",
+        "zh-HK": "高中新丁",
+        "zh-SG": "高中新丁",
+        "zh-TW": "新生嚇嚇叫",
+        "hr-HR": "Pridošlice",
+        "fr-CA": "Les Nouveaux",
+        "el-GR": "Τα Πρωτάκια",
+        "hi-IN": "इनकमिंग",
+        "pt-PT": "Os Caloiros",
+        "ro-RO": "Bobocii",
+        "ru-RU": "Новички",
+        "vi-VN": "Lứa mới",
+        "ka-GE": "შემომავალი",
+        "lt-LT": "Naujokai",
+        "de-AT": "Incoming"
+      },
+      "genre_ids": [
+        35
+      ],
+      "vote_average": 6.323,
+      "vote_count": 421,
+      "genres": [
+        "コメディ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Dave Chernin",
+        "John Chernin"
+      ]
+    },
+    {
+      "id": 517909,
+      "title": "ザ・ランドロマット －パナマ文書流出－",
+      "year": "2019",
+      "runtime": 96,
+      "poster": "/hwNMJgbiUUvPCxsnADjbV9ysM5j.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Steven Soderbergh"
+      ],
+      "original_title": "The Laundromat",
+      "translations": {
+        "bg-BG": "Перачка на кинти",
+        "fr-FR": "The Laundromat : L'Affaire des Panama Papers",
+        "ru-RU": "Ландромат",
+        "it-IT": "Panama Papers",
+        "zh-CN": "洗钱风云",
+        "ko-KR": "시크릿 세탁소",
+        "es-ES": "The Laundromat: Dinero sucio",
+        "pt-BR": "A Lavanderia",
+        "de-DE": "Die Geldwäscherei",
+        "el-GR": "Το Ξέπλυμα",
+        "pl-PL": "Pralnia",
+        "hu-HU": "PÉNZMOSÓ",
+        "cs-CZ": "Prací automat",
+        "es-MX": "La lavandería",
+        "he-IL": "המכבסה",
+        "sr-RS": "Машина за прање пара",
+        "zh-TW": "洗鈔事務所",
+        "pt-PT": "Laundromat: O Escândalo dos Papéis do Panamá",
+        "uk-UA": "Пральня",
+        "ka-GE": "სამრეცხაო",
+        "ja-JP": "ザ・ランドロマット －パナマ文書流出－",
+        "th-TH": "ซัก หลบ กลบ ฟอก",
+        "zh-HK": "洗錢天堂網絡",
+        "zh-SG": "洗钱风云",
+        "fr-CA": "The Laundromat : L'affaire des Panama Papers",
+        "ro-RO": "Marea spălare de bani",
+        "vi-VN": "Rửa tiền: Bê bối tài liệu Panama"
+      },
+      "genre_ids": [
+        80,
+        18
+      ],
+      "vote_average": 6.009,
+      "vote_count": 1377,
+      "genres": [
+        "犯罪",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "スティーヴン・ソダーバーグ"
+      ]
+    },
+    {
+      "id": 214756,
+      "title": "テッド2",
+      "year": "2015",
+      "runtime": 116,
+      "poster": "/2WLI9LMtFB2DpSsahSv2AqO9Xzu.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Seth MacFarlane"
+      ],
+      "original_title": "Ted 2",
+      "translations": {
+        "nl-NL": "Ted 2",
+        "zh-CN": "泰迪熊2",
+        "ru-RU": "Третий лишний 2",
+        "es-ES": "Ted 2",
+        "hu-HU": "Ted 2.",
+        "tr-TR": "Ayı Teddy 2",
+        "cs-CZ": "Méďa 2",
+        "lv-LV": "Teds 2",
+        "it-IT": "Ted 2",
+        "he-IL": "טד 2",
+        "sv-SE": "Ted 2",
+        "ko-KR": "19곰 테드 2",
+        "ro-RO": "Ted 2",
+        "pl-PL": "Ted 2",
+        "lt-LT": "Tedis 2",
+        "th-TH": "เท็ด หมีไม่แอ๊บ แสบได้อีก 2",
+        "bg-BG": "Тед 2",
+        "sk-SK": "Macík 2",
+        "bs-BS": "Ted 2",
+        "ja-JP": "テッド2",
+        "uk-UA": "Третій зайвий 2",
+        "zh-TW": "熊麻吉2",
+        "sr-RS": "Меда 2",
+        "fa-IR": "تد ۲",
+        "es-MX": "Ted 2",
+        "zh-HK": "賤熊 2",
+        "sl-SI": "Ted 2",
+        "ar-SA": "تيد ٢",
+        "vi-VN": "Chú Gấu Ted 2",
+        "no-NO": "Ted 2",
+        "ka-GE": "ტედი 2"
+      },
+      "genre_ids": [
+        35,
+        14
+      ],
+      "vote_average": 6.3,
+      "vote_count": 8340,
+      "genres": [
+        "コメディ",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "セス・マクファーレン"
+      ]
+    }
+  ]
+}
