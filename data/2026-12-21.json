@@ -1,0 +1,532 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 441701,
+      "title": "エクリプス",
+      "year": "2017",
+      "runtime": 105,
+      "poster": "/6hvUuZhBjnv7vqGiDd8D8nXbRsB.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Paco Plaza"
+      ],
+      "original_title": "Verónica",
+      "translations": {
+        "en-US": "Veronica",
+        "fr-FR": "Verónica",
+        "de-DE": "Veronica - Spiel mit dem Teufel",
+        "ru-RU": "Уиджи: Проклятие Вероники",
+        "cs-CZ": "Verónica",
+        "sk-SK": "Veronika",
+        "pt-BR": "Verônica: Jogo Sobrenatural",
+        "bg-BG": "Вероника",
+        "el-GR": "Βερόνικα",
+        "ko-KR": "베로니카",
+        "tr-TR": "Veronica",
+        "it-IT": "Verónica",
+        "hu-HU": "Veronica",
+        "lt-LT": "Veronika",
+        "zh-CN": "灵蚀",
+        "uk-UA": "Вероніка",
+        "ja-JP": "エクリプス",
+        "zh-TW": "靈蝕",
+        "he-IL": "ורוניקה",
+        "zh-HK": "日蝕亡靈",
+        "ar-SA": "فيرونيكا",
+        "es-MX": "Verónica",
+        "vi-VN": "Quỷ Nhập Hồn",
+        "th-TH": "เวโรนิก้า"
+      },
+      "genre_ids": [
+        27
+      ],
+      "vote_average": 6.258,
+      "vote_count": 1966,
+      "genres": [
+        "ホラー"
+      ],
+      "countries": [
+        "ES"
+      ],
+      "directors": [
+        "Paco Plaza"
+      ]
+    },
+    {
+      "id": 44251,
+      "title": "ドラゴンボールＺ 危険なふたり！超戦士はねむれない",
+      "year": "1994",
+      "runtime": 48,
+      "poster": "/1H4Q8GUqiGZYEd8qj7TbAfMHXFs.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Shigeyasu Yamauchi"
+      ],
+      "original_title": "ドラゴンボールＺ 危険なふたり！超戦士はねむれない",
+      "translations": {
+        "en-US": "Dragon Ball Z: Broly - Second Coming",
+        "fr-FR": "Dragon Ball Z - Rivaux dangereux",
+        "es-ES": "Dragon Ball Z: ¡El Dúo Peligroso! Los Súper Guerreros Nunca Duermen",
+        "it-IT": "Dragon Ball Z - Sfida alla leggenda",
+        "pt-PT": "Dragon Ball Z - Rivais Perigosos",
+        "de-DE": "Dragonball Z: Brolys Rückkehr",
+        "el-GR": "Dragon Ball Z: Θρυλική Αναμέτρηση",
+        "he-IL": "דרגון בול זי: ברולי חוזר שנית",
+        "ca-ES": "Bola de drac Z: El duet perillós! Els superguerrers no dormen",
+        "nl-NL": "Dragon Ball Z - Broly Second Coming",
+        "pt-BR": "Dragon Ball Z: O Retorno do Guerreiro Lendário",
+        "hu-HU": "Dragon Ball Z Mozifilm 10 - A Veszélyes Páros!! A Szuper Saiya-jinek nem pihenhetnek",
+        "ja-JP": "ドラゴンボールＺ 危険なふたり！超戦士はねむれない",
+        "zh-CN": "龙珠Z剧场版10：两人面临危机! 超战士难以成眠",
+        "tr-TR": "Dragon Ball Z: Broly – İkinci Geliş",
+        "ru-RU": "Драконий жемчуг Зет 10: Второе пришествие Броли",
+        "es-MX": "Dragon Ball Z: El Regreso del Guerrero Legendario",
+        "ko-KR": "드래곤볼 Z 극장판 10: 위험한 두 사람!! 슈퍼 전사는 잠들지 않는다!",
+        "zh-TW": "七龍珠Z：兩人面臨危機！超戰士難以成眠",
+        "th-TH": "ดราก้อนบอลแซด เดอะมูฟวี่ 10: การกลับมาของโบรลี่",
+        "zh-HK": "龍珠 Z：超能量戰士悟天",
+        "ar-SA": "دراغون بول زد: برولي – العودة الثانية"
+      },
+      "genre_ids": [
+        16,
+        28,
+        878
+      ],
+      "vote_average": 6.778,
+      "vote_count": 749,
+      "genres": [
+        "アニメーション",
+        "アクション",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "山内重保"
+      ]
+    },
+    {
+      "id": 956,
+      "title": "ミッション：インポッシブル３",
+      "year": "2006",
+      "runtime": 126,
+      "poster": "/cLWFUK9drluiNwCV0bVgcsGe6zn.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "J.J. Abrams"
+      ],
+      "original_title": "Mission: Impossible III",
+      "translations": {
+        "ru-RU": "Миссия невыполнима 3",
+        "it-IT": "Mission: Impossible III",
+        "fr-FR": "Mission : Impossible 3",
+        "zh-CN": "碟中谍3",
+        "tr-TR": "Görevimiz Tehlike III",
+        "es-ES": "Misión imposible III",
+        "pt-PT": "Missão - Impossível 3",
+        "el-GR": "Επικίνδυνη Αποστολή 3",
+        "hu-HU": "Mission: Impossible 3.",
+        "cs-CZ": "Mission: Impossible III",
+        "bg-BG": "Мисията невъзможна 3",
+        "sk-SK": "Mission: Impossible 3",
+        "he-IL": "משימה בלתי אפשרית 3",
+        "no-NO": "Mission: Impossible 3",
+        "sr-RS": "Немогућа мисија 3",
+        "ja-JP": "ミッション：インポッシブル３",
+        "th-TH": "มิชชั่นอิมพอสซิเบิ้ล 3",
+        "ca-ES": "Missió: Impossible III",
+        "fi-FI": "M:i:III",
+        "ro-RO": "Misiune: Imposibilă III",
+        "ko-KR": "미션 임파서블 3",
+        "uk-UA": "Місія неможлива 3",
+        "pt-BR": "Missão: Impossível 3",
+        "fr-CA": "Mission : Impossible 3",
+        "zh-TW": "不可能的任務3",
+        "es-MX": "Misión: Imposible 3",
+        "lv-LV": "Neiespējamā misija 3",
+        "lt-LT": "Neįmanoma misija 3",
+        "zh-HK": "職業特工隊 3",
+        "sl-SI": "Misija: Nemogoče 3",
+        "ka-GE": "შეუსრულებელი მისია 3",
+        "vi-VN": "Nhiệm Vụ: Bất Khả Thi 3",
+        "hr-HR": "Nemoguća misija 3",
+        "ar-SA": "المهمة: المستحيلة 3",
+        "ug-UG": "ئىمكانسىز ۋەزىپە 3",
+        "fa-IR": "مأموریت: غیرممکن 3",
+        "mk-MK": "Невозможна мисија 3",
+        "et-EE": "Võimatu missioon III",
+        "hi-IN": "एम:आई:III"
+      },
+      "genre_ids": [
+        12,
+        28,
+        53
+      ],
+      "vote_average": 6.8,
+      "vote_count": 8072,
+      "genres": [
+        "アドベンチャー",
+        "アクション",
+        "スリラー"
+      ],
+      "countries": [
+        "US",
+        "DE"
+      ],
+      "directors": [
+        "Ｊ・Ｊ・エイブラムス"
+      ]
+    },
+    {
+      "id": 332562,
+      "title": "アリー／ スター誕生",
+      "year": "2018",
+      "runtime": 136,
+      "poster": "/5wmQwMDVvHiR9UdLy60CSzMxDn3.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Bradley Cooper"
+      ],
+      "original_title": "A Star Is Born",
+      "translations": {
+        "ru-RU": "Звезда родилась",
+        "fr-FR": "A Star is Born",
+        "es-ES": "Ha nacido una estrella",
+        "da-DK": "A Star Is Born",
+        "uk-UA": "Народження зірки",
+        "tr-TR": "Bir Yıldız Doğuyor",
+        "el-GR": "Ένα Αστέρι Γεννιέται",
+        "bg-BG": "Роди се звезда",
+        "zh-HK": "星夢情深",
+        "zh-CN": "一个明星的诞生",
+        "pt-BR": "Nasce Uma Estrela",
+        "ko-KR": "스타 이즈 본",
+        "lt-LT": "Taip gimė žvaigždė",
+        "pt-PT": "Assim Nasce Uma Estrela",
+        "sr-RS": "Звезда је рођена",
+        "sk-SK": "Zrodila sa hviezda",
+        "hu-HU": "Csillag születik",
+        "cs-CZ": "Zrodila se hvězda",
+        "he-IL": "כוכב נולד",
+        "zh-TW": "一個巨星的誕生",
+        "ro-RO": "S-a născut o stea",
+        "ar-SA": "ولادة نجمة",
+        "ja-JP": "アリー／ スター誕生",
+        "es-MX": "Nace Una Estrella",
+        "lv-LV": "Zvaigzne ir dzimusi",
+        "pl-PL": "Narodziny gwiazdy",
+        "et-EE": "Täht on sündinud",
+        "fr-CA": "Une étoile est née",
+        "sl-SI": "Zvezda je rojena",
+        "hr-HR": "Zvijezda je rođena",
+        "th-TH": "อะ สตาร์ อีส บอร์น",
+        "vi-VN": "Vì Sao Vụt Sáng",
+        "fa-IR": "ستاره‌ای متولد شده‌ است",
+        "ka-GE": "ვარსკვლავი დაიბადა",
+        "uz-UZ": "Yulduzlar Tugʻilganda",
+        "hi-IN": "अ स्टार इज़ बॉर्न",
+        "ar-AE": "ولادة نجمة",
+        "zh-SG": "一个明星的诞生",
+        "ca-ES": "Ha nascut una estrella"
+      },
+      "genre_ids": [
+        10402,
+        18,
+        10749
+      ],
+      "vote_average": 7.485,
+      "vote_count": 12574,
+      "genres": [
+        "音楽",
+        "ドラマ",
+        "ロマンス"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ブラッドレイ・クーパー"
+      ]
+    },
+    {
+      "id": 807196,
+      "title": "ボイリング・ポイント／沸騰",
+      "year": "2021",
+      "runtime": 95,
+      "poster": "/4a1jmtfkWz61iEOJDI8q2aYNp5S.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Philip Barantini"
+      ],
+      "original_title": "Boiling Point",
+      "translations": {
+        "cs-CZ": "Bod varu",
+        "ru-RU": "Точка кипения",
+        "ko-KR": "보일링 포인트",
+        "fr-FR": "The Chef",
+        "pl-PL": "Punkt wrzenia",
+        "zh-CN": "沸点",
+        "es-ES": "Hierve",
+        "hu-HU": "Forráspont",
+        "fa-IR": "نقطه جوش",
+        "de-DE": "Yes, Chef!",
+        "es-MX": "El chef",
+        "he-IL": "השף",
+        "el-GR": "Σημείο Βρασμού",
+        "sk-SK": "Bod varu",
+        "ro-RO": "Punctul de fierbere",
+        "pt-BR": "O Chef",
+        "bg-BG": "Точка на кипене",
+        "lv-LV": "Vārīšanās punkts",
+        "ca-ES": "Boiling point",
+        "ar-SA": "نقطة الغليان",
+        "it-IT": "Boiling Point - Il disastro è servito",
+        "lt-LT": "Ties virimo riba",
+        "zh-TW": "餐廳失控夜",
+        "tr-TR": "Patlama Noktası",
+        "hr-HR": "Točka pucanja",
+        "sl-SI": "Točka vrelišča",
+        "sr-RS": "Тачка кључања",
+        "mk-MK": "Точка на вриење",
+        "ja-JP": "ボイリング・ポイント／沸騰",
+        "uk-UA": "Точка кипіння",
+        "zh-HK": "餐廳失控夜"
+      },
+      "genre_ids": [
+        18,
+        53
+      ],
+      "vote_average": 7.266,
+      "vote_count": 859,
+      "genres": [
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "GB",
+        "AU",
+        "DE"
+      ],
+      "directors": [
+        "フィリップ・バランティーニ"
+      ]
+    },
+    {
+      "id": 1236045,
+      "title": "アニマルズ",
+      "year": "2026",
+      "runtime": 109,
+      "poster": "/KqcfuaMk5XP72JOaFGLqzcbaob.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Ben Affleck"
+      ],
+      "original_title": "Animals",
+      "translations": {
+        "ko-KR": "짐승들",
+        "hr-HR": "Životinje",
+        "uk-UA": "Тварини",
+        "es-ES": "Animales",
+        "fa-IR": "حیوانات",
+        "pl-PL": "Zwierzęta",
+        "hu-HU": "Állatok",
+        "vi-VN": "Bản năng thú",
+        "ja-JP": "アニマルズ",
+        "bg-BG": "Животни",
+        "pt-BR": "Sobrevivência",
+        "zh-CN": "人性本兽",
+        "ru-RU": "Животные",
+        "ro-RO": "Animale",
+        "he-IL": "חיות אדם",
+        "pt-PT": "Instinto Animal",
+        "zh-HK": "人性本獸",
+        "zh-TW": "人性本獸",
+        "ar-AE": "غريزة حيوانية",
+        "zh-SG": "人性本兽",
+        "ar-SA": "غريزة حيوانية",
+        "cs-CZ": "Zvířata",
+        "hi-IN": "एनिमल्स",
+        "fr-CA": "Animaux",
+        "es-MX": "Animales",
+        "th-TH": "เดรัจฉานสัญชาตญาณดิบ",
+        "ur-PK": "اینیملیز",
+        "hy-AM": "Կենդանիներ",
+        "sk-SK": "Zvieratá",
+        "ka-GE": "ცხოველები",
+        "sr-RS": "Животиње",
+        "lt-LT": "Gyvūnai"
+      },
+      "genre_ids": [
+        53,
+        18,
+        28,
+        80
+      ],
+      "vote_average": 6.78,
+      "vote_count": 844,
+      "genres": [
+        "スリラー",
+        "ドラマ",
+        "アクション",
+        "犯罪"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ベン・アフレック"
+      ]
+    },
+    {
+      "id": 454640,
+      "title": "アングリーバード2",
+      "year": "2019",
+      "runtime": 97,
+      "poster": "/1TXDtihrP5zvsW1ViEc1rCHwcEB.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Thurop Van Orman"
+      ],
+      "original_title": "The Angry Birds Movie 2",
+      "translations": {
+        "fr-FR": "Angry Birds : Copains comme cochons",
+        "de-DE": "Angry Birds 2 – Der Film",
+        "es-ES": "Angry Birds 2: La película",
+        "bg-BG": "Angry Birds: Филмът 2",
+        "ru-RU": "Angry Birds 2 в кино",
+        "tr-TR": "Angry Birds Filmi 2",
+        "ko-KR": "앵그리 버드 2: 독수리 왕국의 침공",
+        "pt-BR": "Angry Birds 2: O Filme",
+        "hu-HU": "Angry Birds 2 - A film",
+        "uk-UA": "Angry Birds у кіно 2",
+        "el-GR": "Angry Birds: Η Ταινία 2",
+        "da-DK": "Angry Birds 2 - Filmen",
+        "it-IT": "Angry Birds 2 - Nemici amici per sempre",
+        "sk-SK": "Angry Birds vo filme 2",
+        "zh-CN": "愤怒的小鸟2",
+        "sr-RS": "Љуте птице 2",
+        "cs-CZ": "Angry Birds ve filmu 2",
+        "ca-ES": "Angry Birds 2: La pel·lícula",
+        "lt-LT": "Piktieji paukščiai. Filmas 2",
+        "nl-NL": "Angry Birds: De Film 2",
+        "es-MX": "Angry Birds 2: la película",
+        "he-IL": "אנגרי בירדס הסרט 2",
+        "th-TH": "แองกรี้เบิร์ด เดอะ มูวี่ 2",
+        "fr-CA": "Angry Birds le film 2",
+        "pl-PL": "Angry Birds: Film 2",
+        "fa-IR": "پرندگان خشمگین ۲",
+        "zh-HK": "憤怒鳥大電影 2",
+        "zh-TW": "憤怒鳥玩電影2：冰的啦！",
+        "pt-PT": "Angry Birds 2 - O Filme",
+        "hr-HR": "Angry Birds film 2",
+        "lv-LV": "Dusmīgie putni. Filma 2",
+        "vi-VN": "Phim Angry Birds 2",
+        "ja-JP": "アングリーバード2",
+        "sl-SI": "Angry Birds Film 2",
+        "ka-GE": "ბრაზიანი ჩიტები 2",
+        "ro-RO": "Angry Birds: Filmul 2",
+        "de-AT": "Angry Birds 2 – Der Film",
+        "de-CH": "Angry Birds 2 – Der Film",
+        "hi-IN": "द ऐंग्री बर्ड्स मूवी 2",
+        "nl-BE": "Angry Birds: De Film 2",
+        "fi-FI": "Angry Birds 2 -Elokuva",
+        "ar-SA": "الطيور الغاضبة 2",
+        "ar-AE": "فيلم الطيور الغاضبة 2",
+        "zh-SG": "愤怒的小鸟2",
+        "et-EE": "Angry Birds 2: Kurjad linnud. Film",
+        "is-IS": "Angry Birds myndin 2"
+      },
+      "genre_ids": [
+        16,
+        12,
+        35,
+        10751,
+        28
+      ],
+      "vote_average": 7.0,
+      "vote_count": 2019,
+      "genres": [
+        "アニメーション",
+        "アドベンチャー",
+        "コメディ",
+        "ファミリー",
+        "アクション"
+      ],
+      "countries": [
+        "FI",
+        "US"
+      ],
+      "directors": [
+        "Thurop Van Orman"
+      ]
+    },
+    {
+      "id": 1100795,
+      "title": "Mr. Monk's Last Case: A Monk Movie",
+      "year": "2023",
+      "runtime": 97,
+      "poster": "/gj74sUGsPMg5qDQooh8GTs4MvbP.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Randall Zisk"
+      ],
+      "original_title": "Mr. Monk's Last Case: A Monk Movie",
+      "translations": {
+        "zh-CN": "蒙克先生的最后一案：神探阿蒙大电影",
+        "cs-CZ": "Můj přítel Monk: Poslední případ",
+        "es-MX": "El último caso del Sr. Monk: Una película de Monk",
+        "fr-FR": "Monk, le retour",
+        "lt-LT": "Monko filmas",
+        "pt-BR": "O Último Caso do Sr. Monk",
+        "bg-BG": "Последният случай на г-н Монк: Филмът",
+        "es-ES": "El último caso del Sr. Monk: La película",
+        "pl-PL": "Detektyw Monk ostatnia sprawa",
+        "ru-RU": "Последнее дело мистера Монка",
+        "sl-SI": "Zadnji primer g. Monka: Film o Monku",
+        "pt-PT": "O Último Caso do Sr. Monk",
+        "de-DE": "Mr. Monk's letzter Fall",
+        "hu-HU": "Mr. Monk utolsó esete: A Monk-film",
+        "zh-TW": "蒙克先生的最後一案：神經妙探大電影",
+        "fr-CA": "Monk, le retour",
+        "zh-HK": "蒙先生的最後一案:神探阿蒙大電影",
+        "ko-KR": "미스터 몽크스 라스트 케이스: 어 몽크 무비",
+        "sr-RS": "Последњи случај господина Монка",
+        "he-IL": "מונק: החקירה האחרונה",
+        "et-EE": "Monki viimane juhtum",
+        "uk-UA": "Остання справа містера Монка",
+        "hr-HR": "Posljednji slučaj gospodina Monka",
+        "ro-RO": "Ultimul caz al domnului Monk"
+      },
+      "genre_ids": [
+        35,
+        80,
+        9648,
+        10770
+      ],
+      "vote_average": 6.842,
+      "vote_count": 275,
+      "genres": [
+        "コメディ",
+        "犯罪",
+        "謎",
+        "テレビ映画"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Randall Zisk"
+      ]
+    }
+  ]
+}
