@@ -1,0 +1,498 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 6538,
+      "title": "チャーリー・ウィルソンズ・ウォー",
+      "year": "2007",
+      "runtime": 102,
+      "poster": "/45FghqcdSYRWK7PsHUInaFPNd8l.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Mike Nichols"
+      ],
+      "original_title": "Charlie Wilson's War",
+      "translations": {
+        "de-DE": "Der Krieg des Charlie Wilson",
+        "hu-HU": "Charlie Wilson háborúja",
+        "tr-TR": "Charlie Wilson'ın Savaşı",
+        "pt-PT": "Jogos de Poder",
+        "fr-FR": "La Guerre selon Charlie Wilson",
+        "it-IT": "La guerra di Charlie Wilson",
+        "el-GR": "Παιχνίδια εξουσίας",
+        "es-ES": "La guerra de Charlie Wilson",
+        "fi-FI": "Charlie Wilsonin sota",
+        "cs-CZ": "Soukromá válka pana Wilsona",
+        "pl-PL": "Wojna Charliego Wilsona",
+        "ru-RU": "Война Чарли Уилсона",
+        "zh-CN": "查理·威尔森的战争",
+        "he-IL": "מלחמתו של צ'ארלי ווילסון",
+        "ro-RO": "Războiul lui Charlie",
+        "ko-KR": "찰리 윌슨의 전쟁",
+        "pt-BR": "Jogos do Poder",
+        "fr-CA": "Le combat de Charlie Wilson",
+        "bg-BG": "Войната на Чарли Уилсън",
+        "ca-ES": "La guerra d'en Charlie Wilson",
+        "zh-TW": "蓋世奇才",
+        "uk-UA": "Війна Чарлі Вілсона",
+        "ja-JP": "チャーリー・ウィルソンズ・ウォー",
+        "fa-IR": "جنگ چارلی ویلسون",
+        "vi-VN": "Cuộc Chiến của Charlie Wilson",
+        "zh-HK": "韋氏風雲",
+        "es-MX": "Juego de poder",
+        "ka-GE": "ჩარლი უილსონის ომი",
+        "sk-SK": "Súkromná vojna pána Wilsona",
+        "th-TH": "ชาร์ลี วิลสัน คนกล้าแผนการณ์พลิกโลก",
+        "hr-HR": "Rat Charlie Wilsona",
+        "lv-LV": "Čārlija Vilsona karš",
+        "lt-LT": "Čarlio Vilsono karas"
+      },
+      "genre_ids": [
+        35,
+        18,
+        36
+      ],
+      "vote_average": 6.551,
+      "vote_count": 1785,
+      "genres": [
+        "コメディ",
+        "ドラマ",
+        "履歴"
+      ],
+      "countries": [
+        "DE",
+        "US"
+      ],
+      "directors": [
+        "マイク・ニコルズ"
+      ]
+    },
+    {
+      "id": 719221,
+      "title": "タロット 死を告げるカード",
+      "year": "2024",
+      "runtime": 92,
+      "poster": "/wQLfMgbGCLskaoZnlAhfUHTb9TZ.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Spenser Cohen",
+        "Anna Halberg"
+      ],
+      "original_title": "Tarot",
+      "translations": {
+        "pt-BR": "O Tarô da Morte",
+        "fr-FR": "Les Cartes du mal",
+        "pl-PL": "Tarot: Karta śmierci",
+        "vi-VN": "Lá Bài Ma Quỷ",
+        "uk-UA": "Таро",
+        "es-MX": "Tarot de la muerte",
+        "ko-KR": "타로: 죽음의 카드",
+        "ka-GE": "ბანქო",
+        "it-IT": "La profezia del male",
+        "sk-SK": "TAROT: Karty smrti",
+        "he-IL": "טארוט",
+        "th-TH": "ทาโร่ต์ ไพ่เรียกผี",
+        "de-DE": "Tarot - Tödliche Prophezeiung",
+        "ru-RU": "Таро: Карта смерти",
+        "hu-HU": "A halálkártya",
+        "zh-TW": "絕命塔羅牌",
+        "fa-IR": "تاروت",
+        "zh-CN": "致命塔罗",
+        "lt-LT": "Mirties korta",
+        "da-DK": "Death Card",
+        "pt-PT": "Tarot - Carta da Morte",
+        "fr-CA": " ",
+        "el-GR": "Τα ταρώ του θανάτου",
+        "az-AZ": "Taro. Ölüm kartı.",
+        "sr-RS": "Тарот",
+        "bg-BG": "Карти на смъртта",
+        "sl-SI": "Tarot: Karta smrti",
+        "ja-JP": "タロット 死を告げるカード",
+        "zh-HK": "塔羅怨咒"
+      },
+      "genre_ids": [
+        27
+      ],
+      "vote_average": 6.316,
+      "vote_count": 1522,
+      "genres": [
+        "ホラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "スペンサー・コーエン",
+        "アンナ・ハルバーグ"
+      ]
+    },
+    {
+      "id": 14926,
+      "title": "アップタウン・ガールズ",
+      "year": "2003",
+      "runtime": 92,
+      "poster": "/kroj2XQaBpkOLxO5e7z3AuZP3so.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Boaz Yakin"
+      ],
+      "original_title": "Uptown Girls",
+      "translations": {
+        "it-IT": "Le ragazze dei quartieri alti",
+        "fr-FR": "Filles de bonne famille",
+        "de-DE": "Uptown Girls - Eine Zicke kommt selten allein",
+        "pt-PT": "Uptown Girls - Meninas Bem",
+        "es-ES": "Niñera a la fuerza",
+        "zh-CN": "麻辣宝贝",
+        "ru-RU": "Городские девчонки",
+        "hu-HU": "Nagydumás kiscsajok",
+        "cs-CZ": "Holky z lepší společnosti",
+        "he-IL": "בנות בסטייל",
+        "pt-BR": "Grande Menina, Pequena Mulher",
+        "ro-RO": "Fetele de bani gata",
+        "tr-TR": "Sevimli Dadı",
+        "ko-KR": "업타운 걸스",
+        "es-MX": "Pequeñas grandes amigas",
+        "bg-BG": "Градски момичета",
+        "pl-PL": "Dziewczyny z wyższych sfer",
+        "ja-JP": "アップタウン・ガールズ",
+        "uk-UA": "Міські дівчата",
+        "sl-SI": "Dekleta iz visoke družbe",
+        "sk-SK": "Dievča z lepšej spoločnosti",
+        "zh-TW": "槓上富家女",
+        "th-TH": "สาวเดิร์น...ตกถัง",
+        "zh-HK": "槓上富家女",
+        "ka-GE": "ქალაქელი გოგნები",
+        "ar-SA": "فتيات المدينة"
+      },
+      "genre_ids": [
+        35,
+        18
+      ],
+      "vote_average": 7.088,
+      "vote_count": 1275,
+      "genres": [
+        "コメディ",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ボアズ・イェーキン"
+      ]
+    },
+    {
+      "id": 1376856,
+      "title": "ది ప్యారడైజ్",
+      "year": "2026",
+      "runtime": 170,
+      "poster": "/smghVMoMWSIFi5dgIz4w1UIcEcY.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Srikanth Odela"
+      ],
+      "original_title": "ది ప్యారడైజ్",
+      "translations": {
+        "en-US": "The Paradise",
+        "hi-IN": "The पेरडाइस",
+        "ta-IN": "The பாரடைஸ்",
+        "ml-IN": "The പാരഡൈസ്",
+        "bn-IN": "The প্যারাডাইস",
+        "kn-IN": "The ಪ್ಯಾರಡೈಸ್",
+        "de-DE": "The Paradise",
+        "nl-NL": "The Paradise",
+        "bn-BD": "The প্যারাডাইস",
+        "zh-CN": "乐土之战",
+        "pt-BR": "The Paradise",
+        "pl-PL": "The Paradise",
+        "th-TH": "สวรรค์"
+      },
+      "genre_ids": [
+        28,
+        18
+      ],
+      "vote_average": 4.7,
+      "vote_count": 21,
+      "genres": [
+        "アクション",
+        "ドラマ"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "directors": [
+        "Srikanth Odela"
+      ]
+    },
+    {
+      "id": 923939,
+      "title": "奇才ヘンリー・シュガーの物語",
+      "year": "2023",
+      "runtime": 39,
+      "poster": "/hz0DWX6hsnQ3jVacso2sNSsqJPZ.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Wes Anderson"
+      ],
+      "original_title": "The Wonderful Story of Henry Sugar",
+      "translations": {
+        "ko-KR": "기상천외한 헨리 슈거 이야기",
+        "it-IT": "La meravigliosa storia di Henry Sugar",
+        "ru-RU": "Чудесная история Генри Шугара",
+        "vi-VN": "Câu chuyện kì diệu về Henry Sugar",
+        "zh-CN": "亨利·休格的神奇故事",
+        "uk-UA": "Чудова історія Генрі Шугара",
+        "es-ES": "La maravillosa historia de Henry Sugar",
+        "fr-FR": "La Merveilleuse Histoire de Henry Sugar",
+        "es-MX": "La maravillosa historia de Henry Sugar",
+        "pl-PL": "Zdumiewająca historia Henry’ego Sugara",
+        "de-DE": "Ich sehe was, was du nicht siehst",
+        "th-TH": "เรื่องเล่าหรรษาของเฮนรี่ ชูการ์",
+        "fa-IR": "داستان شگفت‌انگیز هنری شوگر",
+        "tr-TR": "Şeker Henry'nin İnanılmaz Öyküsü",
+        "cs-CZ": "Podivuhodný příběh Henryho Sugara",
+        "pt-BR": "A Incrível História de Henry Sugar",
+        "ja-JP": "奇才ヘンリー・シュガーの物語",
+        "he-IL": "הסיפור המופלא של הנרי שוגר",
+        "sv-SE": "Den underbara historien om Henry Sugar",
+        "hu-HU": "Henry Sugar csodálatos története",
+        "ar-SA": "قصة هنري شوغر الرائعة",
+        "pt-PT": "A Incrível História de Henry Sugar",
+        "zh-TW": "亨利·休格的神奇故事",
+        "lt-LT": "Nuostabioji Henrio Šiuger istorija",
+        "fi-FI": "Henry Sugarin ihmeellinen tarina",
+        "el-GR": "Η Υπέροχη Ιστορία του Χένρι Σούγκαρ",
+        "hr-HR": "Čudesna priča o Henryju Sugaru",
+        "da-DK": "Den vidunderlige historie om Henry Sugar",
+        "zh-HK": "亨利休格的神奇故事",
+        "ca-ES": "La meravellosa història de Henry Sugar",
+        "ar-AE": "قصة هنري شوغر الرائعة",
+        "zh-SG": "亨利·休格的神奇故事",
+        "fr-CA": "La Merveilleuse Histoire de Henry Sugar",
+        "hi-IN": "द वंडरफ़ुल स्टोरी ऑफ़ हेनरी शुगर",
+        "no-NO": "Den fantastiske historien om Henry Sugar",
+        "ro-RO": "Minunata povestire a lui Henry Sugar"
+      },
+      "genre_ids": [
+        14,
+        35,
+        12,
+        18
+      ],
+      "vote_average": 7.257,
+      "vote_count": 1594,
+      "genres": [
+        "ファンタジー",
+        "コメディ",
+        "アドベンチャー",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ウェス・アンダーソン"
+      ]
+    },
+    {
+      "id": 848326,
+      "title": "REBEL MOON — パート1: 炎の子",
+      "year": "2023",
+      "runtime": 134,
+      "poster": "/ui4DrH1cKk2vkHshcUcGt2lKxCm.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Zack Snyder"
+      ],
+      "original_title": "Rebel Moon - Part One: A Child of Fire",
+      "translations": {
+        "hu-HU": "Rebel Moon – 1. rész: A tűz gyermeke",
+        "ko-KR": "Rebel Moon — 파트 1: 불의 아이",
+        "ru-RU": "Rebel Moon. Часть первая: Дитя огня",
+        "es-ES": "Rebel Moon (Parte uno): La niña del fuego",
+        "fr-FR": "Rebel Moon - Partie 1 : Enfant du feu",
+        "th-TH": "Rebel Moon — ภาค 1: บุตรแห่งเปลวไฟ",
+        "pl-PL": "Rebel Moon – część 1: Dziecko ognia",
+        "zh-CN": "月球叛军：火之女",
+        "vi-VN": "Rebel Moon – Phần một: Người con của lửa",
+        "uk-UA": "Rebel Moon. Частина 1: Дитя Вогню",
+        "es-MX": "Rebel Moon (Parte uno): La niña del fuego",
+        "zh-HK": "Rebel Moon — 第 1 部：火之女",
+        "de-DE": "Rebel Moon - Teil 1: Kind des Feuers",
+        "pt-BR": "Rebel Moon - Parte 1: A Menina do Fogo",
+        "ar-SA": "⁧Rebel Moon⁧ - جزء 1: طفلة من رحم النار",
+        "it-IT": "Rebel Moon - Parte 1: Figlia del fuoco",
+        "cs-CZ": "Rebel Moon: První část – Zrozená z ohně",
+        "sv-SE": "Rebel Moon – Part One: A Child of Fire",
+        "pt-PT": "Rebel Moon - Parte Um: A Menina do Fogo",
+        "he-IL": "Rebel Moon – חלק ראשון: ילדת האש",
+        "ja-JP": "REBEL MOON — パート1: 炎の子",
+        "fr-CA": "Rebel Moon - Partie 1 : Enfant du feu",
+        "zh-TW": "Rebel Moon — 第1 部：火之女",
+        "fi-FI": "Rebel Moon, osa 1: A Child of Fire",
+        "hr-HR": "Rebel Moon, prvi dio: Dijete vatre",
+        "fa-IR": "ماه سرکش - قسمت اول : فرزند آتش",
+        "bg-BG": "Бунтовна луна - Първа част: Дете на огъня",
+        "nl-NL": "Rebel Moon — Deel 1: A Child of Fire",
+        "el-GR": "Rebel Moon — Μέρος 1: A Child of Fire",
+        "ro-RO": "Rebel Moon – Partea 1: Copilul focului",
+        "sr-RS": "Побуњени месец – Први део: Дете ватре",
+        "sl-SI": "Rebel Moon - Prvi del: Otrok ognja",
+        "lt-LT": "Sukilėlių mėnulis - 1 dalis: Ugnies vaikas",
+        "ka-GE": "მეამბოხე მთვარე - ნაწილი 1: ცეცხლის შვილი",
+        "ar-AE": "⁧Rebel Moon⁧ - جزء 1: طفلة من رحم النار",
+        "zh-SG": "Rebel Moon — 第 1 部分：火之女",
+        "hi-IN": "Rebel Moon - भाग एक: अग्नि की संतान",
+        "sk-SK": "Rebel Moon: Prvá časť - Zrodená z ohňa",
+        "ur-PK": "ریبل مون - حصہ اول: آگ کی بیٹی"
+      },
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "vote_average": 6.201,
+      "vote_count": 2800,
+      "genres": [
+        "サイエンスフィクション",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ザック・スナイダー"
+      ]
+    },
+    {
+      "id": 3131,
+      "title": "ギャング・オブ・ニューヨーク",
+      "year": "2002",
+      "runtime": 168,
+      "poster": "/zVSalNSjbG32CcqCsqRdMoCTn8O.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Martin Scorsese"
+      ],
+      "original_title": "Gangs of New York",
+      "translations": {
+        "fr-FR": "Gangs of New York",
+        "ru-RU": "Банды Нью-Йорка",
+        "tr-TR": "New York Çeteleri",
+        "pt-PT": "Gangs de Nova Iorque",
+        "hu-HU": "New York bandái",
+        "es-ES": "Gangs of New York",
+        "pl-PL": "Gangi Nowego Jorku",
+        "cs-CZ": "Gangy New Yorku",
+        "zh-CN": "纽约黑帮",
+        "sr-RS": "Банде Њујорка",
+        "el-GR": "Οι Συμμορίες της Νέας Υόρκης",
+        "he-IL": "כנופיות ניו-יורק",
+        "ko-KR": "갱스 오브 뉴욕",
+        "ar-SA": "عصابات نيويورك",
+        "ro-RO": "Bandele din New York",
+        "pt-BR": "Gangues de Nova York",
+        "uk-UA": "Банди Нью-Йорка",
+        "bg-BG": "Бандите на Ню Йорк",
+        "zh-TW": "紐約黑幫",
+        "es-MX": "Pandillas de Nueva York",
+        "ja-JP": "ギャング・オブ・ニューヨーク",
+        "sk-SK": "Gangy New Yorku",
+        "fr-CA": "Les Gangs de New York",
+        "lv-LV": "Ņujorkas bandas",
+        "th-TH": "จอมคนเมืองอหังการ์",
+        "hr-HR": "Bande New Yorka",
+        "lt-LT": "Niujorko Gaujos",
+        "vi-VN": "Băng Đảng New York",
+        "zh-HK": "紐約風雲",
+        "ka-GE": "ნიუ-იორკის ბანდები",
+        "fa-IR": "دارودسته‌های نیویورکی",
+        "et-EE": "New Yorgi jõugud",
+        "sl-SI": "Tolpe New Yorka"
+      },
+      "genre_ids": [
+        18,
+        36,
+        80
+      ],
+      "vote_average": 7.315,
+      "vote_count": 7614,
+      "genres": [
+        "ドラマ",
+        "履歴",
+        "犯罪"
+      ],
+      "countries": [
+        "US",
+        "IT"
+      ],
+      "directors": [
+        "マーティン・スコセッシ"
+      ]
+    },
+    {
+      "id": 919207,
+      "title": "ソウルの春",
+      "year": "2023",
+      "runtime": 142,
+      "poster": "/i6h5OuOKbNQnlXKcYuMESNFigvO.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Kim Sung-soo"
+      ],
+      "original_title": "서울의 봄",
+      "translations": {
+        "en-US": "12.12: The Day",
+        "zh-CN": "首尔之春",
+        "nl-NL": "12/12: The Day",
+        "zh-TW": "12.12：首爾之春",
+        "tr-TR": "12.12: The Day",
+        "sr-RS": "12.12: Дан",
+        "zh-HK": "12.12︰首爾之春",
+        "el-GR": "12.12: The Day",
+        "fr-FR": "Seoul spring",
+        "ru-RU": "Переворот 12.12",
+        "it-IT": "12.12: The Day",
+        "vi-VN": "Mùa Xuân Seoul",
+        "ja-JP": "ソウルの春",
+        "pt-BR": "12.12: O Dia",
+        "es-ES": "Seúl 12.12",
+        "es-MX": "Seúl 12.12"
+      },
+      "genre_ids": [
+        18,
+        53,
+        28,
+        10752,
+        36,
+        80
+      ],
+      "vote_average": 7.6,
+      "vote_count": 165,
+      "genres": [
+        "ドラマ",
+        "スリラー",
+        "アクション",
+        "戦争",
+        "履歴",
+        "犯罪"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "directors": [
+        "キム・ソンス"
+      ]
+    }
+  ]
+}
