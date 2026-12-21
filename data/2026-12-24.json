@@ -1,0 +1,515 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 449406,
+      "title": "ビーボ",
+      "year": "2021",
+      "runtime": 99,
+      "poster": "/cHCFxXTaBO6kU0nd7xu1zKqKpr4.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Kirk DeMicco"
+      ],
+      "original_title": "Vivo",
+      "translations": {
+        "de-DE": "Vivo - Voller Leben",
+        "ru-RU": "Виво",
+        "es-ES": "Vivo",
+        "zh-CN": "蜜熊的音乐奇旅",
+        "uk-UA": "Живу",
+        "ko-KR": "비보의 살아있는 모험",
+        "pt-BR": "A Jornada de Vivo",
+        "tr-TR": "Vivo",
+        "ja-JP": "ビーボ",
+        "nl-NL": "Vivo",
+        "vi-VN": "Chú Gấu Vivo",
+        "hu-HU": "Az életteli Vivo",
+        "ro-RO": "Vivo",
+        "he-IL": "וִיווֹ",
+        "zh-TW": "維沃的精彩生活",
+        "th-TH": "วีโว่",
+        "es-MX": "Vivo",
+        "hr-HR": "Vivo",
+        "zh-HK": "蜜熊仔維沃",
+        "sr-RS": "Виво",
+        "lt-LT": "Vivo",
+        "fa-IR": "ویوو",
+        "ka-GE": "ვივო",
+        "sk-SK": "Medvedík Vivo a jeho veľké dobrodružstvo"
+      },
+      "genre_ids": [
+        16,
+        10751,
+        35,
+        10402
+      ],
+      "vote_average": 7.2,
+      "vote_count": 814,
+      "genres": [
+        "アニメーション",
+        "ファミリー",
+        "コメディ",
+        "音楽"
+      ],
+      "countries": [
+        "US",
+        "HK"
+      ],
+      "directors": [
+        "Kirk DeMicco"
+      ]
+    },
+    {
+      "id": 567748,
+      "title": "THE GUILTY／ギルティ",
+      "year": "2021",
+      "runtime": 89,
+      "poster": "/sjTdMAPjQt0DIvqnKoD3POuzcPe.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Antoine Fuqua"
+      ],
+      "original_title": "The Guilty",
+      "translations": {
+        "zh-CN": "罪人",
+        "ru-RU": "Виновный",
+        "uk-UA": "Винний",
+        "ko-KR": "더 길티",
+        "pl-PL": "Winni",
+        "es-ES": "Culpable",
+        "pt-BR": "O Culpado",
+        "es-MX": "Culpable",
+        "he-IL": "‏האשמה",
+        "cs-CZ": "Viník",
+        "pt-PT": "O Culpado",
+        "sr-RS": "Криви",
+        "bg-BG": "Слушай. Внимателно.",
+        "zh-TW": "接線追緝",
+        "hu-HU": "A bűnös",
+        "tr-TR": "Suçlu",
+        "vi-VN": "Tổng Đài Truy Vết",
+        "ja-JP": "THE GUILTY／ギルティ",
+        "sk-SK": "Vinník",
+        "fa-IR": "گناهکار",
+        "el-GR": "Ο Ένοχος",
+        "hr-HR": "Krivnja",
+        "fi-FI": "Syyllinen",
+        "lt-LT": "Kaltas",
+        "ar-SA": "المذنب",
+        "ro-RO": "Vinovatul",
+        "th-TH": "คนผิด",
+        "fr-CA": "Sans appel",
+        "zh-HK": "接線追緝",
+        "sl-SI": "KRIVEC"
+      },
+      "genre_ids": [
+        18,
+        53
+      ],
+      "vote_average": 6.416,
+      "vote_count": 3380,
+      "genres": [
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "アントワーン・フークア"
+      ]
+    },
+    {
+      "id": 591275,
+      "title": "フィアー・ストリート Part 3: 1666",
+      "year": "2021",
+      "runtime": 115,
+      "poster": "/rmEPtz3Ufzol2VWUAZYzOFaBio3.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Leigh Janiak"
+      ],
+      "original_title": "Fear Street: 1666",
+      "translations": {
+        "ko-KR": "피어 스트리트 파트 3: 1666",
+        "fr-FR": "Fear Street, partie 3 : 1666",
+        "it-IT": "Fear Street Parte 3: 1666",
+        "pt-BR": "Rua do Medo: 1666 – Parte 3",
+        "hu-HU": "A félelem utcája 3. rész: 1666",
+        "cs-CZ": "Ulice strachu – 3. část: 1666",
+        "de-DE": "Fear Street - Teil 3: 1666",
+        "ru-RU": "Улица Страха. 3 часть: 1666",
+        "es-MX": "La calle del terror (Parte 3): 1666",
+        "pl-PL": "Ulica Strachu – część 3: 1666",
+        "uk-UA": "Вулиця страху. Частина третя: 1666",
+        "tr-TR": "Korku Sokağı 3. Kısım: 1666",
+        "vi-VN": "Phố Fear phần 3: 1666",
+        "es-ES": "La calle del terror - Parte 3: 1666",
+        "nl-NL": "Fear Street Part Three: 1666",
+        "he-IL": "רחוב הפחד - חלק 3: ‏1666",
+        "zh-CN": "恐惧街3",
+        "th-TH": "ถนนอาถรรพ์ ภาค 3: 1666",
+        "sv-SE": "Fear Street Part 3: 1666",
+        "el-GR": "Οδός Τρόμου - Μέρος 3: 1666",
+        "zh-TW": "恐懼大街3：1666",
+        "pt-PT": "Rua do Medo - Parte 3: 1666",
+        "fr-CA": "Fear Street – Partie 3 : 1666",
+        "id-ID": "Fear Street Part 3: 1666",
+        "no-NO": "Fear Street – del 3: 1666",
+        "fi-FI": "Fear Street – Osa 3: 1666",
+        "da-DK": "Fear Street: Del 3: 1666",
+        "de-CH": "Fear Street – Teil 3: 1666",
+        "hr-HR": "Ulica straha, 3. dio: 1666.",
+        "zh-HK": "恐懼大街 3：1666",
+        "ja-JP": "フィアー・ストリート Part 3: 1666",
+        "ms-MY": "Fear Street Part 3: 1666",
+        "hi-IN": "फ़ियर स्ट्रीट पार्ट 3: 1666",
+        "ro-RO": "Străzile groazei – Partea 3: 1666",
+        "bg-BG": "Улица на страха: 1666",
+        "sl-SI": "Ulica strahu III: 1666",
+        "lt-LT": "Baimės gatvė 3 dalis: 1666",
+        "ur-PK": "فیئر اسٹریٹ پارٹ ۳: ۱۶۶۶"
+      },
+      "genre_ids": [
+        9648,
+        27
+      ],
+      "vote_average": 7.059,
+      "vote_count": 2146,
+      "genres": [
+        "謎",
+        "ホラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Leigh Janiak"
+      ]
+    },
+    {
+      "id": 1100782,
+      "title": "スマイル2",
+      "year": "2024",
+      "runtime": 127,
+      "poster": "/rm2lugBWPuPLDG5xTJiW7YP6zXH.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Parker Finn"
+      ],
+      "original_title": "Smile 2",
+      "translations": {
+        "es-MX": "Sonríe 2",
+        "pt-BR": "Sorria 2",
+        "pt-PT": "Sorri 2",
+        "ko-KR": "스마일 2",
+        "vi-VN": "Cười 2",
+        "tr-TR": "Gülümse 2",
+        "ka-GE": "ღიმილი 2",
+        "pl-PL": "Uśmiechnij się 2",
+        "he-IL": "סמייל 2",
+        "uk-UA": "Усміхайся 2",
+        "zh-TW": "微笑2",
+        "de-DE": "Smile 2 - Siehst du es auch?",
+        "zh-CN": "危笑2",
+        "ru-RU": "Улыбка 2",
+        "th-TH": "ยิ้มสยอง 2",
+        "hu-HU": "Mosolyogj 2",
+        "cs-CZ": "Úsměv 2",
+        "zh-HK": "魅笑 2",
+        "hr-HR": "Smiješak 2",
+        "el-GR": "Χαμογέλα 2",
+        "bg-BG": "Усмивка 2",
+        "fa-IR": "لبخند ۲",
+        "fr-CA": "Sourire 2",
+        "ar-SA": "ابتسم 2",
+        "lt-LT": "Šypsena 2",
+        "sl-SI": "Nasmeh 2",
+        "sr-RS": "Осмех 2",
+        "ro-RO": "Zâmbește 2",
+        "sk-SK": "Úsmev 2",
+        "lv-LV": "Smaids 2",
+        "ja-JP": "スマイル2",
+        "et-EE": "Naeratus 2",
+        "de-AT": "Smile 2 - Siehst du es auch?"
+      },
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "vote_average": 6.597,
+      "vote_count": 2512,
+      "genres": [
+        "ホラー",
+        "謎"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "パーカー・フィン"
+      ]
+    },
+    {
+      "id": 849869,
+      "title": "キル・ボクスン",
+      "year": "2023",
+      "runtime": 137,
+      "poster": "/fL3ZY5kppnSGRhjDoPUcxTCp9ly.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Byun Sung-hyun"
+      ],
+      "original_title": "길복순",
+      "translations": {
+        "ko-KR": "길복순",
+        "es-ES": "Boksoon debe morir",
+        "en-US": "Kill Boksoon",
+        "pl-PL": "Kill Boksoon",
+        "fr-FR": "Kill Bok-soon",
+        "pt-BR": "Kill Boksoon",
+        "th-TH": "คิลบกซุน",
+        "it-IT": "Kill Boksoon",
+        "ja-JP": "キル・ボクスン",
+        "de-DE": "Kill Boksoon",
+        "cs-CZ": "Pok-sun nesmí přežít",
+        "zh-CN": "格杀福顺",
+        "sv-SE": "Kill Boksoon",
+        "he-IL": "קיל בוק-סון",
+        "tr-TR": "Kill Boksoon",
+        "my-MY": "Kill Boksoon",
+        "hu-HU": "Boksoon kettős élete",
+        "es-MX": "Boksoon debe morir",
+        "ru-RU": "Убить Пок-сун",
+        "el-GR": "Kill Boksoon",
+        "uk-UA": "Бок Сун має померти",
+        "zh-TW": "格殺福順",
+        "sk-SK": "Pok-sun nesmie prežiť",
+        "ar-AE": "قتل بوكسون",
+        "vi-VN": "Nữ Sát Thủ Bok Soon",
+        "ar-SA": "كيل بوكسون",
+        "ro-RO": "Kill Boksoon",
+        "nl-NL": "Kill Bok-soon",
+        "hr-HR": "Ubiti Boksoon",
+        "id-ID": "Kill Boksoon",
+        "zh-HK": "格殺福順",
+        "bg-BG": "Убийте Боксун",
+        "fi-FI": "Kill Boksoon",
+        "fa-IR": "بوکسون را بکش"
+      },
+      "genre_ids": [
+        28,
+        18,
+        53,
+        80
+      ],
+      "vote_average": 6.869,
+      "vote_count": 597,
+      "genres": [
+        "アクション",
+        "ドラマ",
+        "スリラー",
+        "犯罪"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "directors": [
+        "변성현"
+      ]
+    },
+    {
+      "id": 755,
+      "title": "フロム・ダスク・ティル・ドーン",
+      "year": "1996",
+      "runtime": 108,
+      "poster": "/iL15FHIsaFYNOmpo9MkaOEmtsln.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Robert Rodriguez"
+      ],
+      "original_title": "From Dusk Till Dawn",
+      "translations": {
+        "it-IT": "Dal tramonto all'alba",
+        "hu-HU": "Alkonyattól pirkadatig",
+        "ru-RU": "От заката до рассвета",
+        "fr-FR": "Une Nuit en enfer",
+        "zh-CN": "杀出个黎明",
+        "tr-TR": "Gün Batımından Şafağa",
+        "pt-PT": "Aberto Até de Madrugada",
+        "pl-PL": "Od zmierzchu do świtu",
+        "es-ES": "Abierto hasta el amanecer",
+        "cs-CZ": "Od soumraku do úsvitu",
+        "bg-BG": "От здрач до зори",
+        "ja-JP": "フロム・ダスク・ティル・ドーン",
+        "sk-SK": "Od súmraku do úsvitu",
+        "uk-UA": "Від заходу до світанку",
+        "el-GR": "Από το Σούρουπο ως την Αυγή",
+        "he-IL": "מצאת החמה עד צאת הנשמה",
+        "ro-RO": "De la apusul la răsăritul soarelui",
+        "ko-KR": "황혼에서 새벽까지",
+        "pt-BR": "Um Drink no Inferno",
+        "fr-CA": "La nuit la plus longue",
+        "ca-ES": "Obert fins a la matinada",
+        "fi-FI": "Hämärästä aamunkoittoon",
+        "zh-TW": "惡夜追殺令",
+        "es-MX": "Del crepúsculo al amanecer",
+        "lt-LT": "Nuo sutemų iki aušros",
+        "fa-IR": "از گرگ و میش تا سحر",
+        "vi-VN": "Từ Hoàng Hôn Tới Bình Minh",
+        "zh-HK": "殺出個黎明",
+        "th-TH": "ผ่านรกทะลุตะวัน",
+        "hr-HR": "Od sumraka do zore",
+        "sl-SI": "Od mraka do zore",
+        "sr-RS": "Од сумрака до свитања",
+        "eu-ES": "Iluntzetik egunsentira arte",
+        "lv-LV": "No krēslas līdz rītausmai",
+        "ar-SA": "من الغسق حتى الفجر"
+      },
+      "genre_ids": [
+        28,
+        27,
+        80
+      ],
+      "vote_average": 7.053,
+      "vote_count": 6901,
+      "genres": [
+        "アクション",
+        "ホラー",
+        "犯罪"
+      ],
+      "countries": [
+        "US",
+        "MX"
+      ],
+      "directors": [
+        "ロバート・ロドリゲス"
+      ]
+    },
+    {
+      "id": 732203,
+      "title": "銀魂 THE FINAL",
+      "year": "2021",
+      "runtime": 104,
+      "poster": "/z1fMY89FyeLTfulnwWypdkW8IXc.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Chizuru Miyawaki"
+      ],
+      "original_title": "銀魂 THE FINAL",
+      "translations": {
+        "es-ES": "Gintama: The Final",
+        "en-US": "Gintama: The Very Final",
+        "fr-FR": "Gintama: The Final",
+        "pl-PL": "Gintama: The Final",
+        "zh-CN": "银魂 THE FINAL",
+        "ko-KR": "은혼 더 파이널",
+        "es-MX": "Gintama: The Final",
+        "pt-BR": "Gintama: The Very Final",
+        "zh-TW": "銀魂 THE FINAL",
+        "pt-PT": "Gintama - The Final",
+        "de-DE": "Gintama: The Final",
+        "th-TH": "กินทามะ เดอะ เวรี่ ไฟนอล",
+        "vi-VN": "Gintama: Hồi Kết",
+        "ru-RU": "Гинтама: Финал",
+        "it-IT": "Gintama: The Very Final",
+        "ar-SA": "جينتاما: النهاية",
+        "zh-HK": "銀魂 THE FINAL",
+        "el-GR": "Gintama: The Very Final"
+      },
+      "genre_ids": [
+        16,
+        28,
+        878,
+        35
+      ],
+      "vote_average": 8.2,
+      "vote_count": 81,
+      "genres": [
+        "アニメーション",
+        "アクション",
+        "サイエンスフィクション",
+        "コメディ"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "宮脇千鶴"
+      ]
+    },
+    {
+      "id": 763215,
+      "title": "ダムゼル/運命を拓きし者",
+      "year": "2024",
+      "runtime": 110,
+      "poster": "/vE4EmVEE0UedegLds7I3IJbTAvP.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Juan Carlos Fresnadillo"
+      ],
+      "original_title": "Damsel",
+      "translations": {
+        "ru-RU": "Дева и дракон",
+        "fr-FR": "La Demoiselle et le dragon",
+        "ko-KR": "댐즐",
+        "th-TH": "Damsel: ดรุณีผู้พิชิต",
+        "uk-UA": "Діва проти біди",
+        "pt-PT": "A Donzela",
+        "hu-HU": "A hercegnő és a sárkány",
+        "zh-CN": "少女斗恶龙",
+        "pl-PL": "Dama",
+        "pt-BR": "Donzela",
+        "he-IL": "אם אין נסיך לי",
+        "vi-VN": "Thiếu nữ và ác long",
+        "zh-TW": "少女鬥惡龍",
+        "cs-CZ": "Mladá dáma",
+        "ja-JP": "ダムゼル/運命を拓きし者",
+        "hr-HR": "Dama",
+        "el-GR": "Δεσποσύνη",
+        "bg-BG": "Девица",
+        "ar-AE": "الآنسة",
+        "ar-SA": "الآنسة",
+        "zh-HK": "少女鬥惡龍",
+        "zh-SG": "少女斗恶龙",
+        "fr-CA": "La demoiselle et le dragon",
+        "hi-IN": "एक लड़की की अनोखी कहानी",
+        "ro-RO": "Domnița",
+        "ka-GE": "ქალწული",
+        "sk-SK": "Mladá dáma",
+        "fa-IR": "دوشیزه",
+        "lt-LT": "Mergina",
+        "az-AZ": "Qız və əjdaha",
+        "sr-RS": "Девица"
+      },
+      "genre_ids": [
+        14,
+        28,
+        12
+      ],
+      "vote_average": 6.965,
+      "vote_count": 3036,
+      "genres": [
+        "ファンタジー",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "ES",
+        "US"
+      ],
+      "directors": [
+        "ファン・カルロス・フレスナディージョ"
+      ]
+    }
+  ]
+}
