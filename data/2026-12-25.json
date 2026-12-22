@@ -1,0 +1,484 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 670292,
+      "title": "ザ・クリエイター／創世者",
+      "year": "2023",
+      "runtime": 134,
+      "poster": "/9gSHRmRVOyItjXoc10vQbt61EIy.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Gareth Edwards"
+      ],
+      "original_title": "The Creator",
+      "translations": {
+        "uk-UA": "Творець",
+        "pt-BR": "Resistência",
+        "ko-KR": "크리에이터",
+        "vi-VN": "Kẻ Kiến Tạo",
+        "pl-PL": "Twórca",
+        "es-MX": "Resistencia",
+        "ru-RU": "Создатель",
+        "ar-SA": "الخالق",
+        "zh-CN": "AI创世者",
+        "he-IL": "היוצר",
+        "hu-HU": "Az Alkotó",
+        "ja-JP": "ザ・クリエイター／創世者",
+        "cs-CZ": "Stvořitel",
+        "lt-LT": "Kūrėjas",
+        "sk-SK": "Tvorca",
+        "zh-TW": "A.I.創世者",
+        "th-TH": "เดอะ ครีเอเตอร์",
+        "ro-RO": "Creatorul",
+        "fa-IR": "خالق",
+        "bg-BG": "Създателят",
+        "hr-HR": "Kreator",
+        "zh-HK": "A.I. 創世者",
+        "el-GR": "Ο Δημιουργός",
+        "pt-PT": "O Criador",
+        "tr-TR": "Yaratıcı",
+        "sr-RS": "Творац",
+        "az-AZ": "Yaradan",
+        "sl-SI": "Kreator",
+        "ka-GE": "შემოქმედი",
+        "fr-CA": "Le créateur",
+        "de-AT": "The Creator",
+        "et-EE": "Looja"
+      },
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "vote_average": 7.01,
+      "vote_count": 4376,
+      "genres": [
+        "サイエンスフィクション",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "directors": [
+        "ギャレス・エドワーズ"
+      ]
+    },
+    {
+      "id": 14442,
+      "title": "アン・ハサウェイ 魔法の国のプリンセス",
+      "year": "2004",
+      "runtime": 96,
+      "poster": "/5SJauKzN2NX0ZqR53iJrAbNNvok.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Tommy O'Haver"
+      ],
+      "original_title": "Ella Enchanted",
+      "translations": {
+        "it-IT": "Ella Enchanted - Il magico mondo di Ella",
+        "fr-FR": "Ella au pays enchanté",
+        "de-DE": "Ella - Verflixt & zauberhaft",
+        "sv-SE": "Ella den förtrollade",
+        "es-ES": "Hechizada",
+        "fi-FI": "Lumottu Ella",
+        "he-IL": "הקסם של אלה",
+        "zh-CN": "魔法灰姑娘",
+        "hu-HU": "Elátkozott Ella",
+        "pt-PT": "Ella Encantada",
+        "cs-CZ": "Zakletá Ella",
+        "ru-RU": "Заколдованная Элла",
+        "da-DK": "Magiske Ella",
+        "uk-UA": "Зачарована Елла",
+        "el-GR": "Έλλα, η μαγεμένη",
+        "pt-BR": "Uma Garota Encantada",
+        "tr-TR": "Ella: Sihirli Yolculuk",
+        "bg-BG": "Приказка за Ела",
+        "ko-KR": "엘라 인챈티드",
+        "pl-PL": "Ella zaklęta",
+        "es-MX": "Ella esta encantada",
+        "ro-RO": "Ella fermecată",
+        "sk-SK": "Začarovaná Ella",
+        "zh-TW": "麻辣公主",
+        "lt-LT": "Užburtoji Ela",
+        "th-TH": "เจ้าหญิงมนต์รักมหัศจรรย์",
+        "zh-HK": "魔法灰姑娘",
+        "ka-GE": "მოჯადოებული ელა",
+        "fr-CA": "Ella l'ensorcelée",
+        "vi-VN": "Câu Chuyện Thần Tiên",
+        "ja-JP": "アン・ハサウェイ 魔法の国のプリンセス",
+        "lv-LV": "Apburtā Ella"
+      },
+      "genre_ids": [
+        10751,
+        14,
+        35
+      ],
+      "vote_average": 6.492,
+      "vote_count": 2056,
+      "genres": [
+        "ファミリー",
+        "ファンタジー",
+        "コメディ"
+      ],
+      "countries": [
+        "IE",
+        "GB"
+      ],
+      "directors": [
+        "Tommy O'Haver"
+      ]
+    },
+    {
+      "id": 177,
+      "title": "フィッシャー・キング",
+      "year": "1991",
+      "runtime": 138,
+      "poster": "/of592pdU8VFVpRduKLCbtPHtvWi.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Terry Gilliam"
+      ],
+      "original_title": "The Fisher King",
+      "translations": {
+        "de-DE": "König der Fischer",
+        "it-IT": "La leggenda del re pescatore",
+        "tr-TR": "Balıkçı Kral",
+        "ru-RU": "Король-рыбак",
+        "fr-FR": "Fisher King : Le Roi pêcheur",
+        "hu-HU": "A halászkirály legendája",
+        "es-ES": "El rey pescador",
+        "sv-SE": "Fisher King",
+        "pl-PL": "Fisher King",
+        "cs-CZ": "Král rybář",
+        "pt-PT": "O Rei Pescador",
+        "el-GR": "Ο Βασιλιάς της Μοναξιάς",
+        "he-IL": "פישר קינג",
+        "ja-JP": "フィッシャー・キング",
+        "zh-CN": "天涯沦落两心知",
+        "ko-KR": "피셔 킹",
+        "sr-RS": "Краљ рибара",
+        "bg-BG": "Кралят на рибарите",
+        "pt-BR": "O Pescador de Ilusões",
+        "fr-CA": "Le roi pêcheur",
+        "fi-FI": "Fisher King",
+        "zh-TW": "奇幻城市",
+        "sk-SK": "Kráľ rybár",
+        "es-MX": "El rey pescador",
+        "ka-GE": "მეფე მეთევზე",
+        "uk-UA": "Король-рибалка",
+        "zh-HK": "天涯淪落兩心知",
+        "no-NO": "The Fisher King",
+        "ro-RO": "Regele pescar",
+        "th-TH": "บ้ากระตุกหลวม",
+        "sl-SI": "Kraljevi ribič",
+        "ca-ES": "El rei pescador",
+        "lv-LV": "Zvejnieku karalis"
+      },
+      "genre_ids": [
+        35,
+        18
+      ],
+      "vote_average": 7.311,
+      "vote_count": 1576,
+      "genres": [
+        "コメディ",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "テリー・ギリアム"
+      ]
+    },
+    {
+      "id": 641662,
+      "title": "私というパズル",
+      "year": "2020",
+      "runtime": 127,
+      "poster": "/OgUfLlhfBFx5BPK6LzBWFvBW1w.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Kornél Mundruczó"
+      ],
+      "original_title": "Pieces of a Woman",
+      "translations": {
+        "ru-RU": "Фрагменты женщины",
+        "ko-KR": "그녀의 조각들",
+        "pt-BR": "Pedaços de uma Mulher",
+        "uk-UA": "Фрагменти жінки",
+        "cs-CZ": "Střípky ženy",
+        "zh-TW": "女人碎片",
+        "es-ES": "Fragmentos de una mujer",
+        "pt-PT": "Pieces of a Woman",
+        "he-IL": "קרעים של אישה",
+        "zh-CN": "女人的碎片",
+        "pl-PL": "Cząstki kobiety",
+        "el-GR": "Τα Θραύσματα μιας Γυναίκας",
+        "hu-HU": "Egy darabokra tört nő portréja",
+        "fr-CA": "Renaître",
+        "es-MX": "Fragmentos de una mujer",
+        "ja-JP": "私というパズル",
+        "vi-VN": "Những Mảnh Vỡ Của Người Phụ Nữ",
+        "ro-RO": "Frânturi de femeie",
+        "fa-IR": "تکه های یک زن",
+        "th-TH": "เศษเสี้ยวหัวใจหญิง",
+        "zh-HK": "心碎的女人",
+        "ka-GE": "ქალის ნამსხვრევები"
+      },
+      "genre_ids": [
+        18
+      ],
+      "vote_average": 6.999,
+      "vote_count": 1374,
+      "genres": [
+        "ドラマ"
+      ],
+      "countries": [
+        "CA",
+        "HU",
+        "US"
+      ],
+      "directors": [
+        "Mundruczó Kornél"
+      ]
+    },
+    {
+      "id": 176983,
+      "title": "ONE PIECE FILM Z",
+      "year": "2012",
+      "runtime": 108,
+      "poster": "/guzIZgMMUp11qDA22clAdVXRids.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Tatsuya Nagamine"
+      ],
+      "original_title": "ONE PIECE FILM Z",
+      "translations": {
+        "de-DE": "One Piece: Film Z",
+        "en-US": "One Piece Film: Z",
+        "fr-FR": "One Piece Film - Z",
+        "es-ES": "One Piece: Z",
+        "it-IT": "One Piece Film: Z",
+        "pt-PT": "One Piece Film - Z",
+        "pt-BR": "One Piece: Z",
+        "ru-RU": "Ван-Пис: Фильм одиннадцатый",
+        "ko-KR": "원피스 극장판 제트",
+        "zh-CN": "海贼王：最强之敌Z",
+        "tr-TR": "One Piece Film Z",
+        "zh-TW": "航海王：Z",
+        "es-MX": "One Piece: Z",
+        "el-GR": "One Piece Film: Z",
+        "th-TH": "วันพีช เดอะมูฟวี่ 12: ฟิล์ม แซด",
+        "vi-VN": "One Piece: Z - Kỳ Phùng Địch Thủ",
+        "ar-SA": "قطعة واحدة فيلم: زِد",
+        "zh-HK": "海賊王劇場版：Z",
+        "ca-ES": "One Piece: Z"
+      },
+      "genre_ids": [
+        16,
+        14,
+        28,
+        12
+      ],
+      "vote_average": 7.492,
+      "vote_count": 589,
+      "genres": [
+        "アニメーション",
+        "ファンタジー",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "長峯達也"
+      ]
+    },
+    {
+      "id": 512200,
+      "title": "ジュマンジ／ネクスト・レベル",
+      "year": "2019",
+      "runtime": 123,
+      "poster": "/t7ZdFto9tCLAShbQEZk2LmMV624.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Jake Kasdan"
+      ],
+      "original_title": "Jumanji: The Next Level",
+      "translations": {
+        "pt-PT": "Jumanji: O Nível Seguinte",
+        "es-ES": "Jumanji: Siguiente nivel",
+        "fr-FR": "Jumanji : Next Level",
+        "bg-BG": "Джуманджи: Следващо ниво",
+        "uk-UA": "Джуманджі: Наступний рівень",
+        "pt-BR": "Jumanji: Próxima Fase",
+        "ko-KR": "쥬만지: 넥스트 레벨",
+        "it-IT": "Jumanji - The Next Level",
+        "ru-RU": "Джуманджи: Новый уровень",
+        "el-GR": "Jumanji: Η Επόμενη Πίστα",
+        "hu-HU": "Jumanji: A Következő szint",
+        "cs-CZ": "Jumanji: Další level",
+        "sk-SK": "Jumanji: Ďalší level",
+        "fr-CA": "Jumanji : Le prochain niveau",
+        "zh-CN": "勇敢者游戏2：再战巅峰",
+        "he-IL": "ג'ומנג'י: השלב הבא",
+        "es-MX": "Jumanji: El siguiente nivel",
+        "ro-RO": "Jumanji: Nivelul următor",
+        "lv-LV": "Džumandži: Nākamais līmenis",
+        "zh-TW": "野蠻遊戲：全面晉級",
+        "lt-LT": "Džiumandži: Kitas lygis",
+        "zh-HK": "逃出魔幻紀：霸氣升呢",
+        "ar-SA": "جومانجي: المستوى التالي",
+        "tr-TR": "Jumanji: Yeni Seviye",
+        "pl-PL": "Jumanji: Następny poziom",
+        "sr-RS": "Џуманџи: Следећи ниво",
+        "vi-VN": "Jumanji - Trò Chơi Kỳ Ảo: Thăng Cấp",
+        "th-TH": "เกมดูดโลก ตะลุยด่านมหัศจรรย์",
+        "ja-JP": "ジュマンジ／ネクスト・レベル",
+        "uz-UZ": "Jumanji: Keyingi bosqich",
+        "sl-SI": "Jumanji: Naslednja stopnja",
+        "ka-GE": "ჯუმანჯი: შემდეგი საფეხური",
+        "fa-IR": "جومانجی : مرحله بعدی",
+        "hr-HR": "Jumanji: Iduća razina",
+        "ca-ES": "Jumanji: Següent nivell",
+        "et-EE": "Jumanji: järgmine tase",
+        "hi-IN": "जमानजी: द नेक्स्ट लेबल",
+        "az-AZ": "Cumanci: Yeni mərhələ"
+      },
+      "genre_ids": [
+        12,
+        35,
+        14
+      ],
+      "vote_average": 6.86,
+      "vote_count": 9820,
+      "genres": [
+        "アドベンチャー",
+        "コメディ",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ジェイク・カスダン"
+      ]
+    },
+    {
+      "id": 632727,
+      "title": "悪魔のいけにえ －レザーフェイス・リターンズ－",
+      "year": "2022",
+      "runtime": 83,
+      "poster": "/3YmpWlZqibIfsiwQyuQlMyc2U1q.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "David Blue Garcia"
+      ],
+      "original_title": "Texas Chainsaw Massacre",
+      "translations": {
+        "pt-BR": "O Massacre da Serra Elétrica: O Retorno de Leatherface",
+        "zh-CN": "德州电锯杀人狂",
+        "ru-RU": "Техасская резня бензопилой",
+        "ko-KR": "텍사스 전기톱 학살 2022",
+        "uk-UA": "Техаська різанина бензопилою",
+        "pl-PL": "Teksańska masakra piłą mechaniczną",
+        "hu-HU": "A texasi láncfűrészes mészárlás",
+        "tr-TR": "Teksas Katliamı",
+        "fr-FR": "Massacre à la tronçonneuse",
+        "it-IT": "Non aprite quella porta",
+        "es-ES": "La matanza de Texas",
+        "vi-VN": "Tử Thần Vùng Texas",
+        "cs-CZ": "Texaský masakr motorovou pilou",
+        "th-TH": "สิงหาสับ",
+        "ja-JP": "悪魔のいけにえ －レザーフェイス・リターンズ－",
+        "hr-HR": "Teksaški masakr motornom pilom",
+        "es-MX": "La masacre de Texas",
+        "he-IL": "המנסרים מטקסס",
+        "bg-BG": "Тексаско клане",
+        "ro-RO": "Masacrul din Texas",
+        "lt-LT": "Kruvinosios skerdynės Teksase",
+        "zh-TW": "德州電鋸殺人狂 2022",
+        "fr-CA": "Massacre à la scie",
+        "ka-GE": "ტეხასური ჟლეტა ხერხით",
+        "fi-FI": "Texasin moottorisahamurhat",
+        "zh-HK": "德州電鋸殺人狂 2022",
+        "pt-PT": "Massacre no Texas"
+      },
+      "genre_ids": [
+        27
+      ],
+      "vote_average": 5.152,
+      "vote_count": 1776,
+      "genres": [
+        "ホラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "David Blue Garcia"
+      ]
+    },
+    {
+      "id": 1866031,
+      "title": "SING/シング：Holiday Dance-Off",
+      "year": "2026",
+      "runtime": 15,
+      "poster": "/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Garth Jennings"
+      ],
+      "original_title": "Sing: Holiday Dance-Off",
+      "translations": {
+        "fr-FR": "Tous en scène : Le concours de danse",
+        "hu-HU": "Énekelj! – A Pár-baj",
+        "de-DE": "Sing: Holiday Dance-Off",
+        "uk-UA": "Співай: Змагання з танців",
+        "it-IT": "Sing - La gara di ballo delle vacanze",
+        "cs-CZ": "Zpívej: Vánoční Disco",
+        "tr-TR": "Şarkını Söyle: Dans Yarışması",
+        "es-MX": "Sing: El Boleto Más Codiciado",
+        "es-ES": "¡Canta!: ¡A bailar!",
+        "ja-JP": "SING/シング：Holiday Dance-Off",
+        "he-IL": "לשיר: אלוף הריקודים",
+        "ru-RU": "Зверопой: танцбаттл на каникулах",
+        "ko-KR": "씽: 크리스마스 댄스 배틀",
+        "da-DK": "Syng: Juledansekonkurrencen",
+        "pl-PL": "Sing: Świąteczna taneczna bitwa",
+        "is-IS": "Sing - Hátíðardanskeppnin"
+      },
+      "genre_ids": [
+        10749,
+        16,
+        10751
+      ],
+      "vote_average": 7.7,
+      "vote_count": 20,
+      "genres": [
+        "ロマンス",
+        "アニメーション",
+        "ファミリー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Garth Jennings"
+      ]
+    }
+  ]
+}
