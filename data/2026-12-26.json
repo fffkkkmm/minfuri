@@ -1,0 +1,562 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 940721,
+      "title": "ゴジラ-1.0",
+      "year": "2023",
+      "runtime": 125,
+      "poster": "/buvBq2zLP7CcJth8tjrI4znvfEO.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Takashi Yamazaki"
+      ],
+      "original_title": "ゴジラ-1.0",
+      "translations": {
+        "en-US": "Godzilla Minus One",
+        "pl-PL": "Godzilla Minus One",
+        "it-IT": "Godzilla Minus One",
+        "pt-BR": "Godzilla Minus One",
+        "ko-KR": "고질라 마이너스 원",
+        "fr-FR": "Godzilla Minus One",
+        "de-DE": "Godzilla Minus One",
+        "zh-CN": "哥斯拉-1.0",
+        "ru-RU": "Годзилла: Минус один",
+        "es-MX": "Godzilla Minus One",
+        "hr-HR": "Godzilla minus jedan",
+        "nl-NL": "Godzilla Minus One",
+        "es-ES": "Godzilla Minus One",
+        "el-GR": "Godzilla Minus One",
+        "vi-VN": "Godzilla Minus One",
+        "uk-UA": "Ґодзілла: Мінус один",
+        "pt-PT": "Godzilla Minus One",
+        "tr-TR": "Godzilla Minus One",
+        "sv-SE": "Godzilla Minus One",
+        "cs-CZ": "Godzilla Minus One",
+        "zh-TW": "哥吉拉-1.0",
+        "ka-GE": "გოძილა მინუს ერთი",
+        "sl-SI": "Godzilla minus ena",
+        "fa-IR": "گودزیلا منهای یک",
+        "sr-RS": "Годзила минус један",
+        "hu-HU": "Godzilla Minus One",
+        "lt-LT": "Godzila -1.0",
+        "zh-HK": "哥斯拉-1.0",
+        "ar-SA": "غودزيلا ناقص واحد",
+        "da-DK": "Godzilla Minus One",
+        "he-IL": "Godzilla Minus One",
+        "ro-RO": "Godzilla Minus One",
+        "bg-BG": "Годзила минус едно",
+        "fi-FI": "Godzilla Minus One",
+        "id-ID": "Godzilla Minus One",
+        "sk-SK": "Godzilla Minus One",
+        "th-TH": "Godzilla Minus One",
+        "ar-AE": "غودزيلا ناقص واحد",
+        "zh-SG": "哥斯拉-1.0",
+        "hi-IN": "Godzilla Minus One",
+        "ms-MY": "Godzilla Minus One",
+        "no-NO": "Godzilla Minus One",
+        "tl-PH": "Godzilla Minus One",
+        "ca-ES": "Godzilla Mens Un",
+        "be-BY": "Гадзіла мінус адзін",
+        "lo-LO": "ກັອດຊິລລາ ໄມນັສວັນ",
+        "az-AZ": "Godzilla: Mənfi Bir",
+        "et-EE": "Godzilla Minus One"
+      },
+      "genre_ids": [
+        878,
+        27,
+        28
+      ],
+      "vote_average": 7.635,
+      "vote_count": 3855,
+      "genres": [
+        "サイエンスフィクション",
+        "ホラー",
+        "アクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "山崎貴"
+      ]
+    },
+    {
+      "id": 18823,
+      "title": "タイタンの戦い",
+      "year": "2010",
+      "runtime": 106,
+      "poster": "/mb1geWyGHpfmG6t1vn2oooKHSs8.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Louis Leterrier"
+      ],
+      "original_title": "Clash of the Titans",
+      "translations": {
+        "cs-CZ": "Souboj Titánů",
+        "es-ES": "Furia de titanes",
+        "fr-FR": "Le Choc des Titans",
+        "de-DE": "Kampf der Titanen",
+        "ru-RU": "Битва титанов",
+        "it-IT": "Scontro tra titani",
+        "zh-CN": "诸神之战",
+        "pt-PT": "Confronto de Titãs",
+        "sk-SK": "Súboj Titanov",
+        "tr-TR": "Titanların Savaşı",
+        "pl-PL": "Starcie tytanów",
+        "hu-HU": "A Titánok harca",
+        "bg-BG": "Сблъсъкът на титаните",
+        "fi-FI": "Titaanien taistelu",
+        "he-IL": "התנגשות הטיטאנים",
+        "th-TH": "สงครามมหาเทพประจัญบาน",
+        "el-GR": "Η Τιτανομαχία",
+        "ja-JP": "タイタンの戦い",
+        "ro-RO": "Înfruntarea titanilor",
+        "ko-KR": "타이탄",
+        "pt-BR": "Fúria de Titãs",
+        "ca-ES": "Lluita de titans",
+        "fr-CA": "Le Choc des titans",
+        "uk-UA": "Битва титанів",
+        "sr-RS": "Борба титана",
+        "zh-TW": "超世紀封神榜",
+        "es-MX": "Furia de Titanes",
+        "lt-LT": "Titanų Susidūrimas",
+        "lv-LV": "Titānu cīņa",
+        "vi-VN": "Cuộc Chiến Giữa Các Vị Thần",
+        "ar-SA": "صراع الجبابرة",
+        "zh-HK": "人．神．魔戰",
+        "ka-GE": "ტიტანების ბრძოლა",
+        "fa-IR": "نبرد تایتان‌ها",
+        "hr-HR": "Sudar titana",
+        "hi-IN": "महायुद्ध: क्लैश ऑफ द टाय्टन्स्"
+      },
+      "genre_ids": [
+        12,
+        14,
+        28
+      ],
+      "vote_average": 5.919,
+      "vote_count": 7004,
+      "genres": [
+        "アドベンチャー",
+        "ファンタジー",
+        "アクション"
+      ],
+      "countries": [
+        "US",
+        "GB"
+      ],
+      "directors": [
+        "ルイ・レテリエ"
+      ]
+    },
+    {
+      "id": 76341,
+      "title": "マッドマックス 怒りのデス・ロード",
+      "year": "2015",
+      "runtime": 120,
+      "poster": "/auGxRPeTiC5p95sWktXJ4uIi6a4.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "George Miller"
+      ],
+      "original_title": "Mad Max: Fury Road",
+      "translations": {
+        "pt-PT": "Mad Max: Estrada da Fúria",
+        "es-ES": "Mad Max: Furia en la carretera",
+        "fr-FR": "Mad Max : Fury Road",
+        "ru-RU": "Безумный Макс: Дорога Ярости",
+        "zh-CN": "疯狂的麦克斯4：狂暴之路",
+        "el-GR": "Mad Max: Ο Δρόμος της Οργής",
+        "hu-HU": "Mad Max: A Harag útja",
+        "cs-CZ": "Šílený Max: Zběsilá cesta",
+        "bg-BG": "Лудия Макс: Пътят на яростта",
+        "he-IL": "מקס הזועם: כביש הזעם",
+        "ko-KR": "매드 맥스: 분노의 도로",
+        "hr-HR": "Pobješnjeli Max: Divlja cesta",
+        "th-TH": "แมด แม็กซ์ : ถนนโลกันตร์",
+        "pl-PL": "Mad Max: Na drodze gniewu",
+        "lt-LT": "Pašėlęs Maksas. Įtūžio kelias",
+        "lv-LV": "Trakais Makss: Skarbais ceļš",
+        "sr-RS": "Побеснели Макс: Аутопут беса",
+        "sl-SI": "Pobesneli Max: Cesta besa",
+        "ro-RO": "Mad Max: Drumul furiei",
+        "ar-SA": "ماكس المجنون  طريق الغضب",
+        "ja-JP": "マッドマックス 怒りのデス・ロード",
+        "uk-UA": "Шалений Макс: Дорога гніву",
+        "fa-IR": "مکس دیوانه: جاده خشم",
+        "sk-SK": "Mad Max: Zbesilá cesta",
+        "pt-BR": "Mad Max: Estrada da Fúria",
+        "fr-CA": "Mad Max : La route du chaos",
+        "es-MX": "Mad Max: Furia en el camino",
+        "zh-TW": "瘋狂麥斯：憤怒道",
+        "tw-TW": "瘋狂麥斯：憤怒道",
+        "vi-VN": "Max Điên: Con Đường Tử Thần",
+        "ca-ES": "Mad Max: Fúria a la carretera",
+        "gl-ES": "Mad Max: Furia na estrada",
+        "zh-HK": "末日先鋒：戰甲飛車",
+        "uz-UZ": "Telba Maks: Gʻazab yoʻli",
+        "be-BY": "Шалёны Макс: Дарога лютасці",
+        "et-EE": "Mad Max: Raevu tee",
+        "ka-GE": "შეშლილი მაქსი: მრისხანების გზა",
+        "ar-AE": "ماكس المجنون: طريق الغضب",
+        "hi-IN": "मैड मैक्स: धधकते रास्ते",
+        "zh-SG": "疯狂的麦克斯：狂暴之路",
+        "mk-MK": "Лудиот Макс: Пат на бесот",
+        "ur-PK": "میڈ میکس: روشن راستے"
+      },
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "vote_average": 7.644,
+      "vote_count": 25177,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "AU",
+        "US"
+      ],
+      "directors": [
+        "ジョージ・ミラー"
+      ]
+    },
+    {
+      "id": 823,
+      "title": "人狼 JIN-ROH",
+      "year": "1999",
+      "runtime": 98,
+      "poster": "/nC1PUOAWUirtCdnBJ0W34arU18d.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Hiroyuki Okiura"
+      ],
+      "original_title": "人狼 JIN-ROH",
+      "translations": {
+        "en-US": "Jin-Roh: The Wolf Brigade",
+        "de-DE": "Jin-Roh - Die Wolfsbrigade",
+        "fr-FR": "Jin-Roh, la brigade des loups",
+        "it-IT": "Jin-Roh - Uomini e lupi",
+        "fi-FI": "Jin-Roh - The Wolf Brigade",
+        "zh-CN": "人狼",
+        "es-ES": "Jin-Roh: La brigada del lobo",
+        "nl-NL": "Jin-Rô",
+        "ru-RU": "Оборотни",
+        "ko-KR": "인랑",
+        "he-IL": "Jin-roh: The Wolf Brigade",
+        "tr-TR": "Jin-Roh",
+        "pt-BR": "Jin-Roh: A Brigada dos Lobos",
+        "uk-UA": "Люди-вовки",
+        "ar-SA": "لواء الذئاب",
+        "pt-PT": "Jin-Rou",
+        "el-GR": "Jin-Roh: Η Ταξιαρχία των Λύκων",
+        "zh-TW": "人狼",
+        "es-MX": "Jin-Roh : La brigada del lobo",
+        "zh-HK": "人狼",
+        "vi-VN": "Jin-Roh : Lữ Đoàn Sói",
+        "hu-HU": "Jin-Roh: A Farkas-brigád",
+        "lv-LV": "Vilku brigāde"
+      },
+      "genre_ids": [
+        16,
+        53,
+        878
+      ],
+      "vote_average": 7.4,
+      "vote_count": 609,
+      "genres": [
+        "アニメーション",
+        "スリラー",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "沖浦啓之"
+      ]
+    },
+    {
+      "id": 1593,
+      "title": "ナイト ミュージアム",
+      "year": "2006",
+      "runtime": 108,
+      "poster": "/az6rg3Ee0c5fZrPPHhxlafTioIs.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Shawn Levy"
+      ],
+      "original_title": "Night at the Museum",
+      "translations": {
+        "de-DE": "Nachts im Museum",
+        "fr-FR": "La Nuit au musée",
+        "it-IT": "Una notte al museo",
+        "hu-HU": "Éjszaka a múzeumban",
+        "ru-RU": "Ночь в Музее",
+        "tr-TR": "Müzede Bir Gece",
+        "pt-PT": "À Noite, no Museu",
+        "es-ES": "Noche en el museo",
+        "sv-SE": "Natt på museet",
+        "fi-FI": "Night at the museum - yö museossa",
+        "nl-NL": "Night at the Museum",
+        "el-GR": "Μια Νύχτα στο Μουσείο",
+        "da-DK": "Nat på museet",
+        "pl-PL": "Noc w muzeum",
+        "nb-NO": "Natt på Museet",
+        "cs-CZ": "Noc v muzeu",
+        "zh-CN": "博物馆奇妙夜",
+        "sk-SK": "Noc v múzeu",
+        "no-NO": "Natt på museet",
+        "ja-JP": "ナイト ミュージアム",
+        "he-IL": "לילה מוטרף במוזיאון",
+        "bg-BG": "Нощ в музея",
+        "ko-KR": "박물관이 살아있다!",
+        "ro-RO": "O noapte la muzeu",
+        "th-TH": "คืนมหัศจรรย์ พิพิธภัณฑ์มันส์ทะลุโลก",
+        "uk-UA": "Ніч у музеї",
+        "pt-BR": "Uma Noite no Museu",
+        "fr-CA": "Une nuit au musée",
+        "sr-RS": "Луда ноћ у музеју",
+        "zh-TW": "博物館驚魂夜",
+        "fa-IR": "شبی در موزه",
+        "es-MX": "Una noche en el museo",
+        "zh-HK": "翻生侏羅館",
+        "lt-LT": "Naktis muziejuje",
+        "sl-SI": "Noč v muzeju",
+        "lv-LV": "Nakts muzejā",
+        "vi-VN": "Đêm Ở Viện Bảo Tàng",
+        "ar-SA": "ليلة في المتحف",
+        "hi-IN": "म्युज़ीयम के अंदर फंस गया सिकंदर",
+        "hr-HR": "Noć u muzeju",
+        "ka-GE": "ღამე მუზეუმში",
+        "ca-ES": "Nit al museu",
+        "et-EE": "Öö muuseumis"
+      },
+      "genre_ids": [
+        14,
+        10751,
+        35
+      ],
+      "vote_average": 6.603,
+      "vote_count": 11479,
+      "genres": [
+        "ファンタジー",
+        "ファミリー",
+        "コメディ"
+      ],
+      "countries": [
+        "US",
+        "GB"
+      ],
+      "directors": [
+        "ショーン・レヴィ"
+      ]
+    },
+    {
+      "id": 8367,
+      "title": "ロビン・フッド",
+      "year": "1991",
+      "runtime": 143,
+      "poster": "/l7jpAXPEUGEH3DQfmdstrubkgyP.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Kevin Reynolds"
+      ],
+      "original_title": "Robin Hood: Prince of Thieves",
+      "translations": {
+        "de-DE": "Robin Hood - König der Diebe",
+        "fr-FR": "Robin des Bois, prince des voleurs",
+        "ru-RU": "Робин Гуд: Принц воров",
+        "it-IT": "Robin Hood - Principe dei ladri",
+        "pt-PT": "Robin Hood - O Príncipe dos Ladrões",
+        "fi-FI": "Robin Hood - varkaiden ruhtinas",
+        "tr-TR": "Robin Hood: Hırsızlar Prensi",
+        "hu-HU": "Robin Hood, a Tolvajok fejedelme",
+        "es-ES": "Robin Hood. Príncipe de los ladrones",
+        "no-NO": "Robin Hood: Tyvenes Prins",
+        "zh-CN": "侠盗王子罗宾汉",
+        "da-DK": "Robin Hood: Den fredløse",
+        "he-IL": "רובין הוד: נסיך הגנבים",
+        "el-GR": "Ρομπέν των Δασών",
+        "pl-PL": "Robin Hood: Książę złodziei",
+        "cs-CZ": "Robin Hood: Král zbojníků",
+        "fa-IR": "رابین هود: شاهزاده دزدان",
+        "ro-RO": "Robin Hood: Prințul hoților",
+        "ko-KR": "의적 로빈후드",
+        "pt-BR": "Robin Hood: O Príncipe dos Ladrões",
+        "uk-UA": "Робін Гуд - принц злодіїв",
+        "sr-RS": "Робин Худ: Краљ лопова",
+        "ja-JP": "ロビン・フッド",
+        "bg-BG": "Робин Худ: Принцът на разбойниците",
+        "es-MX": "Robin Hood: El príncipe de los ladrones",
+        "zh-TW": "俠盜王子羅賓漢",
+        "sk-SK": "Robin Hood: Kráľ zbojníkov",
+        "sl-SI": "Robin Hood - princ tatov",
+        "lt-LT": "Robinas Hudas - Vagių Karalius",
+        "et-EE": "Robin Hood: varaste prints",
+        "hr-HR": "Robin Hood: Princ lopova",
+        "fr-CA": "Robin des bois : Prince des voleurs",
+        "lv-LV": "Robins Huds: Zagļu princis",
+        "ka-GE": "რობინ ჰუდი- ქურდების უფლისწული",
+        "th-TH": "โรบินฮู้ด เจ้าชายจอมโจร",
+        "hi-IN": "रॉबिन हुड: चोरों का शहज़ादा",
+        "ca-ES": "Robin Hood: Príncep dels lladres",
+        "zh-SG": "侠盗王子罗宾汉",
+        "zh-HK": "羅賓漢",
+        "ar-SA": "روبن هود: أمير اللصوص",
+        "ar-AE": "روبن هود: أمير اللصوص",
+        "vi-VN": "Robin Hood: Hoàng Tử Lục Lâm"
+      },
+      "genre_ids": [
+        28,
+        12,
+        18
+      ],
+      "vote_average": 6.859,
+      "vote_count": 3784,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ケヴィン・レイノルズ"
+      ]
+    },
+    {
+      "id": 812225,
+      "title": "映画 ブラッククローバー 魔法帝の剣",
+      "year": "2023",
+      "runtime": 113,
+      "poster": "/yzBCEVbvOHhsDrHUpyJAAzeTPoR.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Ayataka Tanemura"
+      ],
+      "original_title": "映画 ブラッククローバー 魔法帝の剣",
+      "translations": {
+        "en-US": "Black Clover: Sword of the Wizard King",
+        "fr-FR": "Black Clover : L'épée de l'empereur-mage",
+        "pt-BR": "Black Clover: A Espada do Rei Mago",
+        "th-TH": "แบล็คโคลเวอร์: ดาบแห่งจักรพรรดิเวทมนตร์",
+        "pl-PL": "Black Clover: Sword of the Wizard King",
+        "es-ES": "Black Clover: La espada del rey mago",
+        "ko-KR": "블랙 클로버: 마법제의 검",
+        "de-DE": "Black Clover: Sword of the Wizard King",
+        "it-IT": "Black Clover: La spada dell'Imperatore magico",
+        "vi-VN": "Black Clover: Thanh kiếm của Ma pháp Vương",
+        "el-GR": "Black Clover: Το Σπαθί του Βασιλιά Μάγου",
+        "tr-TR": "Black Clover: Sword of the Wizard King",
+        "ar-SA": "بلاك كلوفر: سيف الملك الساحر",
+        "cs-CZ": "Black Clover: Meč Krále čarodějů",
+        "zh-CN": "黑色五叶草：魔法帝之剑",
+        "id-ID": "Black Clover: Sword of the Wizard King",
+        "he-IL": "תלתן שחור: חרבו של המלך המכשף",
+        "es-MX": "Black Clover: La espada del rey mago",
+        "ru-RU": "Черный клевер: Меч короля магов",
+        "sv-SE": "Black Clover: Sword of the Wizard King",
+        "hu-HU": "Black Clover: A varázslókirály kardja",
+        "zh-TW": "黑色五葉草：魔法帝之劍",
+        "uk-UA": "Чорна конюшина: Меч короля магів",
+        "sr-RS": "Црна детелина: Мач краља чаробњака",
+        "zh-HK": "黑色五葉草：魔法帝之劍",
+        "fi-FI": "Black Clover: Sword of the Wizard King",
+        "ar-AE": "بلاك كلوفر: سيف الملك الساحر",
+        "zh-SG": "黑色五叶草：魔法帝之剑",
+        "hr-HR": "Black Clover: Sword of the Wizard King",
+        "da-DK": "Black Clover: Sword of the Wizard King",
+        "nl-NL": "Black Clover: Sword of the Wizard King",
+        "fr-CA": "Black Clover : L'épée de l'empereur-mage",
+        "hi-IN": "Black Clover: जादूगर राजा की तलवार",
+        "ms-MY": "Black Clover: Sword of the Wizard King",
+        "no-NO": "Black Clover: Sword of the Wizard King",
+        "pt-PT": "Black Clover - A Espada do Rei Feiticeiro",
+        "ro-RO": "Black Clover: Sabia Regelui Vrăjitor",
+        "tl-PH": "Black Clover: Sword of the Wizard King"
+      },
+      "genre_ids": [
+        16,
+        14,
+        28,
+        12
+      ],
+      "vote_average": 8.093,
+      "vote_count": 450,
+      "genres": [
+        "アニメーション",
+        "ファンタジー",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "種村綾隆"
+      ]
+    },
+    {
+      "id": 12636,
+      "title": "ゴジラ×メカゴジラ",
+      "year": "2002",
+      "runtime": 88,
+      "poster": "/sMkuz5pEZ0n1yLcbrcXdUFqrhYa.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Masaaki Tezuka"
+      ],
+      "original_title": "ゴジラ×メカゴジラ",
+      "translations": {
+        "en-US": "Godzilla Against MechaGodzilla",
+        "de-DE": "Godzilla gegen Mechagodzilla",
+        "fr-FR": "Godzilla vs Mechagodzilla",
+        "it-IT": "Godzilla × Mechagodzilla",
+        "ru-RU": "Годзилла против Мехагодзиллы 3",
+        "es-ES": "Godzilla Against MechaGodzilla",
+        "uk-UA": "Ґодзілла проти Мехаґодзілли",
+        "nl-NL": "Gojira tai Mekagojira",
+        "zh-CN": "哥斯拉×机械哥斯拉",
+        "es-MX": "Godzilla vs. Mechagodzilla",
+        "pl-PL": "Godzilla kontra Mechagodzilla III",
+        "ko-KR": "고지라 X 메카고지라",
+        "zh-HK": "哥斯拉再戰機械哥斯拉",
+        "pt-BR": "Godzilla vs Mechagodzilla",
+        "zh-TW": "哥吉拉×機械哥吉拉",
+        "th-TH": "ก็อดซิลล่า สงครามโค่นจอมอสูร"
+      },
+      "genre_ids": [
+        28,
+        878,
+        53
+      ],
+      "vote_average": 7.449,
+      "vote_count": 286,
+      "genres": [
+        "アクション",
+        "サイエンスフィクション",
+        "スリラー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "手塚昌明"
+      ]
+    }
+  ]
+}
