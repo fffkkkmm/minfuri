@@ -1,0 +1,536 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 1581,
+      "title": "ホリデイ",
+      "year": "2006",
+      "runtime": 136,
+      "poster": "/iJXZ7v4ndPh1JTmKBUwXESpRVmN.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Nancy Meyers"
+      ],
+      "original_title": "The Holiday",
+      "translations": {
+        "de-DE": "Liebe braucht keine Ferien",
+        "hu-HU": "Holiday",
+        "tr-TR": "Tatil",
+        "it-IT": "L'amore non va in vacanza",
+        "ru-RU": "Отпуск по обмену",
+        "pt-PT": "O Amor Não Tira Férias",
+        "es-ES": "The Holiday (Vacaciones)",
+        "pl-PL": "Holiday",
+        "zh-CN": "恋爱假期",
+        "cs-CZ": "Prázdniny",
+        "he-IL": "החופשה",
+        "ro-RO": "Vacanța",
+        "ko-KR": "로맨틱 홀리데이",
+        "pt-BR": "O Amor Não Tira Férias",
+        "uk-UA": "Відпочинок за обміном",
+        "bg-BG": "Ваканцията",
+        "es-MX": "El descanso",
+        "sk-SK": "Prázdniny",
+        "zh-TW": "戀愛沒有假期",
+        "ja-JP": "ホリデイ",
+        "sl-SI": "Počitnice",
+        "fr-CA": "Les Vacances",
+        "fa-IR": "تعطیلات",
+        "hr-HR": "Ljubav i praznici",
+        "zh-HK": "緣份精華遊",
+        "lv-LV": "Brīvdienas",
+        "ka-GE": "შვებულება",
+        "th-TH": "เดอะ ฮอลิเดย์ เซอร์ไพรส์รักวันพักร้อน",
+        "de-AT": "Liebe braucht keine Ferien",
+        "de-CH": "Liebe braucht keine Ferien",
+        "zh-SG": "恋爱假期",
+        "hi-IN": "द हॉलिडे",
+        "vi-VN": "Nơi Tình Yêu Bắt Đầu",
+        "ca-ES": "Vacances",
+        "lt-LT": "Atostogos",
+        "sr-RS": "Одмор"
+      },
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "vote_average": 7.1,
+      "vote_count": 5966,
+      "genres": [
+        "コメディ",
+        "ロマンス"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ナンシー・マイヤーズ"
+      ]
+    },
+    {
+      "id": 1679730,
+      "title": "THE RIBBON HERO リボンヒーロー",
+      "year": "2026",
+      "runtime": 112,
+      "poster": "/79APJkTug1OzTrTtTmSmy2TgSuU.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Yuki Igarashi"
+      ],
+      "original_title": "THE RIBBON HERO リボンヒーロー",
+      "translations": {
+        "en-US": "THE RIBBON HERO",
+        "pt-BR": "A Heroína da Fita",
+        "es-MX": "La heroína del moño",
+        "ko-KR": "리본 히어로",
+        "ro-RO": "Eroul cu panglică",
+        "fr-FR": "L'Héroïne au ruban",
+        "uk-UA": "Героїня зі стрічкою",
+        "nl-NL": "THE RIBBON HERO",
+        "it-IT": "THE RIBBON HERO",
+        "pl-PL": "THE RIBBON HERO",
+        "zh-CN": "缎带英雄",
+        "es-ES": "La heroína del lazo",
+        "el-GR": "Η Ηρωίδα με την Κορδέλα",
+        "ru-RU": "Герой ленты",
+        "pt-PT": "THE RIBBON HERO",
+        "zh-HK": "緞帶英雄",
+        "ar-SA": "البطلة ذات الربطة الحمراء",
+        "de-DE": "The Ribbon Hero",
+        "zh-SG": "缎带英雄",
+        "ar-AE": "البطلة ذات الربطة الحمراء",
+        "cs-CZ": "THE RIBBON HERO",
+        "da-DK": "The Ribbon Hero",
+        "fi-FI": "The Ribbon Hero",
+        "zh-TW": "緞帶英雄",
+        "hr-HR": "THE RIBBON HERO",
+        "fr-CA": "L'Héroïne au ruban",
+        "hi-IN": "द रिबन हीरो",
+        "hu-HU": "A masnis hős",
+        "he-IL": "הגיבורה עם הסרט",
+        "id-ID": "THE RIBBON HERO",
+        "no-NO": "The Ribbon Hero",
+        "ms-MY": "THE RIBBON HERO",
+        "sv-SE": "The Ribbon Hero",
+        "th-TH": "เดอะริบบิ้นฮีโร่",
+        "tl-PH": "THE RIBBON HERO",
+        "vi-VN": "Nữ hiệp ruy băng",
+        "tr-TR": "THE RIBBON HERO"
+      },
+      "genre_ids": [
+        16,
+        14,
+        18,
+        28
+      ],
+      "vote_average": 6.468,
+      "vote_count": 31,
+      "genres": [
+        "アニメーション",
+        "ファンタジー",
+        "ドラマ",
+        "アクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "五十嵐祐貴"
+      ]
+    },
+    {
+      "id": 122917,
+      "title": "ホビット 決戦のゆくえ",
+      "year": "2014",
+      "runtime": 144,
+      "poster": "/jXLYcqDJWqIMOsx30QfnSbxlJZb.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Peter Jackson"
+      ],
+      "original_title": "The Hobbit: The Battle of the Five Armies",
+      "translations": {
+        "zh-CN": "霍比特人3：五军之战",
+        "fr-FR": "Le Hobbit : La Bataille des cinq armées",
+        "es-ES": "El hobbit: La batalla de los cinco ejércitos",
+        "hu-HU": "A Hobbit: Az Öt sereg csatája",
+        "it-IT": "Lo Hobbit: La battaglia delle cinque armate",
+        "de-DE": "Der Hobbit - Die Schlacht der fünf Heere",
+        "pt-PT": "O Hobbit - A Batalha dos Cinco Exércitos",
+        "cs-CZ": "Hobit: Bitva pěti armád",
+        "ru-RU": "Хоббит: Битва пяти воинств",
+        "sk-SK": "Hobit: Bitka piatich armád",
+        "he-IL": "ההוביט: קרב חמשת הצבאות",
+        "pl-PL": "Hobbit: Bitwa Pięciu Armii",
+        "bg-BG": "Хобит: Битката на петте армии",
+        "fi-FI": "Hobitti – Viiden armeijan taistelu",
+        "el-GR": "Χόμπιτ: Η Μάχη των Πέντε Στρατών",
+        "tr-TR": "Hobbit: Beş Ordunun Savaşı",
+        "da-DK": "Hobbitten: Femhæreslaget",
+        "ar-SA": "الهوبيت : معركة الجيوش الخمسة",
+        "sv-SE": "Hobbit: Femhäraslaget",
+        "ko-KR": "호빗: 다섯 군대 전투",
+        "th-TH": "เดอะ ฮอบบิท: สงครามห้าทัพ",
+        "fa-IR": "هابیت: نبرد پنج سپاه",
+        "ro-RO": "Hobbitul: Bătălia celor cinci oștiri",
+        "uk-UA": "Хоббіт: Битва п'яти воїнств",
+        "no-NO": "Hobbiten: Femhærerslaget",
+        "lt-LT": "Hobitas: Penkių armijų mūšis",
+        "az-AZ": "Hobbit: Besh Ordunun Döyüshü",
+        "hr-HR": "Hobit: Bitka pet vojski",
+        "lv-LV": "Hobits: Piecu armiju kauja",
+        "sr-RS": "Хобит: Битка пет армија",
+        "sl-SI": "Hobit: Bitka petih vojska",
+        "ja-JP": "ホビット 決戦のゆくえ",
+        "bs-BS": "The Hobbit: The Battle of the Five Armies",
+        "pt-BR": "O Hobbit: A Batalha dos Cinco Exércitos",
+        "zh-TW": "哈比人：五軍之戰",
+        "es-MX": "El hobbit 3: La batalla de los cinco ejércitos",
+        "nb-NO": "Hobbiten: Femhærerslaget",
+        "fr-CA": "Le Hobbit : La bataille des cinq armées",
+        "eo-EO": "La Hobito: La Batalo de la Kvin Armeoj",
+        "zh-HK": "哈比人：五軍之戰",
+        "vi-VN": "Người Hobbit: Đại Chiến Năm Cánh Quân",
+        "ka-GE": "ჰობიტი: ხუთი არმიის ბრძოლა",
+        "ar-AE": "الهوبيت: معركة الجيوش الخمسة",
+        "nn-NN": "Hobbiten: Femhærerslaget",
+        "de-AT": "Der Hobbit: Die Schlacht der fünf Heere",
+        "de-CH": "Der Hobbit: Die Schlacht der fünf Heere",
+        "ca-ES": "El hòbbit: La batalla dels cinc exèrcits",
+        "et-EE": "Kääbik: Viie väe lahing",
+        "be-BY": "Хобіт: Бітва пяці войскаў",
+        "hi-IN": "दि हॉबिट: अंतिम अध्याय"
+      },
+      "genre_ids": [
+        28,
+        12,
+        14
+      ],
+      "vote_average": 7.342,
+      "vote_count": 16157,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "NZ",
+        "US"
+      ],
+      "directors": [
+        "ピーター・ジャクソン"
+      ]
+    },
+    {
+      "id": 1127166,
+      "title": "ティアメイカー",
+      "year": "2024",
+      "runtime": 106,
+      "poster": "/zKClzN4PIzrh3kStNIDgoD3KI8d.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Alessandro Genovesi"
+      ],
+      "original_title": "Fabbricante di lacrime",
+      "translations": {
+        "en-US": "The Tearsmith",
+        "uk-UA": "Сльозотворець",
+        "pt-BR": "O Fabricante de Lágrimas",
+        "ar-AE": "صانع الدموع",
+        "ar-SA": "صانع الدموع",
+        "zh-HK": "眼淚工匠",
+        "zh-SG": "眼泪工匠",
+        "zh-TW": "眼淚工匠",
+        "hr-HR": "Proizvođač suza",
+        "cs-CZ": "Slzotvůrce",
+        "da-DK": "Tåremageren",
+        "fi-FI": "Kyynelten valtias",
+        "fr-FR": "Fabricant de larmes",
+        "fr-CA": "Fabricant de larmes",
+        "de-DE": "Der Tränenmacher",
+        "el-GR": "Δημιουργός Δακρύων",
+        "he-IL": "יוצר הדמעות",
+        "hi-IN": "द टीयरस्मिथ",
+        "hu-HU": "A könnymester legendája",
+        "id-ID": "The Tearsmith",
+        "ja-JP": "ティアメイカー",
+        "ko-KR": "눈물을 만드는 사람",
+        "ms-MY": "The Tearsmith",
+        "no-NO": "Tåresmeden",
+        "pl-PL": "Rzeźbiarz Łez",
+        "pt-PT": "O Fabricante de Lágrimas",
+        "ro-RO": "Făuritorul de lacrimi",
+        "ru-RU": "Творец слез",
+        "es-ES": "Fabricante de lágrimas",
+        "es-MX": "Fabricante de lágrimas",
+        "sv-SE": "Olycksmakaren",
+        "tl-PH": "The Tearsmith",
+        "th-TH": "เจ้าแห่งน้ำตา",
+        "tr-TR": "Gözyaşı Ustası",
+        "vi-VN": "Người gieo nước mắt",
+        "zh-CN": "眼泪工匠",
+        "ca-ES": "Fabricant de llàgrimes",
+        "sl-SI": "Ustvarjalec solz",
+        "lt-LT": "Ašarų kalvis"
+      },
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "vote_average": 6.438,
+      "vote_count": 1009,
+      "genres": [
+        "ロマンス",
+        "ドラマ"
+      ],
+      "countries": [
+        "IT"
+      ],
+      "directors": [
+        "Alessandro Genovesi"
+      ]
+    },
+    {
+      "id": 940009,
+      "title": "レイ・ガン",
+      "year": "2026",
+      "runtime": 120,
+      "poster": "/15UtuuALdJ2Oo2Y7Ke2xwu78QJu.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Brad Bird"
+      ],
+      "original_title": "Ray Gunn",
+      "translations": {
+        "ko-KR": "레이 건",
+        "ru-RU": "Рэй Ганн",
+        "uk-UA": "Рей Ґанн",
+        "bg-BG": "Рей Гън",
+        "zh-CN": "雷·古恩：黑暗星城",
+        "ur-PK": "رے گن",
+        "ar-SA": "راي غان",
+        "ar-AE": "راي غان",
+        "fa-IR": "ری گان",
+        "he-IL": "ריי גאן",
+        "ja-JP": "レイ・ガン",
+        "zh-HK": "雷岡恩：黑暗星城",
+        "th-TH": "เรย์ กันน์",
+        "zh-TW": "雷岡恩：黑暗星城",
+        "sr-RS": "Реј Ган",
+        "hi-IN": "रे गन",
+        "zh-SG": "雷·古恩：黑暗星城"
+      },
+      "genre_ids": [
+        16,
+        878,
+        80,
+        9648
+      ],
+      "vote_average": 7.858,
+      "vote_count": 314,
+      "genres": [
+        "アニメーション",
+        "サイエンスフィクション",
+        "犯罪",
+        "謎"
+      ],
+      "countries": [
+        "US",
+        "ES"
+      ],
+      "directors": [
+        "ブラッド・バード"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "フォレスト・ガンプ／一期一会",
+      "year": "1994",
+      "runtime": 142,
+      "poster": "/98LQsdCFEP9ubfhDI8YOB72AkOm.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Robert Zemeckis"
+      ],
+      "original_title": "Forrest Gump",
+      "translations": {
+        "ru-RU": "Форрест Гамп",
+        "pt-PT": "Forrest Gump",
+        "zh-CN": "阿甘正传",
+        "he-IL": "פורסט גאמפ",
+        "el-GR": "Φόρεστ Γκαμπ",
+        "bg-BG": "Форест Гъмп",
+        "th-TH": "ฟอร์เรสท์ กัมพ์ อัจฉริยะปัญญานิ่ม",
+        "uk-UA": "Форрест Ґамп",
+        "ko-KR": "포레스트 검프",
+        "ja-JP": "フォレスト・ガンプ／一期一会",
+        "fa-IR": "فارست گامپ",
+        "pt-BR": "Forrest Gump: O Contador de Histórias",
+        "zh-TW": "阿甘正傳",
+        "sr-RS": "Форест Гамп",
+        "lv-LV": "Forests Gamps",
+        "lt-LT": "Forestas Gampas",
+        "zh-HK": "阿甘正傳",
+        "uz-UZ": "Forrest Gamp",
+        "ka-GE": "ფორესტ გამპი",
+        "be-BY": "Форэст Гамп",
+        "ar-SA": "فورست غامب",
+        "ar-AE": "فورست غامب",
+        "zh-SG": "阿甘正传",
+        "mk-MK": "Форест Гамп"
+      },
+      "genre_ids": [
+        35,
+        18,
+        10749
+      ],
+      "vote_average": 8.461,
+      "vote_count": 31226,
+      "genres": [
+        "コメディ",
+        "ドラマ",
+        "ロマンス"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ロバート・ゼメキス"
+      ]
+    },
+    {
+      "id": 744276,
+      "title": "アフター －幸せの行方－",
+      "year": "2022",
+      "runtime": 95,
+      "poster": "/moogpu8rNkEjTgFyLXwhPghft5w.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Castille Landon"
+      ],
+      "original_title": "After Ever Happy",
+      "translations": {
+        "it-IT": "After 4",
+        "hu-HU": "Miután boldogok leszünk",
+        "ko-KR": "애프터: 에버 해피",
+        "es-ES": "After: Amor infinito",
+        "uk-UA": "Після. Довго і щасливо",
+        "fr-FR": "After - Chapitre 4",
+        "fr-CA": "After : L’éternité",
+        "cs-CZ": "After: Pouto",
+        "de-DE": "After Forever",
+        "ru-RU": "После. Долго и счастливо",
+        "tr-TR": "After: Mutluluk",
+        "pt-BR": "After: Depois da Promessa",
+        "vi-VN": "Hạnh Phúc Mãi Về Sau",
+        "he-IL": "אחרי ש... הגענו לסוף הטוב",
+        "hr-HR": "Poslije svega: Zauvijek sretni",
+        "ro-RO": "După ce am găsit fericirea",
+        "zh-CN": "之后4",
+        "ar-SA": "بعد السعادة",
+        "sk-SK": "After: Puto",
+        "zh-TW": "禁忌世代：獨愛",
+        "pl-PL": "After 4. Bez siebie nie przetrwamy",
+        "th-TH": "อาฟเตอร์ เอฟเวอร์ แฮปปี้",
+        "es-MX": "After: Amor Infinito",
+        "lt-LT": "After. Kai tapome laimingi",
+        "sr-RS": "After: После срећног краја",
+        "ja-JP": "アフター －幸せの行方－",
+        "el-GR": "After 4: Για Πάντα Μαζί",
+        "ca-ES": "After. Amor infinit",
+        "bg-BG": "След щастливия край",
+        "lv-LV": "Laimīgi mūžu mūžos",
+        "pt-PT": "After - Depois da Promessa",
+        "sl-SI": "Prvič resnično srečna",
+        "zh-HK": "禁忌世代：獨愛",
+        "eu-ES": "After: Ever Happy",
+        "ka-GE": "უსაზღვრო სიყვარულის შემდეგ",
+        "az-AZ": "Sonra. Sonsuza Qədər Xoşbətlik"
+      },
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "vote_average": 6.767,
+      "vote_count": 1415,
+      "genres": [
+        "ロマンス",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Castille Landon"
+      ]
+    },
+    {
+      "id": 433808,
+      "title": "ザ・リチュアル いけにえの儀式",
+      "year": "2017",
+      "runtime": 95,
+      "poster": "/kJoFXZPTDwCy5ekrNV1JygBXvnD.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "David Bruckner"
+      ],
+      "original_title": "The Ritual",
+      "translations": {
+        "fr-FR": "Le Rituel",
+        "es-ES": "El ritual",
+        "ru-RU": "Ритуал",
+        "zh-CN": "黑森灵",
+        "el-GR": "Η Ιεροτελεστία",
+        "fr-CA": "Le rituel",
+        "pl-PL": "Rytuał",
+        "it-IT": "Il rituale",
+        "th-TH": "สัมผัสอาฆาต วิญญาณสยอง",
+        "es-MX": "El ritual",
+        "tr-TR": "Ritüel",
+        "cs-CZ": "Lesní rituál",
+        "ko-KR": "리추얼: 숲속에 있다",
+        "pt-BR": "O Ritual",
+        "hu-HU": "A rítus",
+        "bg-BG": "Ритуалът",
+        "uk-UA": "Ритуал",
+        "he-IL": "הריטואל",
+        "pt-PT": "O Ritual",
+        "zh-HK": "林祭",
+        "lt-LT": "Ritualas",
+        "vi-VN": "Nghi Lễ Tế Thần",
+        "ja-JP": "ザ・リチュアル いけにえの儀式",
+        "zh-TW": "黑森靈",
+        "sl-SI": "Obred",
+        "hr-HR": "Ritual",
+        "ro-RO": "Ritualul",
+        "uz-UZ": "Marosim"
+      },
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "vote_average": 6.316,
+      "vote_count": 3718,
+      "genres": [
+        "ホラー",
+        "謎"
+      ],
+      "countries": [
+        "CA",
+        "GB",
+        "US"
+      ],
+      "directors": [
+        "David Bruckner"
+      ]
+    }
+  ]
+}
