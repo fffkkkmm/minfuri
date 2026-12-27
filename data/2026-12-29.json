@@ -1,0 +1,446 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 104524,
+      "title": "ヘルタースケルター",
+      "year": "2012",
+      "runtime": 127,
+      "poster": "/rctha2z3lZ5YTCo4IE3cUJT4q2D.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Mika Ninagawa"
+      ],
+      "original_title": "ヘルタースケルター",
+      "translations": {
+        "en-US": "Helter Skelter",
+        "zh-CN": "狼狈",
+        "fr-FR": "Helter Skelter",
+        "ja-JP": "ヘルタースケルター",
+        "ru-RU": "Хелтер-скелтер",
+        "ko-KR": "헬터 스켈터",
+        "es-ES": "Helter Skelter",
+        "zh-TW": "惡女羅曼死",
+        "bg-BG": "Бъркотия",
+        "pt-PT": "Helter Skelter",
+        "zh-HK": "整容天后",
+        "cs-CZ": "Helter Skelter",
+        "th-TH": "ซุปตาร์ พาสยอง",
+        "es-MX": "Helter Skelter",
+        "vi-VN": "Nhan Sắc Tàn Phai"
+      },
+      "genre_ids": [
+        18,
+        27
+      ],
+      "vote_average": 6.766,
+      "vote_count": 192,
+      "genres": [
+        "ドラマ",
+        "ホラー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "蜷川実花"
+      ]
+    },
+    {
+      "id": 26275,
+      "title": "下妻物語",
+      "year": "2004",
+      "runtime": 102,
+      "poster": "/7Ltjksp85LxXa3tuhn7UCBV4c8q.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Tetsuya Nakashima"
+      ],
+      "original_title": "下妻物語",
+      "translations": {
+        "en-US": "Kamikaze Girls",
+        "es-ES": "Kamikaze girls",
+        "fr-FR": "Kamikaze girls",
+        "de-DE": "Kamikaze Girls",
+        "zh-CN": "下妻物语",
+        "nl-NL": "Shimotsuma Monogatari",
+        "ja-JP": "下妻物語",
+        "it-IT": "Kamikaze Girls",
+        "ko-KR": "불량공주 모모코",
+        "ca-ES": "Kamikaze girls",
+        "cs-CZ": "Bylo nebylo v Šimocumě",
+        "ru-RU": "Девочки-камикадзе",
+        "tr-TR": "Kamikaze Kızlar",
+        "zh-TW": "下妻物語",
+        "zh-HK": "下妻物語",
+        "th-TH": "สาวเฮี้ยวเฟี้ยวแสบ"
+      },
+      "genre_ids": [
+        35
+      ],
+      "vote_average": 7.2,
+      "vote_count": 270,
+      "genres": [
+        "コメディ"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "中島哲也"
+      ]
+    },
+    {
+      "id": 28874,
+      "title": "サマーウォーズ",
+      "year": "2009",
+      "runtime": 115,
+      "poster": "/gmwGwtmZoVqzAnqbHP8MAJhYmMe.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Mamoru Hosoda"
+      ],
+      "original_title": "サマーウォーズ",
+      "translations": {
+        "en-US": "Summer Wars",
+        "de-DE": "Summer Wars",
+        "es-ES": "Summer Wars",
+        "fr-FR": "Summer Wars",
+        "zh-CN": "夏日大作战",
+        "fi-FI": "Summer Wars",
+        "it-IT": "Summer Wars",
+        "pt-PT": "Guerras de Verão",
+        "ru-RU": "Летние войны",
+        "ko-KR": "썸머 워즈",
+        "he-IL": "מלחמות קיץ",
+        "pl-PL": "Summer Wars",
+        "hu-HU": "Nyári háborúk",
+        "th-TH": "ซัมเมอร์ วอร์ส",
+        "da-DK": "Summer Wars",
+        "pt-BR": "Guerras de Verão",
+        "tr-TR": "Yaz Savaşları",
+        "es-MX": "Guerra cibernética",
+        "uk-UA": "Літні війни",
+        "zh-TW": "夏日大作戰",
+        "sr-RS": "Летњи ратови",
+        "el-GR": "Summer Wars",
+        "nl-NL": "Samâ Uôzu",
+        "fa-IR": "تابستان شلوغ",
+        "zh-HK": "夏日大作戰",
+        "vi-VN": "Cuộc Chiến Mùa Hè",
+        "cs-CZ": "Letní válka",
+        "sv-SE": "Summer Wars"
+      },
+      "genre_ids": [
+        16,
+        878
+      ],
+      "vote_average": 7.464,
+      "vote_count": 1114,
+      "genres": [
+        "アニメーション",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "細田守"
+      ]
+    },
+    {
+      "id": 1338799,
+      "title": "劇場版総集編 呪術廻戦 懐玉・玉折",
+      "year": "2025",
+      "runtime": 110,
+      "poster": "/gO0B3CwQ0gmLSFk9YwkNMvvvp0a.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Shota Goshozono"
+      ],
+      "original_title": "劇場版総集編 呪術廻戦 懐玉・玉折",
+      "translations": {
+        "en-US": "JUJUTSU KAISEN: Hidden Inventory / Premature Death - The Movie",
+        "pt-BR": "JUJUTSU KAISEN: Hidden Inventory / Premature Death - The Movie",
+        "vi-VN": "Chú Thuật Hồi Chiến: Hoài Ngọc / Ngọc Chiết - The Movie",
+        "de-DE": "Jujutsu Kaisen: Hidden Inventory / Premature Death - The Movie",
+        "zh-CN": "咒术回战 怀玉·玉折 总集篇",
+        "zh-HK": "劇場版 咒術迴戰 懷玉．玉折",
+        "zh-TW": "劇場版 咒術迴戰 懷玉‧玉折",
+        "es-ES": "JUJUTSU KAISEN: Hidden Inventory / Premature Death - The Movie",
+        "ru-RU": "Магическая битва: Пагубный талант / Таланты умирают молодыми",
+        "fr-FR": "JUJUTSU KAISEN : Trésor caché / Mort prématurée – Le Film",
+        "es-MX": "JUJUTSU KAISEN: El tesoro escondido / El tesoro perdido - La película",
+        "th-TH": "มหาเวทย์ผนึกมาร เดอะมูฟวี: พรสวรรค์เร้น • อกาลมรณะ",
+        "it-IT": "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
+        "ko-KR": "극장판 주술회전: 회옥·옥절",
+        "fa-IR": "جوجوتسو کایسن: گذشته پنهان / مرگ نابهنگام",
+        "he-IL": "ג'וג'וטסו קאיזן הסרט: מלאי סודי / מוות בטרם עת",
+        "pt-PT": "Gekijouban Soushuuhen Jujutsu Kaisen - Kaigyoku-Gyokusetsu",
+        "el-GR": "Jujutsu Kaisen: Hidden Inventory/Premature Death - The Movie"
+      },
+      "genre_ids": [
+        16,
+        28,
+        14
+      ],
+      "vote_average": 8.693,
+      "vote_count": 148,
+      "genres": [
+        "アニメーション",
+        "アクション",
+        "ファンタジー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "御所園翔太"
+      ]
+    },
+    {
+      "id": 1559980,
+      "title": "The Gospel of Christmas",
+      "year": "2026",
+      "runtime": 103,
+      "poster": "/ihbN6lNDXKe6w9xE6IBFMVF2Rkr.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Tyler Perry"
+      ],
+      "original_title": "The Gospel of Christmas",
+      "translations": {
+        "es-ES": "Góspel de Navidad",
+        "pt-BR": "Gospel de Natal",
+        "it-IT": "The Gospel of Christmas",
+        "ro-RO": "Gospel de Crăciun",
+        "fr-FR": "Le Gospel de Noël",
+        "th-TH": "ศรัทธาแห่งคริสต์มาส",
+        "zh-CN": "圣诞福音颂",
+        "tr-TR": "İnancın Ezgisi",
+        "ko-KR": "크리스마스 가스펠",
+        "zh-HK": "聖誕福音頌",
+        "pt-PT": "A Melodia da Fé",
+        "ru-RU": "Евангелие от Рождества Христова",
+        "cs-CZ": "Vánoční gospel",
+        "pl-PL": "Święta w duchu gospel",
+        "bg-BG": "Евангелието на Коледа",
+        "he-IL": "הגוספל של חג המולד",
+        "hu-HU": "Karácsonyi gospel",
+        "uk-UA": "Різдвяний госпел",
+        "es-MX": "Góspel de Navidad"
+      },
+      "genre_ids": [
+        10402,
+        10751,
+        18
+      ],
+      "vote_average": 7.392,
+      "vote_count": 37,
+      "genres": [
+        "音楽",
+        "ファミリー",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "タイラー・ペリー"
+      ]
+    },
+    {
+      "id": 437068,
+      "title": "タクシー運転手 約束は海を越えて",
+      "year": "2017",
+      "runtime": 138,
+      "poster": "/7GXwJOi27Lr31HRDlCjNUwqBG4h.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Jang Hoon"
+      ],
+      "original_title": "택시운전사",
+      "translations": {
+        "en-US": "A Taxi Driver",
+        "ko-KR": "택시운전사",
+        "fr-FR": "A Taxi Driver",
+        "zh-CN": "出租车司机",
+        "es-ES": "A Taxi Driver: Los héroes de Gwangju",
+        "cs-CZ": "Taxikář ze Soulu",
+        "it-IT": "A Taxi Driver",
+        "pt-BR": "O Motorista de Táxi",
+        "ru-RU": "Таксист",
+        "hu-HU": "Taxisofőr",
+        "tr-TR": "Woonjunsa Taksi",
+        "bg-BG": "Шофьор на такси",
+        "de-DE": "A Taxi Driver",
+        "zh-TW": "我只是個計程車司機",
+        "el-GR": "A taxi driver",
+        "zh-HK": "逆權司機",
+        "pl-PL": "Taksówkarz",
+        "pt-PT": "O Motorista De Táxi",
+        "nl-NL": "A Taxi Driver",
+        "vi-VN": "Tài Xế Taxi",
+        "ja-JP": "タクシー運転手 約束は海を越えて",
+        "hr-HR": "Taksist",
+        "ka-GE": "ტაქსის მძღოლი",
+        "ro-RO": "Şoferul de taxi",
+        "es-MX": "Un Taxista",
+        "id-ID": "A Taxi Driver",
+        "uk-UA": "Таксист",
+        "th-TH": "A Taxi Driver",
+        "lt-LT": "Taksi vairuotojas",
+        "et-EE": "Taksojuht",
+        "ar-SA": "سائق تاكسي"
+      },
+      "genre_ids": [
+        28,
+        18,
+        36
+      ],
+      "vote_average": 8.025,
+      "vote_count": 1274,
+      "genres": [
+        "アクション",
+        "ドラマ",
+        "履歴"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "directors": [
+        "장훈"
+      ]
+    },
+    {
+      "id": 11287,
+      "title": "プリティ・リーグ",
+      "year": "1992",
+      "runtime": 128,
+      "poster": "/qSitDbasUHrE6DkWjtf2z2LXn5y.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Penny Marshall"
+      ],
+      "original_title": "A League of Their Own",
+      "translations": {
+        "de-DE": "Eine Klasse für sich",
+        "it-IT": "Ragazze vincenti",
+        "fr-FR": "Une équipe hors du commun",
+        "hu-HU": "Micsoda csapat",
+        "pt-PT": "Liga de Mulheres",
+        "es-ES": "Ellas dan el golpe",
+        "ru-RU": "Их собственная лига",
+        "sv-SE": "Tjejligan",
+        "da-DK": "I en klasse for sig selv",
+        "zh-CN": "红粉联盟",
+        "ja-JP": "プリティ・リーグ",
+        "cs-CZ": "Velké vítězství",
+        "he-IL": "ליגה משלהן",
+        "tr-TR": "Kızlar Sahada",
+        "pt-BR": "Uma Equipe Muito Especial",
+        "fr-CA": "Une ligue en jupons",
+        "pl-PL": "Ich własna liga",
+        "fi-FI": "Omaa luokkaansa",
+        "bg-BG": "Тяхната собствена лига",
+        "ko-KR": "그들만의 리그",
+        "sk-SK": "Veľké víťazstvo",
+        "lt-LT": "Moterų lyga",
+        "es-MX": "Un equipo muy especial",
+        "el-GR": "Το Δικό τους Παιχνίδι",
+        "vi-VN": "Giải Bóng Chày Nữ",
+        "zh-HK": "驕陽歲月",
+        "ro-RO": "Liga feminină de baseball",
+        "zh-TW": "紅粉聯盟",
+        "ka-GE": "მათი საკუთარი ლიგა",
+        "uk-UA": "Їх власна ліга",
+        "ca-ES": "Elles donen el cop",
+        "th-TH": "ผู้หญิงไม่ได้มีไว้รักอย่างเดียว",
+        "no-NO": "En klasse for seg",
+        "sr-RS": "Њихова лига",
+        "lv-LV": "Viņu pašu līga"
+      },
+      "genre_ids": [
+        35,
+        18
+      ],
+      "vote_average": 7.198,
+      "vote_count": 1652,
+      "genres": [
+        "コメディ",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ペニー・マーシャル"
+      ]
+    },
+    {
+      "id": 9312,
+      "title": "モータル・コンバット",
+      "year": "1995",
+      "runtime": 101,
+      "poster": "/21iun2F7Xd2dit50d0GUiQXhUDd.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Paul W. S. Anderson"
+      ],
+      "original_title": "Mortal Kombat",
+      "translations": {
+        "fr-FR": "Mortal Kombat",
+        "es-ES": "Mortal Kombat",
+        "ru-RU": "Смертельная битва",
+        "pt-PT": "Combate Mortal",
+        "no-NO": "Mortal Kombat",
+        "zh-CN": "魔宫帝国",
+        "tr-TR": "Ölümcül Dövüş",
+        "el-GR": "Θανάσιμη μάχη",
+        "he-IL": "מורטל קומבט",
+        "pt-BR": "Mortal Kombat",
+        "pl-PL": "Mortal Kombat",
+        "fr-CA": "Kombat mortel",
+        "bg-BG": "Смъртоносна битка",
+        "ko-KR": "모탈 컴뱃",
+        "es-MX": "Mortal Kombat",
+        "sk-SK": "Mortal Kombat",
+        "ja-JP": "モータル・コンバット",
+        "vi-VN": "Rồng Đen",
+        "uk-UA": "Смертельна битва",
+        "lt-LT": "Žūtbūtinis mūšis",
+        "th-TH": "มอร์ทัล คอมแบท : นักสู้เหนือมนุษย์",
+        "zh-TW": "魔宮帝國",
+        "hr-HR": "Smrtonosna bitka",
+        "ka-GE": "სასიკვდილო ბრძოლა",
+        "ca-ES": "Mortal Kombat",
+        "zh-HK": "魔宮帝國",
+        "sr-RS": "Мортал Комбат"
+      },
+      "genre_ids": [
+        28,
+        14
+      ],
+      "vote_average": 5.909,
+      "vote_count": 2745,
+      "genres": [
+        "アクション",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ポール・W・S・アンダーソン"
+      ]
+    }
+  ]
+}
