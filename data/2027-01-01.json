@@ -1,0 +1,469 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 212162,
+      "title": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語",
+      "year": "2013",
+      "runtime": 116,
+      "poster": "/sLoAws32ETKAownjg87LaEOvxmk.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Yukihiro Miyamoto"
+      ],
+      "original_title": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語",
+      "translations": {
+        "en-US": "Puella Magi Madoka Magica the Movie -Rebellion-",
+        "it-IT": "Puella Magi Madoka Magica: Parte 3 - La storia della ribellione",
+        "de-DE": "Mahou Shoujo Madoka Magica the Movie (Part 3): The Story of the Rebellion",
+        "fr-FR": "Puella Magi Madoka Magica - Film 3 : Rebellion",
+        "zh-CN": "剧场版魔法少女小圆 新篇：叛逆的物语",
+        "ko-KR": "마법소녀 마도카☆마기카 [신편] 반역의 이야기",
+        "ru-RU": "Девочка-волшебница Мадока: История восстания",
+        "pt-BR": "Puella Magi Madoka Magica the Movie Part III: Rebellion",
+        "es-ES": "Mahou Shoujo Madoka Magica Movie 3: Hangyaku no Monogatari",
+        "pt-PT": "Gekijouban Mahou Shoujo Madoka Magica Movie 3 - Hangyaku no Monogatari",
+        "he-IL": "הנערה הקסומה מאדוקה☆מאגיקה, הסרט: חלק 3, סיפור המרד",
+        "es-MX": "Mahou Shoujo Madoka★Magica la Película (Parte 3) - Rebelión",
+        "zh-TW": "魔法少女小圓 新編 叛逆的物語",
+        "pl-PL": "Mahou Shoujo Madoka★Magica Movie 3: Hangyaku no Monogatari",
+        "uk-UA": "Дівчинка-чарівниця Мадока Магіка: Історія повстання",
+        "zh-HK": "劇場版 魔法少女小圓［新篇］叛逆的物語",
+        "ro-RO": "Puella Magi Madoka Filmul Partea a III-a: Rebeliunea",
+        "vi-VN": "Puella Magi Madoka Magica the Movie -Rebellion-",
+        "el-GR": "Puella Magi Madoka Magica the Movie -Rebellion-"
+      },
+      "genre_ids": [
+        9648,
+        16,
+        14
+      ],
+      "vote_average": 7.8,
+      "vote_count": 232,
+      "genres": [
+        "謎",
+        "アニメーション",
+        "ファンタジー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "宮本幸裕"
+      ]
+    },
+    {
+      "id": 949423,
+      "title": "Pearl パール",
+      "year": "2022",
+      "runtime": 103,
+      "poster": "/h7xwpgVCxdImnUYmYMQPK6fbl6H.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Ti West"
+      ],
+      "original_title": "Pearl",
+      "translations": {
+        "ko-KR": "펄",
+        "pt-BR": "Pearl: Uma História de Origem 'X'",
+        "zh-CN": "珀尔",
+        "ru-RU": "Пэрл",
+        "ar-SA": "بيرل",
+        "fa-IR": "پرل",
+        "uk-UA": "Перл",
+        "el-GR": "Περλ",
+        "cs-CZ": "Perla",
+        "vi-VN": "Cô Gái Hoang Dại",
+        "he-IL": "פרל",
+        "sl-SI": "Pearl",
+        "lt-LT": "Perlė",
+        "ja-JP": "Pearl パール",
+        "zh-TW": "血色珍珠",
+        "zh-HK": "蓓露",
+        "ka-GE": "პერლი",
+        "th-TH": "เพิร์ล",
+        "pt-PT": "Pearl",
+        "ar-AE": "بيرل",
+        "zh-SG": "珀尔",
+        "bg-BG": "Пърл",
+        "lv-LV": "Pērle",
+        "az-AZ": "Perl"
+      },
+      "genre_ids": [
+        27
+      ],
+      "vote_average": 7.22,
+      "vote_count": 2927,
+      "genres": [
+        "ホラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "タイ・ウェスト"
+      ]
+    },
+    {
+      "id": 1734,
+      "title": "ハムナプトラ2 黄金のピラミッド",
+      "year": "2001",
+      "runtime": 130,
+      "poster": "/4puXatH387mwfJJK2z1UpzTayy4.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Stephen Sommers"
+      ],
+      "original_title": "The Mummy Returns",
+      "translations": {
+        "de-DE": "Die Mumie kehrt zurück",
+        "fr-FR": "Le Retour de la momie",
+        "it-IT": "La mummia - Il ritorno",
+        "sk-SK": "Múmia sa vracia",
+        "ru-RU": "Мумия возвращается",
+        "tr-TR": "Mumya Dönüyor",
+        "fi-FI": "Muumion paluu",
+        "pt-PT": "O Regresso da Múmia",
+        "zh-CN": "木乃伊2：木乃伊归来",
+        "es-ES": "El regreso de la momia",
+        "da-DK": "Mumien vender tilbage",
+        "hu-HU": "A Múmia visszatér",
+        "pl-PL": "Mumia powraca",
+        "bg-BG": "Мумията се завръща",
+        "sv-SE": "Mumien - återkomsten",
+        "no-NO": "Mumien vender tilbake",
+        "cs-CZ": "Mumie se vrací",
+        "ja-JP": "ハムナプトラ2 黄金のピラミッド",
+        "el-GR": "Η Μούμια Επιστρέφει",
+        "he-IL": "המומיה 2",
+        "fa-IR": "بازگشت مومیایی",
+        "ro-RO": "Mumia revine",
+        "ko-KR": "미이라 2",
+        "pt-BR": "O Retorno da Múmia",
+        "uk-UA": "Мумія повертається",
+        "fr-CA": "Le retour de la momie",
+        "nb-NO": "Mumien vender tilbake",
+        "sr-RS": "Повратак мумије",
+        "zh-TW": "神鬼傳奇2",
+        "es-MX": "La momia regresa",
+        "lt-LT": "Mumijos sugrįžimas",
+        "th-TH": "เดอะมัมมี่ รีเทิร์น : ฟื้นชีพกองทัพมัมมี่ล้างโลก",
+        "zh-HK": "盜墓迷城 2",
+        "sl-SI": "Mumija se vrača",
+        "vi-VN": "Xác Ướp 2: Trở Lại",
+        "hr-HR": "Povratak mumije",
+        "ca-ES": "El retorn de la mòmia",
+        "hi-IN": "द ममी रिटर्न्स",
+        "ka-GE": "მუმია ბრუნდება",
+        "de-AT": "Die Mumie kehrt zurück",
+        "lv-LV": "Mūmija atgriežas",
+        "et-EE": "Muumia tagasitulek"
+      },
+      "genre_ids": [
+        12,
+        28,
+        14
+      ],
+      "vote_average": 6.4,
+      "vote_count": 8127,
+      "genres": [
+        "アドベンチャー",
+        "アクション",
+        "ファンタジー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "スティーヴン・ソマーズ"
+      ]
+    },
+    {
+      "id": 780609,
+      "title": "MEN 同じ顔の男たち",
+      "year": "2022",
+      "runtime": 100,
+      "poster": "/sCZmtBVd9yUVwaWXPHGfp6Mrm65.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Alex Garland"
+      ],
+      "original_title": "Men",
+      "translations": {
+        "ru-RU": "Род мужской",
+        "ko-KR": "멘",
+        "tr-TR": "Adamlar",
+        "fr-CA": "Eux",
+        "pt-BR": "Men: Faces do Medo",
+        "zh-TW": "們",
+        "uk-UA": "Чоловіки",
+        "zh-CN": "男人",
+        "he-IL": "רדופה",
+        "es-MX": "Men: Terror en las sombras",
+        "hr-HR": "Muškarci",
+        "ar-SA": "رجُل",
+        "lv-LV": "Vīri",
+        "sl-SI": "Moški",
+        "hu-HU": "Ők",
+        "lt-LT": "Vyrai",
+        "ja-JP": "MEN 同じ顔の男たち",
+        "vi-VN": "Đàn Ông",
+        "bg-BG": "Мъже",
+        "sr-RS": "Они",
+        "et-EE": "Mehed",
+        "zh-HK": "們"
+      },
+      "genre_ids": [
+        27,
+        53,
+        14
+      ],
+      "vote_average": 6.1,
+      "vote_count": 1475,
+      "genres": [
+        "ホラー",
+        "スリラー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "directors": [
+        "アレックス・ガーランド"
+      ]
+    },
+    {
+      "id": 24128,
+      "title": "ストップ・メイキング・センス",
+      "year": "1984",
+      "runtime": 88,
+      "poster": "/vnQUglflaMu3WqUjOgi62hzXWdj.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Jonathan Demme"
+      ],
+      "original_title": "Stop Making Sense",
+      "translations": {
+        "it-IT": "Talking Heads - Stop Making Sense",
+        "ja-JP": "ストップ・メイキング・センス",
+        "bg-BG": "Стига създава смисъл",
+        "zh-CN": "别假正经",
+        "fr-FR": "Stop Making Sense",
+        "zh-TW": "別假正經",
+        "ko-KR": "스탑 메이킹 센스",
+        "he-IL": "סטופ מייקינג סנס",
+        "ru-RU": "Не ищи смысла",
+        "zh-HK": "造反有理"
+      },
+      "genre_ids": [
+        99,
+        10402
+      ],
+      "vote_average": 8.4,
+      "vote_count": 429,
+      "genres": [
+        "ドキュメンタリー",
+        "音楽"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ジョナサン・デミ"
+      ]
+    },
+    {
+      "id": 1359607,
+      "title": "小林さんちのメイドラゴン さみしがりやの竜",
+      "year": "2025",
+      "runtime": 105,
+      "poster": "/udnoedTfNkI01LEZYmU50HJKy2R.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Tatsuya Ishihara"
+      ],
+      "original_title": "小林さんちのメイドラゴン さみしがりやの竜",
+      "translations": {
+        "en-US": "Miss Kobayashi's Dragon Maid: A lonely dragon wants to be loved",
+        "pt-BR": "Uma Dragão Carente",
+        "de-DE": "Miss Kobayashi's Dragon Maid: Ein einsamer Drache sehnt sich nach Liebe",
+        "zh-CN": "小林家的龙女仆：怕寂寞的龙",
+        "zh-HK": "電影版小林家的龍女僕：害怕寂寞的龍",
+        "ko-KR": "영화 코바야시네 메이드래곤 외로움쟁이 용",
+        "es-MX": "Miss Kobayashi's Dragon Maid: Un dragón solitario desea que lo quieran",
+        "ru-RU": "Дракон-горничная госпожи Кобаяши: Одинокий дракон",
+        "zh-TW": "小林家的龍女僕 害怕寂寞的龍",
+        "fr-FR": "Miss Kobayashi's Dragon Maid : Une dragonne en manque d’amour",
+        "es-ES": "Kobayashi-san Chi no Maid Dragon: Samishigariya no Ryuu",
+        "vi-VN": "Hầu Gái Rồng Nhà Kobayashi: Rồng Cô Đơn Muốn Được Yêu Thương",
+        "th-TH": "น้องเมดมังกรของคุณโคบายาชิ: มังกรขี้เหงาอยากมีรัก",
+        "ar-SA": "الآنسة كوباياشي وخادمتها التنين: التنينة الوحيدة"
+      },
+      "genre_ids": [
+        16,
+        35,
+        14
+      ],
+      "vote_average": 8.802,
+      "vote_count": 86,
+      "genres": [
+        "アニメーション",
+        "コメディ",
+        "ファンタジー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "石原立也"
+      ]
+    },
+    {
+      "id": 1679,
+      "title": "ゴジラの逆襲",
+      "year": "1955",
+      "runtime": 82,
+      "poster": "/aVYnpE57YlPkv1VBT6DF3oOY82U.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Motoyoshi Oda"
+      ],
+      "original_title": "ゴジラの逆襲",
+      "translations": {
+        "en-US": "Godzilla Raids Again",
+        "de-DE": "Godzilla kehrt zurück",
+        "fr-FR": "Le retour de Godzilla",
+        "it-IT": "Godzilla - Il Re Dei Mostri",
+        "el-GR": "Ο Γκοτζίλα Ξαναχτυπά",
+        "es-ES": "Godzilla II. Godzilla contraataca",
+        "ja-JP": "ゴジラの逆襲",
+        "pt-BR": "Godzilla Contra-Ataca",
+        "ru-RU": "Годзилла снова нападает",
+        "tr-TR": "Gojira Canavarı",
+        "uk-UA": "Ґодзілла знову нападає",
+        "es-MX": "Godzilla 2",
+        "zh-CN": "哥斯拉的反击",
+        "ko-KR": "고지라의 역습",
+        "pl-PL": "Godzilla kontratakuje",
+        "cs-CZ": "Godzilla znovu útočí",
+        "zh-HK": "哥斯拉之反擊",
+        "th-TH": "ก็อดซิลล่า อสูรร้ายคืนชีพ",
+        "ca-ES": "Godzilla contraataca"
+      },
+      "genre_ids": [
+        878,
+        27,
+        28
+      ],
+      "vote_average": 6.019,
+      "vote_count": 361,
+      "genres": [
+        "サイエンスフィクション",
+        "ホラー",
+        "アクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "小田基義"
+      ]
+    },
+    {
+      "id": 10192,
+      "title": "シュレック フォーエバー",
+      "year": "2010",
+      "runtime": 93,
+      "poster": "/vjnAUnaSqrSLeq1OyfA2aIKis3C.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Mike Mitchell"
+      ],
+      "original_title": "Shrek Forever After",
+      "translations": {
+        "fr-FR": "Shrek 4 : Il était une fin",
+        "ru-RU": "Шрэк навсегда",
+        "de-DE": "Für immer Shrek",
+        "it-IT": "Shrek e vissero felici e contenti",
+        "el-GR": "Σρεκ κι Εμείς Καλύτερα",
+        "nl-NL": "Shrek voor Eeuwig en Altijd",
+        "nb-NO": "Shrek - Lykkelig alle sine dager",
+        "sv-SE": "Shrek - nu och för alltid",
+        "zh-CN": "怪物史瑞克4",
+        "es-ES": "Shrek, felices para siempre",
+        "tr-TR": "Şrek: Sonsuza Dek Mutlu",
+        "cs-CZ": "Shrek: Zvonec a konec",
+        "pt-PT": "Shrek Para Sempre",
+        "hu-HU": "Shrek a vége, fuss el véle",
+        "pl-PL": "Shrek Forever",
+        "da-DK": "Shrek den lykkelige",
+        "sk-SK": "Shrek: Zvonec a koniec",
+        "no-NO": "Shrek – Lykkelig alle sine dager",
+        "he-IL": "שרק לנצח",
+        "fi-FI": "Shrek 4: Ikuinen Onni",
+        "ko-KR": "슈렉 포에버",
+        "ja-JP": "シュレック フォーエバー",
+        "ro-RO": "Shrek pentru totdeauna",
+        "bg-BG": "Шрек завинаги",
+        "pt-BR": "Shrek Para Sempre",
+        "uk-UA": "Шрек назавжди",
+        "th-TH": "เชร็ค 4 สุขสันต์ นิรันดร",
+        "ca-ES": "Shrek, feliços per sempre",
+        "fr-CA": "Shrek 4,  Il était une fin",
+        "sr-RS": "Шрек 4: Срећан заувек",
+        "zh-TW": "史瑞克快樂4神仙",
+        "es-MX": "Shrek: Para siempre el capítulo final",
+        "fa-IR": "شرک برای همیشه",
+        "hr-HR": "Shrek uvijek i zauvijek",
+        "lt-LT": "Šrekas: Ilgai ir laimingai",
+        "et-EE": "Shrek nüüd ja igavesti",
+        "sl-SI": "Shrek za vedno",
+        "uz-UZ": "Shrek har doim",
+        "vi-VN": "Shrek: Cuộc Phiêu Lưu Cuối Cùng",
+        "zh-HK": "史力加萬歲萬萬歲",
+        "lv-LV": "Šreks: ilgi un laimīgi",
+        "ka-GE": "შრეკი: სამუდამოდ",
+        "ar-SA": "شريك للأبد",
+        "ar-AE": "شريك 4",
+        "de-AT": "Für immer Shrek",
+        "de-CH": "Für immer Shrek",
+        "zh-SG": "怪物史瑞克 4",
+        "hi-IN": "हमेशा के बाद श्रेक",
+        "nl-BE": "Shrek - Voor eeuwig en altijd",
+        "nn-NN": "Shrek - Lykkelig alle sine dager",
+        "is-IS": "Shrek: Sæll alla daga"
+      },
+      "genre_ids": [
+        35,
+        12,
+        14,
+        16,
+        10751
+      ],
+      "vote_average": 6.4,
+      "vote_count": 8314,
+      "genres": [
+        "コメディ",
+        "アドベンチャー",
+        "ファンタジー",
+        "アニメーション",
+        "ファミリー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Mike Mitchell"
+      ]
+    }
+  ]
+}
