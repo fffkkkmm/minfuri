@@ -1,0 +1,538 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 430447,
+      "title": "メアリと魔女の花",
+      "year": "2017",
+      "runtime": 102,
+      "poster": "/jFYarFQI5rS59uc5MobARLTiGip.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Hiromasa Yonebayashi"
+      ],
+      "original_title": "メアリと魔女の花",
+      "translations": {
+        "en-US": "Mary and The Witch's Flower",
+        "it-IT": "Mary e il fiore della strega",
+        "fr-FR": "Mary et la fleur de la sorcière",
+        "ko-KR": "메리와 마녀의 꽃",
+        "ru-RU": "Мэри и ведьмин цветок",
+        "ja-JP": "メアリと魔女の花",
+        "sr-RS": "Мери и вештичји цвет",
+        "es-ES": "Mary y la flor de la Bruja",
+        "zh-CN": "玛丽与魔女之花",
+        "th-TH": "แมรี่ผจญแดนแม่มด",
+        "pt-BR": "Mary e a Flor da Feiticeira",
+        "sv-SE": "Mary och häxans blomma",
+        "fa-IR": "ماری و گل جادوگر",
+        "uk-UA": "Мері і відьомська квітка",
+        "pt-PT": "Mary e a Flor da Feiticeira",
+        "zh-TW": "瑪麗與魔女之花",
+        "he-IL": "קוסמים ליום אחד: הפרח המכושף",
+        "da-DK": "Mary og troldkvindens blomst",
+        "cs-CZ": "Mary a čarodějná květina",
+        "de-DE": "Mary und die Blume der Hexen",
+        "pl-PL": "Mary i kwiat czarownicy",
+        "hu-HU": "Mary és a varázsvirág",
+        "nl-NL": "Meari to Majo no Hana",
+        "es-MX": "Mary y la flor de la hechicera",
+        "bg-BG": "Мери и цветето на вещицата",
+        "no-NO": "Maya og hekseblomsten",
+        "tr-TR": "Meari to majo no hana",
+        "ar-SA": "ماري وزهرة الساحرة",
+        "fi-FI": "Mary ja Noidankukka",
+        "ca-ES": "Mary i la flor de la bruixa",
+        "sk-SK": "Maria a čarovný kvietok",
+        "zh-HK": "瑪麗與魔女之花",
+        "ro-RO": "Mary și floarea vrăjitoarei",
+        "vi-VN": "Mary và Đóa Hoa Phù Thuỷ",
+        "hr-HR": "Mary i čarobni cvijet",
+        "el-GR": "Mary and The Witch's Flower"
+      },
+      "genre_ids": [
+        16,
+        12,
+        10751,
+        14
+      ],
+      "vote_average": 7.159,
+      "vote_count": 965,
+      "genres": [
+        "アニメーション",
+        "アドベンチャー",
+        "ファミリー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "米林宏昌"
+      ]
+    },
+    {
+      "id": 374720,
+      "title": "ダンケルク",
+      "year": "2017",
+      "runtime": 106,
+      "poster": "/wMGrlJ8TGuB77jcLISUWiVlG1vY.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Christopher Nolan"
+      ],
+      "original_title": "Dunkirk",
+      "translations": {
+        "fr-FR": "Dunkerque",
+        "es-ES": "Dunkerque",
+        "ru-RU": "Дюнкерк",
+        "uk-UA": "Дюнкерк",
+        "el-GR": "Δουνκέρκη",
+        "it-IT": "Dunkirk",
+        "he-IL": "דנקרק",
+        "pl-PL": "Dunkierka",
+        "cs-CZ": "Dunkerk",
+        "bg-BG": "Дюнкерк",
+        "sr-RS": "Денкерк",
+        "fr-CA": "Dunkerque",
+        "zh-TW": "敦克爾克大行動",
+        "vi-VN": "Cuộc Di Tản Dunkirk",
+        "th-TH": "ดันเคิร์ก",
+        "zh-CN": "敦刻尔克",
+        "fa-IR": "دانکرک",
+        "ko-KR": "덩케르크",
+        "lv-LV": "Denkerka",
+        "ar-SA": "دنكيرك",
+        "ja-JP": "ダンケルク",
+        "lt-LT": "Diunkerkas",
+        "es-MX": "Dunkerque",
+        "zh-HK": "鄧寇克大行動",
+        "ca-ES": "Dunkerque",
+        "ka-GE": "დიუნკერკი",
+        "ar-AE": "دونكيرك",
+        "az-AZ": "Dünkerk",
+        "be-BY": "Дзюнкерк"
+      },
+      "genre_ids": [
+        10752,
+        28,
+        36
+      ],
+      "vote_average": 7.453,
+      "vote_count": 18450,
+      "genres": [
+        "戦争",
+        "アクション",
+        "履歴"
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "directors": [
+        "クリストファー・ノーラン"
+      ]
+    },
+    {
+      "id": 614917,
+      "title": "ドリームプラン",
+      "year": "2021",
+      "runtime": 144,
+      "poster": "/aGH6GBUy0Nn7Dt8LVt8W54AkCGK.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Reinaldo Marcus Green"
+      ],
+      "original_title": "King Richard",
+      "translations": {
+        "cs-CZ": "Král Richard: Zrození šampiónek",
+        "bg-BG": "Методът Уилямс",
+        "es-ES": "El método Williams",
+        "ru-RU": "Король Ричард",
+        "ko-KR": "킹 리차드",
+        "uk-UA": "Король Річард: Виховуючи чемпіонок",
+        "it-IT": "Una famiglia vincente - King Richard",
+        "fr-FR": "La Méthode Williams",
+        "fi-FI": "King Richard: Williamsien tarina",
+        "sk-SK": "Kráľ Richard: Zrodenie šampióniek",
+        "pt-BR": "King Richard: Criando Campeãs",
+        "el-GR": "Η Μέθοδος των Γουίλιαμς",
+        "hr-HR": "Kralj Richard",
+        "fr-CA": "King Richard : Au-delà du jeu",
+        "es-MX": "Rey Richard: Una Familia Ganadora",
+        "he-IL": "משפחה מנצחת",
+        "tr-TR": "Kral Richard: Yükselen Şampiyonlar",
+        "hu-HU": "Richard Király",
+        "zh-HK": "王者世家",
+        "de-DE": "King Richard - Traum, Satz und Sieg",
+        "zh-CN": "国王理查德",
+        "pl-PL": "King Richard: Zwycięska rodzina",
+        "ja-JP": "ドリームプラン",
+        "zh-TW": "王者理查",
+        "sr-RS": "Краљ Ричард",
+        "th-TH": "คิง ริชาร์ด",
+        "lt-LT": "Karalius Ričardas",
+        "vi-VN": "Người Cha Vĩ Đại",
+        "ro-RO": "Regele Richard: Crescând campioni",
+        "lv-LV": "Uzvarētāju ģimene",
+        "pt-PT": "King Richard: Para Além do Jogo",
+        "sl-SI": "Kralj Richard",
+        "fa-IR": "شاه ریچارد",
+        "ka-GE": "მეფე რიჩარდი",
+        "et-EE": "King Richard: kasvatades tšempioneid"
+      },
+      "genre_ids": [
+        18,
+        36
+      ],
+      "vote_average": 7.581,
+      "vote_count": 3047,
+      "genres": [
+        "ドラマ",
+        "履歴"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Reinaldo Marcus Green"
+      ]
+    },
+    {
+      "id": 20982,
+      "title": "劇場版 NARUTO -ナルト- 疾風伝",
+      "year": "2007",
+      "runtime": 94,
+      "poster": "/nqk3BmndXLk3viksmBs9QYAXGXn.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Hajime Kamegaki"
+      ],
+      "original_title": "劇場版 NARUTO -ナルト- 疾風伝",
+      "translations": {
+        "en-US": "Naruto Shippuden the Movie",
+        "es-ES": "Naruto Shippuden 1: La Muerte de Naruto",
+        "fr-FR": "Naruto Shippuden : Un funeste présage",
+        "pt-PT": "Naruto Shippuden the Movie",
+        "it-IT": "Naruto Shippuden: Il film - L'esercito fantasma",
+        "cs-CZ": "Naruto Šippúden",
+        "de-DE": "Naruto Shippuden - The Movie",
+        "he-IL": "נארוטו שיפודן: הסרט",
+        "zh-CN": "火影忍者剧场版：鸣人之死",
+        "pt-BR": "Naruto Shippuden: O Filme",
+        "ko-KR": "나루토 질풍전 극장판 1기: 나루토의 죽음",
+        "sv-SE": "Naruto Shippuden: The Movie",
+        "zh-TW": "火影忍者疾風傳劇場版：鳴人將死",
+        "es-MX": "Naruto Shippuden: La Película",
+        "nl-NL": "Naruto Shippuden the Movie",
+        "el-GR": "Naruto Shippuden the Movie",
+        "tr-TR": "Naruto Shippuuden:  Movie 1",
+        "th-TH": "นารูโตะ เดอะมูฟวี่ 04 :  ฝืนพรมลิขิต พิชิตความตาย",
+        "vi-VN": "Naruto Shippuden Movie 1: Cái Chết Tiên Đoán",
+        "ru-RU": "Наруто: Ураганные хроники. Фильм 4",
+        "ar-SA": "ناروتو شيبودن  الفيلم",
+        "zh-HK": "火影忍者疾風傳劇場版：鳴人將死",
+        "ca-ES": "Naruto Shippuden: La pel·lícula",
+        "ro-RO": "Filmul Naruto Shippuden"
+      },
+      "genre_ids": [
+        16,
+        28,
+        14
+      ],
+      "vote_average": 7.406,
+      "vote_count": 1088,
+      "genres": [
+        "アニメーション",
+        "アクション",
+        "ファンタジー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "亀垣一"
+      ]
+    },
+    {
+      "id": 1458857,
+      "title": "Doing Life",
+      "year": "2026",
+      "runtime": 112,
+      "poster": "/5nZVjsCk5tWyyhLGt5U2TxsR85w.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Tyler Perry"
+      ],
+      "original_title": "Doing Life",
+      "translations": {
+        "ko-KR": "두잉 라이프",
+        "pt-BR": "Cartas de Redenção",
+        "pl-PL": "Żyjemy dalej",
+        "uk-UA": "Шанс на щастя",
+        "es-ES": "Las cartas de la vida",
+        "de-DE": "Tyler Perry's Doing Life",
+        "ro-RO": "Scrisori de viață",
+        "zh-CN": "只要活下去",
+        "tr-TR": "Hayata Mahkûm",
+        "pt-PT": "Cartas de Redenção",
+        "he-IL": "חיים את החיים",
+        "bg-BG": "Да изживееш живота",
+        "es-MX": "Las cartas de la vida",
+        "ru-RU": "Жить эту жизнь",
+        "cs-CZ": "Doživotní šance",
+        "fr-FR": "À vie",
+        "zh-TW": "只要活下去",
+        "el-GR": "Ευκαιρία Ζωής",
+        "th-TH": "ชั่วชีวิต จากไทเลอร์ เพอร์รี",
+        "zh-HK": "只要活下去",
+        "hu-HU": "Esély a boldogságra",
+        "vi-VN": "Sống Đời",
+        "hr-HR": "Doživotno"
+      },
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "vote_average": 7.9,
+      "vote_count": 135,
+      "genres": [
+        "ロマンス",
+        "ドラマ"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "タイラー・ペリー"
+      ]
+    },
+    {
+      "id": 1138194,
+      "title": "異端者の家",
+      "year": "2024",
+      "runtime": 111,
+      "poster": "/s7L9uTI6kyjy7SadIyR0yvhvqcQ.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Scott Beck",
+        "Bryan Woods"
+      ],
+      "original_title": "Heretic",
+      "translations": {
+        "tr-TR": "Sapkın",
+        "ka-GE": "ერეტიკოსი",
+        "vi-VN": "Kẻ Dị Giáo",
+        "fr-CA": "Hérésie",
+        "uk-UA": "Єретик",
+        "ko-KR": "헤레틱",
+        "es-ES": "Heretic (Hereje)",
+        "pl-PL": "Heretyk",
+        "fi-FI": "Heretic - Epäuskoinen",
+        "es-MX": "Hereje",
+        "pt-BR": "Herege",
+        "cs-CZ": "Heretik",
+        "he-IL": "פחד אלוהים",
+        "lt-LT": "Eretikas",
+        "bg-BG": "Еретик",
+        "fa-IR": "مرتد",
+        "ru-RU": "Еретик",
+        "el-GR": "Αιρετικός",
+        "hu-HU": "Eretnek",
+        "az-AZ": "Kafir",
+        "zh-CN": "异教徒",
+        "zh-TW": "異教詭屋",
+        "sr-RS": "Јеретик",
+        "sk-SK": "Heretik",
+        "hr-HR": "Heretik",
+        "sl-SI": "Heretik",
+        "pt-PT": "Herege",
+        "ro-RO": "Eretic: Labirintul morții",
+        "et-EE": "Ketser",
+        "th-TH": "บ้านสั่งตาย",
+        "zh-HK": "門逃",
+        "ja-JP": "異端者の家",
+        "ca-ES": "Heretge",
+        "lv-LV": "Ķeceris"
+      },
+      "genre_ids": [
+        27,
+        53
+      ],
+      "vote_average": 6.947,
+      "vote_count": 3155,
+      "genres": [
+        "ホラー",
+        "スリラー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "スコット・ベック",
+        "ブライアン・ウッズ"
+      ]
+    },
+    {
+      "id": 912649,
+      "title": "ヴェノム：ザ・ラストダンス",
+      "year": "2024",
+      "runtime": 109,
+      "poster": "/9fYBXUeXhb7vMaSQdjrBSYZ9O7P.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Kelly Marcel"
+      ],
+      "original_title": "Venom: The Last Dance",
+      "translations": {
+        "zh-CN": "毒液3：最后一舞",
+        "so-SO": "Fenom 3",
+        "es-MX": "Venom: El último baile",
+        "fr-FR": "Venom : The Last Dance",
+        "ko-KR": "베놈: 라스트 댄스",
+        "hu-HU": "Venom: Az utolsó menet",
+        "fa-IR": "ونوم ۳ : آخرین رقص",
+        "vi-VN": "Venom: Kèo Cuối",
+        "es-ES": "Venom: El último baile",
+        "pl-PL": "Venom 3: Ostatni taniec",
+        "pt-BR": "Venom: A Última Rodada",
+        "ka-GE": "ვენომი: უკანასკნელი ცეკვა",
+        "ru-RU": "Веном: Последний танец",
+        "tr-TR": "Venom: Son Dans",
+        "cs-CZ": "Venom: Poslední tanec",
+        "uk-UA": "Веном: Останній танець",
+        "he-IL": "ונום: הריקוד האחרון",
+        "th-TH": "เวน่อม: มหาศึกอสูรอหังการ",
+        "sk-SK": "Venom: Posledný tanec",
+        "zh-HK": "毒魔：終極一舞",
+        "ja-JP": "ヴェノム：ザ・ラストダンス",
+        "zh-TW": "猛毒最終章：最後一舞",
+        "lt-LT": "Venomas 3",
+        "bg-BG": "Венъм: Последният танц",
+        "hr-HR": "Venom 3: Posljednji ples",
+        "ar-SA": "فينوم: الرقصة الأخيرة",
+        "pt-PT": "Venom: A Última Dança",
+        "fr-CA": "Venom  : La dernière danse",
+        "ca-ES": "Venom: El darrer ball",
+        "el-GR": "Venom: Η Τελευταία Πράξη",
+        "sl-SI": "Venom: Zadnji ples",
+        "ro-RO": "Venom: Ultimul dans",
+        "sr-RS": "Веном: Последњи плес",
+        "sq-AL": "Venom: Kërcimi i fundit",
+        "lv-LV": "Venoms: Pēdējā deja",
+        "mk-MK": "Веном 3: Последниот танц",
+        "hi-IN": "वेनम: द लास्ट डांस",
+        "et-EE": "Venom: viimane tants",
+        "kk-KZ": "Веном: Соңғы би"
+      },
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "vote_average": 6.653,
+      "vote_count": 4784,
+      "genres": [
+        "サイエンスフィクション",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Kelly Marcel"
+      ]
+    },
+    {
+      "id": 8355,
+      "title": "アイス・エイジ3 ティラノのおとしもの",
+      "year": "2009",
+      "runtime": 95,
+      "poster": "/vQbZa8GvUZFQBVMhMT0BgvpMXLB.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Carlos Saldanha",
+        "Michael Thurmeier"
+      ],
+      "original_title": "Ice Age: Dawn of the Dinosaurs",
+      "translations": {
+        "de-DE": "Ice Age 3 - Die Dinosaurier sind los",
+        "sv-SE": "Ice Age 3: Det våras för dinosaurierna",
+        "fr-FR": "L'Âge de glace 3 : Le Temps des dinosaures",
+        "ru-RU": "Ледниковый период 3: Эра динозавров",
+        "it-IT": "L'era glaciale 3 - L'alba dei dinosauri",
+        "hu-HU": "Jégkorszak 3. – A dínók hajnala",
+        "zh-CN": "冰川时代3：恐龙的黎明",
+        "tr-TR": "Buz Devri 3: Dinozorların Şafağı",
+        "pt-PT": "A Idade do Gelo 3: Despertar dos Dinossauros",
+        "cs-CZ": "Doba ledová 3: Úsvit dinosaurů",
+        "es-ES": "Ice Age 3: El origen de los dinosaurios",
+        "pl-PL": "Epoka Lodowcowa 3: Era Dinozaurów",
+        "nl-NL": "Ice Age 3: Dawn of the Dinosaurs",
+        "da-DK": "Ice Age 3: Dinosaurerne kommer",
+        "no-NO": "Istid 3 - Dinosaurene kommer",
+        "nb-NO": "Istid 3: Dinosaurene kommer",
+        "he-IL": "עידן הקרח 3: עלייתם של הדינוזאורים",
+        "sk-SK": "Doba ľadová 3",
+        "fi-FI": "Ice Age 3: Dinosaurusten aika",
+        "th-TH": "ไอซ์ เอจ 3 เจาะยุคน้ำแข็งมหัศจรรย์ : จ๊ะเอ๋ไดโนเสาร์",
+        "eu-ES": "Izotz Aroa: Dinosauroen Egunsentia",
+        "el-GR": "Η Εποχή των Παγετώνων 3: Η Αυγή των Δεινοσαύρων",
+        "ko-KR": "아이스 에이지 3: 공룡시대",
+        "bg-BG": "Ледена епоха 3: Зората на динозаврите",
+        "uk-UA": "Льодовиковий період 3: Ера динозаврів",
+        "ja-JP": "アイス・エイジ3 ティラノのおとしもの",
+        "ro-RO": "Epoca de gheață 3: Apariția dinozaurilor",
+        "pt-BR": "A Era do Gelo 3",
+        "fr-CA": "L'ère de glace : L'aube des dinosaures",
+        "ca-ES": "Ice Age 3: L'origen dels dinosaures",
+        "sr-RS": "Ледено доба 3: Диносауруси долазе",
+        "hr-HR": "Ledeno doba 3: Dinosauri dolaze",
+        "zh-TW": "冰原歷險記3：恐龍現身",
+        "es-MX": "La era de hielo 3",
+        "fa-IR": "عصر یخبندان ۳: ظهور دایناسورها",
+        "lt-LT": "Ledynmetis 3: Dinozaurų eros pradžia",
+        "sl-SI": "Ledena doba 3: Zora dinozavrov",
+        "et-EE": "Jääaeg 3",
+        "vi-VN": "Kỷ Băng Hà: Khủng Long Thức Giấc",
+        "ka-GE": "დიდი გამყინვარება: დინოზავრების ერა",
+        "zh-HK": "冰河世紀 3：大威龍駕到",
+        "lv-LV": "Ledus laikmets 3: Dinozauru ēra",
+        "ar-SA": "العصر الجليدي 3∶ ظهور الديناصورات",
+        "is-IS": "Ísöld: Risaeðlurnar rokka",
+        "hi-IN": "आइस एज 3: डॉन ऑफ़ द डायनोसर्स",
+        "az-AZ": "Buz dövrü: Dinozavrların şəfəqi"
+      },
+      "genre_ids": [
+        16,
+        35,
+        10751,
+        12
+      ],
+      "vote_average": 6.784,
+      "vote_count": 9289,
+      "genres": [
+        "アニメーション",
+        "コメディ",
+        "ファミリー",
+        "アドベンチャー"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Carlos Saldanha",
+        "Michael Thurmeier"
+      ]
+    }
+  ]
+}
