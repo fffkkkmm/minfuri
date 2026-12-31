@@ -1,0 +1,509 @@
+{
+  "broadcast_start": 0,
+  "films": [
+    {
+      "id": 44729,
+      "title": "ワンピース THE MOVIE オマツリ男爵と秘密の島",
+      "year": "2005",
+      "runtime": 91,
+      "poster": "/6yB29qd0zjQJE42u6iUKufxMVUk.jpg",
+      "start": "00:00",
+      "slot": "深夜の映画劇場",
+      "directors_en": [
+        "Mamoru Hosoda"
+      ],
+      "original_title": "ワンピース the movie オマツリ男爵と秘密の島",
+      "translations": {
+        "en-US": "One Piece: Baron Omatsuri and the Secret Island",
+        "fr-FR": "One Piece, film 6 : Le Baron Omatsuri et l'île secrète",
+        "es-ES": "One Piece: El barón Omatsuri y la Isla Secreta",
+        "de-DE": "One Piece: Baron Omatsuri und die geheimnisvolle Insel",
+        "it-IT": "One Piece - L'isola segreta del barone Omatsuri",
+        "ja-JP": "ワンピース THE MOVIE オマツリ男爵と秘密の島",
+        "pt-PT": "One Piece: Omatsuri Danshaku to Himitsu no Shima",
+        "pt-BR": "One Piece: Omatsuri Danshaku to Himitsu no Shima",
+        "ru-RU": "Ван-Пис: 6",
+        "zh-CN": "海贼王：狂欢男爵和神秘岛",
+        "ko-KR": "원피스 극장판 6기: 오마츠리 남작과 비밀의 섬",
+        "zh-TW": "航海王：祭典男爵與神祕島",
+        "nl-NL": "One Piece: Omatsuri Danshaku to Himitsu no Shima",
+        "es-MX": "One Piece: Barón Omatsuri y la Isla Secreta",
+        "el-GR": "One Piece: Baron Omatsuri and the Secret Island",
+        "tr-TR": "One Piece Movie 6: Omatsuri Danshaku to Himitsu no Shima",
+        "th-TH": "วันพีช เดอะมูฟวี่ 6: บารอนโอมัตสึริและเกาะแห่งความลับ",
+        "zh-HK": "ONE PIECE 祭典男爵與神秘島",
+        "vi-VN": "One Piece: Nam Tước Omatsuri Và Hòn Đảo Bí Mật",
+        "ro-RO": "One Piece: Baron Omatsuri and the Secret Island",
+        "ca-ES": "One Piece: El baró Omatsuri i l'Illa Secreta",
+        "uk-UA": "Ван Піс: Барон Омацурі й таємничий острів"
+      },
+      "genre_ids": [
+        28,
+        16,
+        35,
+        12,
+        14
+      ],
+      "vote_average": 7.165,
+      "vote_count": 270,
+      "genres": [
+        "アクション",
+        "アニメーション",
+        "コメディ",
+        "アドベンチャー",
+        "ファンタジー"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "細田守"
+      ]
+    },
+    {
+      "id": 1012201,
+      "title": "劇場版ハイキュー!! ゴミ捨て場の決戦",
+      "year": "2024",
+      "runtime": 85,
+      "poster": "/chRu7CzagKO9AtGcltDSvCiKOfw.jpg",
+      "start": "03:00",
+      "slot": "真夜中の映画劇場",
+      "directors_en": [
+        "Susumu Mitsunaka"
+      ],
+      "original_title": "劇場版ハイキュー!! ゴミ捨て場の決戦",
+      "translations": {
+        "en-US": "HAIKYU!! The Dumpster Battle",
+        "zh-HK": "劇場版 排球少年! ! 垃圾場的決戰",
+        "de-DE": "Haikyu!! Das Play-off der Müllhalde",
+        "zh-CN": "排球少年！！垃圾场决战",
+        "zh-TW": "劇場版 排球少年!! 垃圾場的決戰",
+        "ko-KR": "극장판 하이큐!! 쓰레기장의 결전",
+        "pl-PL": "HAIKYU!! The Dumpster Battle",
+        "pt-BR": "HAIKYU!! The Dumpster Battle",
+        "es-ES": "Haikyu!! La batalla del basurero",
+        "fi-FI": "Haikyu!! The Dumpster Battle",
+        "it-IT": "HAIKYU!! Battaglia all'ultimo Rifiuto",
+        "ca-ES": "Haikyu!! Batalla als contenidors",
+        "es-MX": "HAIKYU!! La batalla del basurero",
+        "cs-CZ": "Haikyuu!! The Dumpster Battle",
+        "uk-UA": "Волейбол!! Битва на звалищі",
+        "th-TH": "ไฮคิว!! คู่ตบฟ้าประทาน ตอน ศึกที่กองขยะ",
+        "vi-VN": "Haikyu!!: Trận Chiến Bãi Phế Liệu",
+        "fr-FR": "HAIKYÛ !! La Guerre des Poubelles",
+        "sk-SK": "Haikyu!! The Dumpster Battle",
+        "nl-NL": "HAIKYU!! The Dumpster Battle",
+        "pt-PT": "HAIKYU!! A Batalha na Lixeira",
+        "hu-HU": "HAIKYU!! The Dumpster Battle",
+        "ar-SA": "HAIKYU!! The Dumpster Battle",
+        "ru-RU": "Волейбол!! Битва на мусорной свалке",
+        "he-IL": "הייקיו!!: קרב האשפתות"
+      },
+      "genre_ids": [
+        16,
+        35
+      ],
+      "vote_average": 7.83,
+      "vote_count": 282,
+      "genres": [
+        "アニメーション",
+        "コメディ"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "満仲勧"
+      ]
+    },
+    {
+      "id": 799546,
+      "title": "私は世界一幸運よ",
+      "year": "2022",
+      "runtime": 113,
+      "poster": "/l4AV966LxGke1Lu3HJ18VlepmIH.jpg",
+      "start": "06:00",
+      "slot": "早朝の映画劇場",
+      "directors_en": [
+        "Mike Barker"
+      ],
+      "original_title": "Luckiest Girl Alive",
+      "translations": {
+        "fr-FR": "American Girl",
+        "ko-KR": "럭키스트 걸 얼라이브",
+        "pt-BR": "Uma Garota de Muita Sorte",
+        "uk-UA": "Найщасливіша дівчина на світі",
+        "cs-CZ": "Nejšťastnější holka pod sluncem",
+        "ru-RU": "Счастливые девочки не умирают",
+        "hu-HU": "Szerencse lánya",
+        "it-IT": "La ragazza più fortunata del mondo",
+        "de-DE": "Ich. Bin. So. Glücklich.",
+        "th-TH": "ให้ตายสิ... ใครๆ ก็อิจฉา",
+        "zh-CN": "最幸运的女孩",
+        "es-ES": "La chica que lo tenía todo",
+        "tr-TR": "Dünyanın En Şanslı Kızı",
+        "pl-PL": "Najszczęśliwsza dziewczyna na świecie",
+        "sv-SE": "Världens lyckligaste kvinna",
+        "es-MX": "La Chica Más Afortunada del Mundo",
+        "ja-JP": "私は世界一幸運よ",
+        "fa-IR": "خوش‌شانس‌ترین دختر زنده",
+        "hr-HR": "Najsretnija djevojka na svijetu",
+        "he-IL": "הנערה הכי בת מזל בעולם",
+        "zh-TW": "最幸運的女孩",
+        "sl-SI": "Najsrečnejše dekle na svetu",
+        "el-GR": "Το πιο Τυχερό Κορίτσι στον Κόσμο",
+        "ar-SA": "الفتاة الأوفر حظًا",
+        "vi-VN": "Cô Gái May Mắn Nhất",
+        "lt-LT": "Laimingiausia mergina pasaulyje",
+        "sk-SK": "Najšťastnejšie dievča pod slnkom",
+        "zh-HK": "最幸運的女孩",
+        "ro-RO": "Cea mai norocoasă fată",
+        "bg-BG": "Най-щастливото момиче",
+        "pt-PT": "A Rapariga Mais Sortuda do Mundo"
+      },
+      "genre_ids": [
+        18,
+        53,
+        9648
+      ],
+      "vote_average": 6.5,
+      "vote_count": 999,
+      "genres": [
+        "ドラマ",
+        "スリラー",
+        "謎"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "Mike Barker"
+      ]
+    },
+    {
+      "id": 1046090,
+      "title": "我、邪で邪を制す",
+      "year": "2023",
+      "runtime": 134,
+      "poster": "/eNvuf4PHepy0nlXfludjGCJGG59.jpg",
+      "start": "09:00",
+      "slot": "朝の映画劇場",
+      "directors_en": [
+        "Wong Ching-Po"
+      ],
+      "original_title": "周處除三害",
+      "translations": {
+        "en-US": "The Pig, the Snake and the Pigeon",
+        "pt-PT": "Os Três Males",
+        "zh-CN": "周处除三害",
+        "ru-RU": "Свинья, змея и голубь",
+        "ko-KR": "돼지와 뱀과 비둘기",
+        "pt-BR": "Os Três Males",
+        "th-TH": "ชั่ว เลว เหี้ยม",
+        "de-DE": "The Pig, the Snake and the Pigeon",
+        "ar-AE": "رؤوس الإجرام",
+        "ar-SA": "رؤوس الإجرام",
+        "zh-SG": "周处除三害",
+        "fr-FR": "The Pig, the Snake and the Pigeon",
+        "fr-CA": "Le cochon, le serpent et le pigeon",
+        "id-ID": "The Pig, the Snake and the Pigeon",
+        "ja-JP": "我、邪で邪を制す",
+        "ms-MY": "The Pig, the Snake and the Pigeon",
+        "es-ES": "El cerdo, la serpiente y la paloma",
+        "es-MX": "El cerdo, la serpiente y la paloma",
+        "tr-TR": "Bir İpte Üç Cambaz",
+        "vi-VN": "Trừ tam hại",
+        "fa-IR": "خوک، مار و کبوتر",
+        "it-IT": "The Pig, the Snake and the Pigeon",
+        "nl-NL": "The Pig, the Snake and the Pigeon",
+        "hu-HU": "A disznó, a kígyó és a galamb",
+        "ka-GE": "ღორი, გველი და მტრედი"
+      },
+      "genre_ids": [
+        80,
+        18,
+        53
+      ],
+      "vote_average": 7.331,
+      "vote_count": 299,
+      "genres": [
+        "犯罪",
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "TW"
+      ],
+      "directors": [
+        "黃精甫"
+      ]
+    },
+    {
+      "id": 149,
+      "title": "AKIRA",
+      "year": "1988",
+      "runtime": 124,
+      "poster": "/oVc2I0WBRaVCmnL3DO0LaPQuEqh.jpg",
+      "start": "12:00",
+      "slot": "昼の映画劇場",
+      "directors_en": [
+        "Katsuhiro Otomo"
+      ],
+      "original_title": "AKIRA",
+      "translations": {
+        "en-US": "Akira",
+        "de-DE": "Akira",
+        "it-IT": "Akira",
+        "fr-FR": "Akira",
+        "pt-PT": "Akira",
+        "es-ES": "Akira",
+        "hu-HU": "Akira",
+        "da-DK": "Akira",
+        "sv-SE": "Akira",
+        "nl-NL": "Akira",
+        "pl-PL": "Akira",
+        "cs-CZ": "Akira",
+        "zh-CN": "阿基拉",
+        "ko-KR": "아키라",
+        "el-GR": "Ακίρα",
+        "fi-FI": "Akira",
+        "he-IL": "אקירה",
+        "ru-RU": "Акира",
+        "tr-TR": "Akira",
+        "uk-UA": "Акіра",
+        "pt-BR": "Akira",
+        "es-MX": "Akira",
+        "th-TH": "อากิระ คนไม่ใช่คน",
+        "ar-SA": "أكيرا",
+        "bg-BG": "Акира",
+        "zh-TW": "阿基拉",
+        "vi-VN": "Chúa Tể Akira",
+        "zh-HK": "阿基拉",
+        "no-NO": "Akira",
+        "ca-ES": "Akira",
+        "fa-IR": "آکیرا",
+        "hr-HR": "Akira",
+        "ka-GE": "აკირა",
+        "lt-LT": "Akira",
+        "sr-RS": "Акира"
+      },
+      "genre_ids": [
+        16,
+        878,
+        28
+      ],
+      "vote_average": 7.94,
+      "vote_count": 5234,
+      "genres": [
+        "アニメーション",
+        "サイエンスフィクション",
+        "アクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "大友克洋"
+      ]
+    },
+    {
+      "id": 1236045,
+      "title": "アニマルズ",
+      "year": "2026",
+      "runtime": 109,
+      "poster": "/KqcfuaMk5XP72JOaFGLqzcbaob.jpg",
+      "start": "15:00",
+      "slot": "午後の映画劇場",
+      "directors_en": [
+        "Ben Affleck"
+      ],
+      "original_title": "Animals",
+      "translations": {
+        "ko-KR": "짐승들",
+        "hr-HR": "Životinje",
+        "uk-UA": "Тварини",
+        "es-ES": "Animales",
+        "fa-IR": "حیوانات",
+        "pl-PL": "Zwierzęta",
+        "hu-HU": "Állatok",
+        "vi-VN": "Bản năng thú",
+        "ja-JP": "アニマルズ",
+        "bg-BG": "Животни",
+        "pt-BR": "Sobrevivência",
+        "zh-CN": "人性本兽",
+        "ru-RU": "Животные",
+        "ro-RO": "Animale",
+        "he-IL": "חיות אדם",
+        "pt-PT": "Instinto Animal",
+        "zh-HK": "人性本獸",
+        "zh-TW": "人性本獸",
+        "ar-AE": "غريزة حيوانية",
+        "zh-SG": "人性本兽",
+        "ar-SA": "غريزة حيوانية",
+        "cs-CZ": "Zvířata",
+        "hi-IN": "एनिमल्स",
+        "fr-CA": "Animaux",
+        "es-MX": "Animales",
+        "th-TH": "เดรัจฉานสัญชาตญาณดิบ",
+        "ur-PK": "اینیملیز",
+        "hy-AM": "Կենդանիներ",
+        "sk-SK": "Zvieratá",
+        "ka-GE": "ცხოველები",
+        "sr-RS": "Животиње",
+        "lt-LT": "Gyvūnai"
+      },
+      "genre_ids": [
+        53,
+        18,
+        28,
+        80
+      ],
+      "vote_average": 6.743,
+      "vote_count": 881,
+      "genres": [
+        "スリラー",
+        "ドラマ",
+        "アクション",
+        "犯罪"
+      ],
+      "countries": [
+        "US"
+      ],
+      "directors": [
+        "ベン・アフレック"
+      ]
+    },
+    {
+      "id": 559581,
+      "title": "密航者",
+      "year": "2021",
+      "runtime": 116,
+      "poster": "/zC0CWacJNPGPzk2RGjJKAgrBCAn.jpg",
+      "start": "18:00",
+      "slot": "夕暮れの映画劇場",
+      "directors_en": [
+        "Joe Penna"
+      ],
+      "original_title": "Stowaway",
+      "translations": {
+        "fr-FR": "Le Passager nº4",
+        "zh-CN": "偷渡者",
+        "ru-RU": "Дальний космос",
+        "ko-KR": "스토어웨이",
+        "it-IT": "Estraneo a bordo",
+        "pt-BR": "Passageiro Acidental",
+        "es-ES": "Polizón",
+        "cs-CZ": "Utajený pasažér",
+        "pl-PL": "Pasażer nr 4",
+        "hu-HU": "A potyautas",
+        "tr-TR": "Kaçak Yolcu",
+        "hr-HR": "Slijepi putnik",
+        "el-GR": "Λαθρεπιβάτης",
+        "he-IL": "הנוסע הסמוי",
+        "pt-PT": "Passageiro Acidental",
+        "uk-UA": "Далекий космос",
+        "es-MX": "Pasajero inesperado",
+        "ja-JP": "密航者",
+        "fr-CA": "Le Passager nº4",
+        "de-DE": "Stowaway",
+        "lt-LT": "Gili erdvė",
+        "th-TH": "ภารกิจสู่ดาวอังคาร",
+        "zh-HK": "偷渡者",
+        "ka-GE": "უბილეთო მგზავრი",
+        "vi-VN": "Stowaway",
+        "fa-IR": "مسافر قاچاق",
+        "bg-BG": "Таен пътник",
+        "et-EE": "Kaasreisija",
+        "ro-RO": "Pasagerul clandestin",
+        "lv-LV": "Patvērums"
+      },
+      "genre_ids": [
+        878,
+        18,
+        53
+      ],
+      "vote_average": 6.019,
+      "vote_count": 774,
+      "genres": [
+        "サイエンスフィクション",
+        "ドラマ",
+        "スリラー"
+      ],
+      "countries": [
+        "DE",
+        "US"
+      ],
+      "directors": [
+        "Joe Penna"
+      ]
+    },
+    {
+      "id": 14069,
+      "title": "時をかける少女",
+      "year": "2006",
+      "runtime": 98,
+      "poster": "/k2IlZ60vaHBWMWy32L8soaUhrhl.jpg",
+      "start": "21:00",
+      "slot": "夜の映画劇場",
+      "directors_en": [
+        "Mamoru Hosoda"
+      ],
+      "original_title": "時をかける少女",
+      "translations": {
+        "en-US": "The Girl Who Leapt Through Time",
+        "de-DE": "Das Mädchen, das durch die Zeit sprang",
+        "it-IT": "La ragazza che saltava nel tempo",
+        "ko-KR": "시간을 달리는 소녀",
+        "zh-CN": "穿越时空的少女",
+        "pl-PL": "O dziewczynie skaczącej przez czas",
+        "fr-FR": "La Traversée du temps",
+        "sv-SE": "The Girl Who Leapt Through Time",
+        "hu-HU": "Az idő fölött járó lány",
+        "pt-PT": "Toki o Kakeru Shoujo",
+        "es-ES": "La chica que saltaba a través del tiempo",
+        "ru-RU": "Девочка, покорившая время",
+        "nl-NL": "The Girl Who Leapt Through Time",
+        "cs-CZ": "O dívce, která proskočila časem",
+        "da-DK": "The Girl Who Leapt Through Time",
+        "el-GR": "The Girl Who Leapt Through Time",
+        "he-IL": "הנערה שקפצה בזמן",
+        "tr-TR": "Zamanda Sıçrayan Kız",
+        "pt-BR": "A Garota que Conquistou o Tempo",
+        "ca-ES": "La noia que saltava a través del temps",
+        "uk-UA": "Дівчинка, що стрибала крізь час",
+        "sr-RS": "Девојка Која је Скакала кроз Време",
+        "es-MX": "La Chica que Saltaba a Través del Tiempo",
+        "zh-TW": "跳躍吧！時空少女",
+        "lt-LT": "Mergina, keliaujanti laiku",
+        "ar-SA": "الفتاة التي قفزت عبر الزمن",
+        "zh-HK": "穿越時空的少女",
+        "vi-VN": "Cô gái vượt thời gian",
+        "sk-SK": "O dievčati, ktoré preskočilo v čase",
+        "th-TH": "กระโดดจั้มพ์ทะลุเวลา",
+        "ka-GE": "გოგონა, რომელმაც დრო დაამარცხა",
+        "ro-RO": "Fata care sărea prin timp",
+        "bg-BG": "Момичето, което прескачаше времето"
+      },
+      "genre_ids": [
+        14,
+        16,
+        18,
+        878
+      ],
+      "vote_average": 7.8,
+      "vote_count": 2390,
+      "genres": [
+        "ファンタジー",
+        "アニメーション",
+        "ドラマ",
+        "サイエンスフィクション"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "directors": [
+        "細田守"
+      ]
+    }
+  ]
+}
